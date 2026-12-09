@@ -1,0 +1,18 @@
+{
+  "checked_utc": "2026-12-01T08:13:17.373417+00:00",
+  "chosen_name": "Lived",
+  "symbol": "LIVD",
+  "search_results": {
+    "LIVD": {
+      "endpoint": "https://api.coingecko.com/api/v3/search?query=LIVD",
+      "http_status": 200,
+      "coins": []
+    },
+    "Lived": {
+      "endpoint": "https://api.coingecko.com/api/v3/search?query=Lived",
+      "http_status": 200,
+      "coins": []
+    }
+  },
+  "limitations": "A listing search is not exhaustive, does not reserve a ticker, and is not trademark clearance. Unrelated LIVD businesses exist. No token has been deployed."
+}

@@ -1,0 +1,15 @@
+# Server-only. Copy to .dev.vars for local Pages Functions development.
+# Provisioning scripts generate signing/encryption secrets into .local/devnet/.
+SOLANA_NETWORK=devnet
+DEPLOYMENT_READY=false
+SOLANA_RPC_URL=https://api.devnet.solana.com
+LIVD_MINT=
+TREASURY_ADDRESS=
+ESCROW_ADDRESS=
+SOLANA_PAYER_SEED=
+SOLANA_ESCROW_SEED=
+FILE_ENCRYPTION_KEY=
+ADMIN_TOKEN=
+PINATA_JWT=
+# Optional dedicated public gateway origin (no trailing /ipfs).
+IPFS_GATEWAY=https://gateway.pinata.cloud

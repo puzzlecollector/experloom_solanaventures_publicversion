@@ -1,0 +1,17 @@
+{
+  "name": "experloom-v5",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-03",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "SOLANA_NETWORK": "devnet"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "experloom-devnet",
+      "database_id": "503bf5c7-363a-492c-aff2-88350e9a5854",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

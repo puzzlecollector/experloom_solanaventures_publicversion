@@ -1,0 +1,1380 @@
+{
+  "version": 4,
+  "policy": "A source clip belongs to one film only. Responsive encodes and references to the same named experience are the same film, not additional edits.",
+  "preserved_hero_reason": "Retain the approved lead and opening. Its eight source clips are excluded from every other V4 film.",
+  "films": [
+    {
+      "id": "v4-manifesto",
+      "section": "Home / opening and its film-player replay",
+      "preserve": "v3-manifesto",
+      "source_ids": [
+        "8955475",
+        "9882210",
+        "7855149",
+        "5941023",
+        "8328048",
+        "7942933",
+        "5336777",
+        "6153459"
+      ]
+    },
+    {
+      "id": "v4-value-knowledge",
+      "section": "Home / value / knowledge",
+      "cuts": [
+        {
+          "source": "8375434",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "8375434"
+      ]
+    },
+    {
+      "id": "v4-value-skill",
+      "section": "Home / value / skill",
+      "cuts": [
+        {
+          "source": "8322341",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "8322341"
+      ]
+    },
+    {
+      "id": "v4-value-perspective",
+      "section": "Home / value / perspective",
+      "cuts": [
+        {
+          "source": "6381261",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "6381261"
+      ]
+    },
+    {
+      "id": "v4-teaser-driving",
+      "section": "Home / driving preview",
+      "cuts": [
+        {
+          "source": "28180175",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "28180175"
+      ]
+    },
+    {
+      "id": "v4-teaser-tasks",
+      "section": "Home / tasks preview",
+      "cuts": [
+        {
+          "source": "4277721",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "4277721"
+      ]
+    },
+    {
+      "id": "v4-teaser-voices",
+      "section": "Home / speech preview",
+      "cuts": [
+        {
+          "source": "5321796",
+          "start": 6,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "5321796"
+      ]
+    },
+    {
+      "id": "v4-teaser-wearable",
+      "section": "Home / first-person preview",
+      "cuts": [
+        {
+          "source": "7547572",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "7547572"
+      ]
+    },
+    {
+      "id": "v4-driving",
+      "section": "Driving experience",
+      "cuts": [
+        {
+          "source": "15330792",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "15814794",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "3913495",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "15330792",
+        "15814794",
+        "3913495"
+      ]
+    },
+    {
+      "id": "v4-tasks",
+      "section": "Household task experience",
+      "cuts": [
+        {
+          "source": "9862356",
+          "start": 3,
+          "seconds": 8
+        },
+        {
+          "source": "7463996",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "6391698",
+          "start": 2,
+          "seconds": 8
+        }
+      ],
+      "source_ids": [
+        "9862356",
+        "7463996",
+        "6391698"
+      ]
+    },
+    {
+      "id": "v4-voices",
+      "section": "Natural speech experience",
+      "cuts": [
+        {
+          "source": "6948558",
+          "start": 1,
+          "seconds": 11
+        },
+        {
+          "source": "4553939",
+          "start": 1,
+          "seconds": 11
+        }
+      ],
+      "source_ids": [
+        "6948558",
+        "4553939"
+      ]
+    },
+    {
+      "id": "v4-wearable",
+      "section": "First-person experience",
+      "cuts": [
+        {
+          "source": "6615050",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "6666668",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "7680114",
+          "start": 1,
+          "seconds": 8
+        }
+      ],
+      "source_ids": [
+        "6615050",
+        "6666668",
+        "7680114"
+      ]
+    },
+    {
+      "id": "v4-expertise",
+      "section": "Professional judgment experience",
+      "cuts": [
+        {
+          "source": "8135313",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "7426670",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "8135313",
+        "7426670"
+      ]
+    },
+    {
+      "id": "v4-perspective",
+      "section": "Individual perspectives experience",
+      "cuts": [
+        {
+          "source": "4919459",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "6262598",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "4919459",
+        "6262598"
+      ]
+    },
+    {
+      "id": "v4-asset",
+      "section": "Home / creating a road asset",
+      "cuts": [
+        {
+          "source": "35186918",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "19229723",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "35186918",
+        "19229723"
+      ]
+    },
+    {
+      "id": "v4-model-knowledge",
+      "section": "Home / Experience Model / knowledge",
+      "cuts": [
+        {
+          "source": "6985493",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "4120948",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "6985493",
+        "4120948"
+      ]
+    },
+    {
+      "id": "v4-model-skill",
+      "section": "Home / Experience Model / physical skill",
+      "cuts": [
+        {
+          "source": "7314025",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "7057342",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "7314025",
+        "7057342"
+      ]
+    },
+    {
+      "id": "v4-model-person",
+      "section": "Home / Experience Model / personal context",
+      "cuts": [
+        {
+          "source": "30485101",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "7277923",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "30485101",
+        "7277923"
+      ]
+    },
+    {
+      "id": "v4-future",
+      "section": "Home / closing film",
+      "cuts": [
+        {
+          "source": "36673526",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "6587456",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "8774845",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "36673526",
+        "6587456",
+        "8774845"
+      ]
+    },
+    {
+      "id": "v4-usecases",
+      "section": "Use cases / introduction",
+      "cuts": [
+        {
+          "source": "5734830",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "5176974",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "7599935",
+          "start": 1,
+          "seconds": 8
+        }
+      ],
+      "source_ids": [
+        "5734830",
+        "5176974",
+        "7599935"
+      ]
+    },
+    {
+      "id": "v4-market",
+      "section": "Exchange / introduction",
+      "cuts": [
+        {
+          "source": "6563891",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "7989700",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "6563891",
+        "7989700"
+      ]
+    },
+    {
+      "id": "v4-requests",
+      "section": "Buyer briefs / introduction",
+      "cuts": [
+        {
+          "source": "5741022",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "6773473",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "5741022",
+        "6773473"
+      ]
+    },
+    {
+      "id": "v4-contribute",
+      "section": "Contribution / introduction",
+      "cuts": [
+        {
+          "source": "7690405",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "8360260",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "7690405",
+        "8360260"
+      ]
+    },
+    {
+      "id": "v4-protocol",
+      "section": "Protocol / introduction",
+      "cuts": [
+        {
+          "source": "1085656",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "5520043",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "1085656",
+        "5520043"
+      ]
+    },
+    {
+      "id": "v4-research",
+      "section": "Experience Model / introduction",
+      "cuts": [
+        {
+          "source": "8225858",
+          "start": 1,
+          "seconds": 12
+        },
+        {
+          "source": "8381404",
+          "start": 1,
+          "seconds": 12
+        }
+      ],
+      "source_ids": [
+        "8225858",
+        "8381404"
+      ]
+    },
+    {
+      "id": "v4-about",
+      "section": "About / introduction",
+      "cuts": [
+        {
+          "source": "5897656",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "34740373",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "5897656",
+        "34740373"
+      ]
+    },
+    {
+      "id": "v4-belief-source",
+      "section": "About / human source",
+      "cuts": [
+        {
+          "source": "9431253",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "9431253"
+      ]
+    },
+    {
+      "id": "v4-belief-value",
+      "section": "About / shared value",
+      "cuts": [
+        {
+          "source": "7981902",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "7981902"
+      ]
+    },
+    {
+      "id": "v4-belief-open",
+      "section": "About / open participation",
+      "cuts": [
+        {
+          "source": "8201291",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "8201291"
+      ]
+    },
+    {
+      "id": "v4-about-knowledge",
+      "section": "About / new knowledge",
+      "cuts": [
+        {
+          "source": "5083544",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "5083544"
+      ]
+    },
+    {
+      "id": "v4-about-skill",
+      "section": "About / learned skill",
+      "cuts": [
+        {
+          "source": "9142419",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "9142419"
+      ]
+    },
+    {
+      "id": "v4-about-perspective",
+      "section": "About / personal perspective",
+      "cuts": [
+        {
+          "source": "34506061",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "34506061"
+      ]
+    },
+    {
+      "id": "v4-about-research",
+      "section": "About / future research",
+      "cuts": [
+        {
+          "source": "8531304",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "8829373",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "8531304",
+        "8829373"
+      ]
+    },
+    {
+      "id": "v4-certificate",
+      "section": "Exchange / source certificate",
+      "cuts": [
+        {
+          "source": "27385370",
+          "start": 1,
+          "seconds": 12
+        }
+      ],
+      "source_ids": [
+        "27385370"
+      ]
+    },
+    {
+      "id": "v4-detail-software",
+      "section": "Software knowledge asset",
+      "cuts": [
+        {
+          "source": "36628014",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "36628014"
+      ]
+    },
+    {
+      "id": "v4-detail-robot",
+      "section": "Robot manipulation asset",
+      "cuts": [
+        {
+          "source": "32386519",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "32386519"
+      ]
+    },
+    {
+      "id": "v4-detail-craft",
+      "section": "Craft knowledge asset",
+      "cuts": [
+        {
+          "source": "9363330",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "9363330"
+      ]
+    },
+    {
+      "id": "v4-detail-city",
+      "section": "Urban context asset",
+      "cuts": [
+        {
+          "source": "36294727",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "36294727"
+      ]
+    },
+    {
+      "id": "v4-detail-kitchen",
+      "section": "Cooking skill asset",
+      "cuts": [
+        {
+          "source": "5657923",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "5657923"
+      ]
+    },
+    {
+      "id": "v4-loop-person",
+      "section": "Experience Model / individual perspective loop",
+      "source_ids": [
+        "6024547"
+      ],
+      "cuts": [
+        {
+          "source": "6024547",
+          "start": 1,
+          "seconds": 16
+        }
+      ]
+    },
+    {
+      "id": "v4-loop-knowledge",
+      "section": "Experience Model / new knowledge loop",
+      "source_ids": [
+        "18838532"
+      ],
+      "cuts": [
+        {
+          "source": "18838532",
+          "start": 1,
+          "seconds": 16
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "8322341": {
+      "id": "8322341",
+      "title": "Person Repairing A Clock",
+      "page": "https://www.pexels.com/video/person-repairing-a-clock-8322341/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Tima Miroshnichenko",
+      "search": "v4-skills",
+      "film": "v4-value-skill",
+      "focus": 0.5
+    },
+    "6381261": {
+      "id": "6381261",
+      "title": "Thoughtful Young Woman",
+      "page": "https://www.pexels.com/video/thoughtful-young-woman-6381261/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Liza Summer",
+      "search": "v4-reflect",
+      "film": "v4-value-perspective",
+      "focus": 0.5,
+      "desktop_focus_y": 0.32
+    },
+    "28180175": {
+      "id": "28180175",
+      "title": "Aerial view of a car driving on a road",
+      "page": "https://www.pexels.com/video/aerial-view-of-a-car-driving-on-a-road-28180175/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Oskar Gross",
+      "search": "v4-roads",
+      "film": "v4-teaser-driving",
+      "focus": 0.5
+    },
+    "4277721": {
+      "id": "4277721",
+      "title": "A Man Using A Packing Tape To Close A Box",
+      "page": "https://www.pexels.com/video/a-man-using-a-packing-tape-to-close-a-box-4277721/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Ketut Subiyanto",
+      "search": "v4-ordinary",
+      "film": "v4-teaser-tasks",
+      "focus": 0.5
+    },
+    "5321796": {
+      "id": "5321796",
+      "title": "Young Elegant Man Recording a Voice Message",
+      "page": "https://www.pexels.com/video/young-elegant-man-recording-a-voice-message-5321796/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Theo Decker",
+      "search": "v4-speech",
+      "film": "v4-teaser-voices",
+      "focus": 0.5
+    },
+    "7547572": {
+      "id": "7547572",
+      "title": "Woman Wearing Virtual Reality Headset Looking Around",
+      "page": "https://www.pexels.com/video/woman-wearing-virtual-reality-headset-looking-around-7547572/",
+      "license": "https://www.pexels.com/license/",
+      "author": "SHVETS production",
+      "search": "v4-devices",
+      "film": "v4-teaser-wearable",
+      "focus": 0.5
+    },
+    "15330792": {
+      "id": "15330792",
+      "title": "Point of View of a Car Driving along the Road",
+      "page": "https://www.pexels.com/video/point-of-view-of-a-car-driving-along-the-road-15330792/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Dimitri Baret",
+      "search": "v4-firstperson",
+      "film": "v4-driving",
+      "focus": 0.5
+    },
+    "15814794": {
+      "id": "15814794",
+      "title": "A view from inside a car as it drives through a rainy city",
+      "page": "https://www.pexels.com/video/a-view-from-inside-a-car-as-it-drives-through-a-rainy-city-15814794/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Nothing Ahead",
+      "search": "v4-weather",
+      "film": "v4-driving",
+      "focus": 0.5
+    },
+    "3913495": {
+      "id": "3913495",
+      "title": "A Person Driving a Car while Raining Wipers on Working on the Windshield",
+      "page": "https://www.pexels.com/video/a-person-driving-a-car-while-raining-wipers-on-working-on-the-windshield-3913495/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Lars Mai",
+      "search": "v4-weather",
+      "film": "v4-driving",
+      "focus": 0.5
+    },
+    "9862356": {
+      "id": "9862356",
+      "title": "A Woman Folding Clothes",
+      "page": "https://www.pexels.com/video/a-woman-folding-clothes-9862356/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Ron Lach",
+      "search": "v4search1",
+      "film": "v4-tasks",
+      "focus": 0.5
+    },
+    "7463996": {
+      "id": "7463996",
+      "title": "A Person Packing a Box Using a Red Packing Tape",
+      "page": "https://www.pexels.com/video/a-person-packing-a-box-using-a-red-packing-tape-7463996/",
+      "license": "https://www.pexels.com/license/",
+      "author": "RDNE Stock project",
+      "search": "v4-ordinary",
+      "film": "v4-tasks",
+      "focus": 0.5
+    },
+    "6391698": {
+      "id": "6391698",
+      "title": "Woman Folding Clothes",
+      "page": "https://www.pexels.com/video/woman-folding-clothes-6391698/",
+      "license": "https://www.pexels.com/license/",
+      "author": "William Fortunato",
+      "search": "v4search1",
+      "film": "v4-tasks",
+      "focus": 0.5
+    },
+    "6948558": {
+      "id": "6948558",
+      "title": "Woman Recording Voice Using Laptop and Microphone",
+      "page": "https://www.pexels.com/video/woman-recording-voice-using-laptop-and-microphone-6948558/",
+      "license": "https://www.pexels.com/license/",
+      "author": "George Milton",
+      "search": "v4-speech",
+      "film": "v4-voices",
+      "focus": 0.5,
+      "desktop_focus_y": 0.2
+    },
+    "4553939": {
+      "id": "4553939",
+      "title": "A Man Doing a Voice Recording",
+      "page": "https://www.pexels.com/video/a-man-doing-a-voice-recording-4553939/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Pavel Danilyuk",
+      "search": "v4-speech",
+      "film": "v4-voices",
+      "focus": 0.5
+    },
+    "6615050": {
+      "id": "6615050",
+      "title": "Woman Using a Virtual Reality Headset at Work",
+      "page": "https://www.pexels.com/video/woman-using-a-virtual-reality-headset-at-work-6615050/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Tima Miroshnichenko",
+      "search": "v4-devices",
+      "film": "v4-wearable",
+      "focus": 0.5,
+      "mobile_focus": 0.5
+    },
+    "6666668": {
+      "id": "6666668",
+      "title": "Hands Carrying Cooking Pot with Food",
+      "page": "https://www.pexels.com/video/hands-carrying-cooking-pot-with-food-6666668/",
+      "license": "https://www.pexels.com/license/",
+      "author": "ROMAN ODINTSOV",
+      "search": "v4-povcook",
+      "film": "v4-wearable",
+      "focus": 0.5
+    },
+    "7680114": {
+      "id": "7680114",
+      "title": "Packing Ceramics into a Box",
+      "page": "https://www.pexels.com/video/packing-ceramics-into-a-box-7680114/",
+      "license": "https://www.pexels.com/license/",
+      "author": "MART PRODUCTION",
+      "search": "v4-ordinary",
+      "film": "v4-wearable",
+      "focus": 0.5
+    },
+    "8135313": {
+      "id": "8135313",
+      "title": "A Lawyer in a Suit Talking",
+      "page": "https://www.pexels.com/video/a-lawyer-in-a-suit-talking-8135313/",
+      "license": "https://www.pexels.com/license/",
+      "author": "https://kaboompics.com/",
+      "search": "v4-law",
+      "film": "v4-expertise",
+      "focus": 0.5,
+      "mobile_focus": 0.36
+    },
+    "7426670": {
+      "id": "7426670",
+      "title": "Man Signing a Contract",
+      "page": "https://www.pexels.com/video/man-signing-a-contract-7426670/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Pavel Danilyuk",
+      "search": "v4-contracts",
+      "film": "v4-expertise",
+      "focus": 0.5
+    },
+    "4919459": {
+      "id": "4919459",
+      "title": "Friends Enjoying Coffee at Cozy Caf\u00e9",
+      "page": "https://www.pexels.com/video/faceless-people-having-a-coffee-4919459/",
+      "license": "https://www.pexels.com/license/",
+      "author": "RDNE Stock project",
+      "search": "v4-cafes",
+      "film": "v4-perspective",
+      "focus": 0.5
+    },
+    "6262598": {
+      "id": "6262598",
+      "title": "A Woman Looking Out the Window",
+      "page": "https://www.pexels.com/video/a-woman-looking-out-the-window-6262598/",
+      "license": "https://www.pexels.com/license/",
+      "author": "cottonbro studio",
+      "search": "v4-reflect",
+      "film": "v4-perspective",
+      "focus": 0.5
+    },
+    "35186918": {
+      "id": "35186918",
+      "title": "Driving on a Busy Road in Daylight",
+      "page": "https://www.pexels.com/video/driving-on-a-busy-road-in-daylight-35186918/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Nothing Ahead",
+      "search": "v4-roads",
+      "film": "v4-asset",
+      "focus": 0.5
+    },
+    "19229723": {
+      "id": "19229723",
+      "title": "A man driving a car with a dashboard and a view of the road",
+      "page": "https://www.pexels.com/video/a-man-driving-a-car-with-a-dashboard-and-a-view-of-the-road-19229723/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Matheus Bertelli",
+      "search": "v4-roads",
+      "film": "v4-asset",
+      "focus": 0.5
+    },
+    "6985493": {
+      "id": "6985493",
+      "title": "Teacher Explaining Her Lesson Through Video Call",
+      "page": "https://www.pexels.com/video/teacher-explaining-her-lesson-through-video-call-6985493/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Diva Plavalaguna",
+      "search": "v4-education",
+      "film": "v4-model-knowledge",
+      "focus": 0.5
+    },
+    "4120948": {
+      "id": "4120948",
+      "title": "A Man Writing Something about his Research",
+      "page": "https://www.pexels.com/video/a-man-writing-something-about-his-research-4120948/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Edward Jenner",
+      "search": "v4-research",
+      "film": "v4-model-knowledge",
+      "focus": 0.5
+    },
+    "7314025": {
+      "id": "7314025",
+      "title": "A Electrician is Working using Pliers and Magnifying Glass",
+      "page": "https://www.pexels.com/video/a-electrician-is-working-using-pliers-and-magnifying-glass-7314025/",
+      "license": "https://www.pexels.com/license/",
+      "author": "https://kaboompics.com/",
+      "search": "v4-skills",
+      "film": "v4-model-skill",
+      "focus": 0.5,
+      "mobile_focus": 0.65
+    },
+    "7057342": {
+      "id": "7057342",
+      "title": "Person Fixing Electronics",
+      "page": "https://www.pexels.com/video/person-fixing-electronics-7057342/",
+      "license": "https://www.pexels.com/license/",
+      "author": "M 511",
+      "search": "v4-skills",
+      "film": "v4-model-skill",
+      "focus": 0.5
+    },
+    "30485101": {
+      "id": "30485101",
+      "title": "Cozy Caf\u00e9 Gathering with Coffee Cups",
+      "page": "https://www.pexels.com/video/cozy-cafe-gathering-with-coffee-cups-30485101/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Esra Af\u015far",
+      "search": "v4-cafes",
+      "film": "v4-model-person",
+      "focus": 0.5
+    },
+    "7277923": {
+      "id": "7277923",
+      "title": "Low Angle Footage of a Woman Looking Through The Window",
+      "page": "https://www.pexels.com/video/low-angle-footage-of-a-woman-looking-through-the-window-7277923/",
+      "license": "https://www.pexels.com/license/",
+      "author": "MART PRODUCTION",
+      "search": "v4-reflect",
+      "film": "v4-model-person",
+      "focus": 0.5
+    },
+    "36673526": {
+      "id": "36673526",
+      "title": "Aerial View of Bustling City Crosswalk",
+      "page": "https://www.pexels.com/video/aerial-view-of-bustling-city-crosswalk-36673526/",
+      "license": "https://www.pexels.com/license/",
+      "author": "G\u00fcl I\u015f\u0131k",
+      "search": "v4-city",
+      "film": "v4-future",
+      "focus": 0.5
+    },
+    "6587456": {
+      "id": "6587456",
+      "title": "People Working Together",
+      "page": "https://www.pexels.com/video/people-working-together-6587456/",
+      "license": "https://www.pexels.com/license/",
+      "author": "brahim el ghamri",
+      "search": "v4-collaboration",
+      "film": "v4-future",
+      "focus": 0.5
+    },
+    "8774845": {
+      "id": "8774845",
+      "title": "A Group of Friends Smiling Together",
+      "page": "https://www.pexels.com/video/a-group-of-friends-smiling-together-8774845/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Kampus Production",
+      "search": "v4-humanity",
+      "film": "v4-future",
+      "focus": 0.5
+    },
+    "5734830": {
+      "id": "5734830",
+      "title": "Teacher Teaching in the Board",
+      "page": "https://www.pexels.com/video/teacher-teaching-in-the-board-5734830/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Pavel Danilyuk",
+      "search": "v4-education",
+      "film": "v4-usecases",
+      "focus": 0.5
+    },
+    "5176974": {
+      "id": "5176974",
+      "title": "Person Using a Lawn Mower",
+      "page": "https://www.pexels.com/video/person-using-a-lawn-mower-5176974/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Pawel Perzanowski",
+      "search": "v4-firstperson",
+      "film": "v4-usecases",
+      "focus": 0.5
+    },
+    "7599935": {
+      "id": "7599935",
+      "title": "A Woman Doing a Podcast",
+      "page": "https://www.pexels.com/video/a-woman-doing-a-podcast-7599935/",
+      "license": "https://www.pexels.com/license/",
+      "author": "cottonbro studio",
+      "search": "v4-speech",
+      "film": "v4-usecases",
+      "focus": 0.5,
+      "desktop_focus_y": 0.23
+    },
+    "6563891": {
+      "id": "6563891",
+      "title": "People Working in the Office",
+      "page": "https://www.pexels.com/video/people-working-in-the-office-6563891/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Mikhail Nilov",
+      "search": "v4-collaboration",
+      "film": "v4-market",
+      "focus": 0.5
+    },
+    "7989700": {
+      "id": "7989700",
+      "title": "Close Up Shot of a Person Typing on the Laptop",
+      "page": "https://www.pexels.com/video/close-up-shot-of-a-person-typing-on-the-laptop-7989700/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Mikhail Nilov",
+      "search": "v4-code",
+      "film": "v4-market",
+      "focus": 0.5
+    },
+    "5741022": {
+      "id": "5741022",
+      "title": "Young Adult Working in a Science Lab",
+      "page": "https://www.pexels.com/video/young-adult-working-in-a-science-lab-5741022/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Artem Podrez",
+      "search": "v4-research",
+      "film": "v4-requests",
+      "focus": 0.5,
+      "desktop_focus_y": 0.22
+    },
+    "6773473": {
+      "id": "6773473",
+      "title": "People in the Office Having Discussion",
+      "page": "https://www.pexels.com/video/people-in-the-office-having-discussion-6773473/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Kindel Media",
+      "search": "v4-collaboration",
+      "film": "v4-requests",
+      "focus": 0.5
+    },
+    "7690405": {
+      "id": "7690405",
+      "title": "Woman Setting Up a Smartphone To Record Herself",
+      "page": "https://www.pexels.com/video/woman-setting-up-a-smartphone-to-record-herself-7690405/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Polina Tankilevitch",
+      "search": "v4-capture",
+      "film": "v4-contribute",
+      "focus": 0.5
+    },
+    "8360260": {
+      "id": "8360260",
+      "title": "Man Recording Himself in a Smartphone",
+      "page": "https://www.pexels.com/video/man-recording-himself-in-a-smartphone-8360260/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Ron Lach",
+      "search": "v4-capture",
+      "film": "v4-contribute",
+      "focus": 0.5
+    },
+    "1085656": {
+      "id": "1085656",
+      "title": "Blue Colored Cables",
+      "page": "https://www.pexels.com/video/blue-colored-cables-1085656/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Dima Krivoy",
+      "search": "v4-network",
+      "film": "v4-protocol",
+      "focus": 0.5
+    },
+    "5520043": {
+      "id": "5520043",
+      "title": "A Woman Signing a Contract",
+      "page": "https://www.pexels.com/video/a-woman-signing-a-contract-5520043/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Pavel Danilyuk",
+      "search": "v4-contracts",
+      "film": "v4-protocol",
+      "focus": 0.5
+    },
+    "8225858": {
+      "id": "8225858",
+      "title": "A Bored Face of a Woman",
+      "page": "https://www.pexels.com/video/a-bored-face-of-a-woman-8225858/",
+      "license": "https://www.pexels.com/license/",
+      "author": "ArtHouse Studio",
+      "search": "v4-reflect",
+      "film": "v4-research",
+      "focus": 0.5
+    },
+    "8381404": {
+      "id": "8381404",
+      "title": "Scientist Taking Notes of the Results",
+      "page": "https://www.pexels.com/video/scientist-taking-notes-of-the-results-8381404/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Pavel Danilyuk",
+      "search": "v4-research",
+      "film": "v4-research",
+      "focus": 0.5
+    },
+    "5897656": {
+      "id": "5897656",
+      "title": "Teacher Explaining a Lesson",
+      "page": "https://www.pexels.com/video/teacher-explaining-a-lesson-5897656/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Katerina Holmes",
+      "search": "v4-education",
+      "film": "v4-about",
+      "focus": 0.5,
+      "desktop_focus_y": 0.25
+    },
+    "34740373": {
+      "id": "34740373",
+      "title": "Craftsman Repairing Leather Bag Zipper",
+      "page": "https://www.pexels.com/video/craftsman-repairing-leather-bag-zipper-34740373/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Sururi Ball\u0131da\u011f Director",
+      "search": "v4-skills",
+      "film": "v4-about",
+      "focus": 0.5
+    },
+    "9431253": {
+      "id": "9431253",
+      "title": "A Person Fixing Electronic",
+      "page": "https://www.pexels.com/video/a-person-fixing-electronic-9431253/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Mikhail Nilov",
+      "search": "v4-skills",
+      "film": "v4-belief-source",
+      "focus": 0.5
+    },
+    "7981902": {
+      "id": "7981902",
+      "title": "Signing of Contract",
+      "page": "https://www.pexels.com/video/signing-of-contract-7981902/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Kindel Media",
+      "search": "v4-contracts",
+      "film": "v4-belief-value",
+      "focus": 0.5
+    },
+    "8201291": {
+      "id": "8201291",
+      "title": "People Working in an Office",
+      "page": "https://www.pexels.com/video/people-working-in-an-office-8201291/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Kampus Production",
+      "search": "v4-collaboration",
+      "film": "v4-belief-open",
+      "focus": 0.5,
+      "desktop_focus_y": 0.3
+    },
+    "5083544": {
+      "id": "5083544",
+      "title": "A person is typing on a computer",
+      "page": "https://www.pexels.com/video/a-person-is-typing-on-a-computer-5083544/",
+      "license": "https://www.pexels.com/license/",
+      "author": "cottonbro studio",
+      "search": "v4-code",
+      "film": "v4-about-knowledge",
+      "focus": 0.5
+    },
+    "9142419": {
+      "id": "9142419",
+      "title": "A Woman Folding Clothes",
+      "page": "https://www.pexels.com/video/a-woman-folding-clothes-9142419/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Timur Weber",
+      "search": "v4search1",
+      "film": "v4-about-skill",
+      "focus": 0.5
+    },
+    "34506061": {
+      "id": "34506061",
+      "title": "Sharing Turkish Coffee and Lemonade with Friends",
+      "page": "https://www.pexels.com/video/sharing-turkish-coffee-and-lemonade-with-friends-34506061/",
+      "license": "https://www.pexels.com/license/",
+      "author": "hatice ya\u011fc\u0131\u0131",
+      "search": "v4-cafes",
+      "film": "v4-about-perspective",
+      "focus": 0.5
+    },
+    "8531304": {
+      "id": "8531304",
+      "title": "A Scientist Observing A Specimen Under A Microscope",
+      "page": "https://www.pexels.com/video/a-scientist-observing-a-specimen-under-a-microscope-8531304/",
+      "license": "https://www.pexels.com/license/",
+      "author": "olia danilevich",
+      "search": "v4-research",
+      "film": "v4-about-research",
+      "focus": 0.5,
+      "desktop_focus_y": 0.3
+    },
+    "8829373": {
+      "id": "8829373",
+      "title": "Man Wearing Personal Protective Equipment Observing the Water on the Erlenmeyer Flask",
+      "page": "https://www.pexels.com/video/man-wearing-personal-protective-equipment-observing-the-water-on-the-erlenmeyer-flask-8829373/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Gustavo Fring",
+      "search": "v4-research",
+      "film": "v4-about-research",
+      "focus": 0.5
+    },
+    "27385370": {
+      "id": "27385370",
+      "title": "A person typing on a laptop keyboard",
+      "page": "https://www.pexels.com/video/a-person-typing-on-a-laptop-keyboard-27385370/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Diyorbek Mirzamakhmudov",
+      "search": "v4-code",
+      "film": "v4-certificate",
+      "focus": 0.5
+    },
+    "36628014": {
+      "id": "36628014",
+      "title": "Tech Workspace Coding and Programming",
+      "page": "https://www.pexels.com/video/tech-workspace-coding-and-programming-36628014/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Jakub Zerdzicki",
+      "search": "v4-code",
+      "film": "v4-detail-software",
+      "focus": 0.5
+    },
+    "32386519": {
+      "id": "32386519",
+      "title": "Industrial Robotic Arm Operating in a Laboratory",
+      "page": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Usman AbdulrasheedGambo",
+      "search": "v4-robots",
+      "film": "v4-detail-robot",
+      "focus": 0.5
+    },
+    "9363330": {
+      "id": "9363330",
+      "title": "A Potter Scraping the Bottom Part of a Bowl while Spinning on a Pottery Wheel",
+      "page": "https://www.pexels.com/video/a-potter-scraping-the-bottom-part-of-a-bowl-while-spinning-on-a-pottery-wheel-9363330/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Mikhail Nilov",
+      "search": "v4-potter",
+      "film": "v4-detail-craft",
+      "focus": 0.5
+    },
+    "5657923": {
+      "id": "5657923",
+      "title": "Close-Up View of a Person Slicing Up a Vegetable",
+      "page": "https://www.pexels.com/video/close-up-view-of-a-person-slicing-up-a-vegetable-5657923/",
+      "license": "https://www.pexels.com/license/",
+      "author": "ROMAN ODINTSOV",
+      "search": "v4-kitchen2",
+      "film": "v4-detail-kitchen",
+      "focus": 0.5
+    },
+    "6024547": {
+      "id": "6024547",
+      "title": "People Talking While Drinking Coffee",
+      "page": "https://www.pexels.com/video/people-talking-while-drinking-coffee-6024547/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Pavel Danilyuk",
+      "search": "v4-cafes",
+      "film": "v4-loop-person",
+      "focus": 0.5
+    },
+    "18838532": {
+      "id": "18838532",
+      "title": "A person typing on a laptop computer",
+      "page": "https://www.pexels.com/video/a-person-typing-on-a-laptop-computer-18838532/",
+      "license": "https://www.pexels.com/license/",
+      "author": "indra projects",
+      "search": "v4-code",
+      "film": "v4-loop-knowledge",
+      "focus": 0.5
+    },
+    "8375434": {
+      "id": "8375434",
+      "title": "Doctor Using Laptop for Online Consultation",
+      "page": "https://www.pexels.com/video/doctor-using-laptop-for-online-consultation-8375434/",
+      "license": "https://www.pexels.com/license/",
+      "author": "Tima Miroshnichenko",
+      "search": "v4-expert",
+      "film": "v4-value-knowledge",
+      "focus": 0.5,
+      "desktop_zoom": 1.8,
+      "desktop_focus_y": 0.85
+    },
+    "36294727": {
+      "id": "36294727",
+      "title": "Bustling Street Scene in Urban South Korea",
+      "page": "https://www.pexels.com/video/bustling-street-scene-in-urban-south-korea-36294727/",
+      "license": "https://www.pexels.com/license/",
+      "author": "FREE VIDEO HAPPY",
+      "search": "Korean urban setting",
+      "film": "v4-detail-city",
+      "focus": 0.5
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "appId": "com.experloom.app",
+  "appName": "Experloom",
+  "webDir": "www",
+  "backgroundColor": "#f3eee4",
+  "server": { "url": "https://experloom.com", "androidScheme": "https" }
+}

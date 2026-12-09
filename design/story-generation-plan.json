@@ -1,0 +1,33 @@
+{
+  "provider": "fal.ai",
+  "image_model": "fal-ai/flux-pro/v1.1-ultra",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+  "scenes": {
+    "human": {
+      "purpose": "Human intelligence has a human source.",
+      "image": "Cinematic photographic realism, premium editorial campaign about human knowledge and AI. Black, ivory, mineral green, very restrained acid-chartreuse light. Natural people and real materials. 16:9 composition with the main subject on the right and deep dark negative space on the left for web typography. No words, letters, labels, interface text, logos, watermarks, currency symbols, holographic brains, or blue cyberpunk. Intimate 35mm portrait of a thoughtful Korean adult engineer at the edge of a workshop. Eyes sharp, natural skin, soft side lighting, an authentic unposed expression. An unfinished notebook and a small precision tool are softly visible below the frame.",
+      "motion": "One continuous close portrait. The engineer looks from their work toward the lens, with a small thoughtful blink. A very slow camera push. Fine facial movements, calm breathing, natural eyes and anatomy. No cuts or visual transformations."
+    },
+    "knowledge": {
+      "purpose": "New knowledge appears when someone tries something the manual cannot answer.",
+      "image": "Cinematic photographic realism, premium editorial campaign about human knowledge and AI. Black, ivory, mineral green, very restrained acid-chartreuse light. Natural people and real materials. 16:9 composition with the main subject on the right and deep dark negative space on the left for web typography. No words, letters, labels, interface text, logos, watermarks, currency symbols, holographic brains, or blue cyberpunk. Over-shoulder documentary photograph of an adult developer working at an unbranded laptop, a hand making a note after diagnosing a difficult API error. Screen contains abstract defocused code, never readable. Real office, tactile keyboard and paper, focused human judgment.",
+      "motion": "Single continuous shot: the developer types briefly, pauses to consider the screen, then makes a short mark in the notebook. Slow lateral camera movement. Keep the monitor abstract and defocused. Believable hands and typing. No generated words or interface graphics."
+    },
+    "robotics": {
+      "purpose": "Physical skills include correction, pressure, timing, and recovery.",
+      "image": "Cinematic photographic realism, premium editorial campaign about human knowledge and AI. Black, ivory, mineral green, very restrained acid-chartreuse light. Natural people and real materials. 16:9 composition with the main subject on the right and deep dark negative space on the left for web typography. No words, letters, labels, interface text, logos, watermarks, currency symbols, holographic brains, or blue cyberpunk. Close documentary shot of an adult robotics engineer gently demonstrating how to lift a ripe tomato beside a small real robotic gripper on a laboratory workbench. Focus on the human hand supporting the fragile object and the gripper observing beside it. Quiet natural light, real industrial materials.",
+      "motion": "A continuous six-second demonstration: the human fingers gently support the tomato, correct a small slip, and stabilize it. The gripper makes one subtle parallel movement. Camera drifts slowly. Physically plausible contact, no floating objects, no extra fingers, no cuts."
+    },
+    "perspective": {
+      "purpose": "Everyday experience is personal, including use of wearable technology.",
+      "image": "Cinematic photographic realism, premium editorial campaign about human knowledge and AI. Black, ivory, mineral green, very restrained acid-chartreuse light. Natural people and real materials. 16:9 composition with the main subject on the right and deep dark negative space on the left for web typography. No words, letters, labels, interface text, logos, watermarks, currency symbols, holographic brains, or blue cyberpunk. Candid documentary photograph of an adult wearing ordinary unbranded black smart glasses on a lively Busan street. Three-quarter close profile, their eyes visible behind clear lenses. They pause to understand a busy crossing. Pedestrians and warm storefront light remain gently blurred, no readable signs.",
+      "motion": "Continuous shot: the person pauses, gently adjusts the glasses, looks toward the crossing and takes a measured step. Background pedestrians move naturally. The camera stays close and steady. Subtle realistic expression, no overlay graphics, no changes of identity."
+    },
+    "connection": {
+      "purpose": "People and AI teams exchange useful knowledge, with value returned to its source.",
+      "image": "Cinematic photographic realism, premium editorial campaign about human knowledge and AI. Black, ivory, mineral green, very restrained acid-chartreuse light. Natural people and real materials. 16:9 composition with the main subject on the right and deep dark negative space on the left for web typography. No words, letters, labels, interface text, logos, watermarks, currency symbols, holographic brains, or blue cyberpunk. Macro photographic scene of two real adult hands reaching toward one another across a dark studio table. Between them a single delicate bundle of illuminated optical fibers rests on the table, warm ivory with a tiny chartreuse glow. A physical metaphor for a knowledge exchange, sophisticated and tactile.",
+      "motion": "One continuous elegant shot. The first person gently slides the small bundle of optical fibers across the table toward the other hand, which receives it. Soft light travels through the fibers. Very slow camera push, realistic human hands and physical contact. No cuts, coins, labels, or generated words."
+    }
+  },
+  "status": "Prompts prepared; generation has not been completed."
+}

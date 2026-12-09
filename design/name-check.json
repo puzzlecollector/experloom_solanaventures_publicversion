@@ -1,0 +1,20 @@
+[
+  {
+    "domain": "experloom.com",
+    "status": 404,
+    "url": "https://rdap.verisign.com/com/v1/domain/experloom.com",
+    "checked_utc": "2026-12-01T05:46:58.428206+00:00"
+  },
+  {
+    "domain": "experloom.ai",
+    "status": 404,
+    "url": "https://rdap.identitydigital.services/rdap/domain/experloom.ai",
+    "checked_utc": "2026-12-01T05:46:58.931561+00:00"
+  },
+  {
+    "domain": "verilived.com",
+    "status": 404,
+    "url": "https://rdap.verisign.com/com/v1/domain/verilived.com",
+    "checked_utc": "2026-12-01T05:46:59.939842+00:00"
+  }
+]

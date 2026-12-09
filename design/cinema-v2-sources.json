@@ -1,0 +1,104 @@
+{
+  "human": {
+    "id": "5336777",
+    "fps": 25,
+    "author": "Andy Barbour",
+    "slug": "close-up-video-of-a-woman-opening-and-closing-her-eyes",
+    "page": "https://www.pexels.com/video/close-up-video-of-a-woman-opening-and-closing-her-eyes-5336777/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 13.88
+  },
+  "knowledge": {
+    "id": "854053",
+    "fps": 25,
+    "author": "Coverr",
+    "slug": "typing-of-codes",
+    "page": "https://www.pexels.com/video/typing-of-codes-854053/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 15.08
+  },
+  "perspective": {
+    "id": "8226085",
+    "fps": 25,
+    "author": "ArtHouse Studio",
+    "slug": "woman-with-her-eyes-closed",
+    "page": "https://www.pexels.com/video/woman-with-her-eyes-closed-8226085/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 6.25
+  },
+  "robotics": {
+    "id": "9029257",
+    "fps": 30,
+    "author": "Kindel Media",
+    "slug": "a-person-petting-and-touching-a-robot-toy",
+    "page": "https://www.pexels.com/video/a-person-petting-and-touching-a-robot-toy-9029257/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 15.04
+  },
+  "connection": {
+    "id": "6153459",
+    "fps": 25,
+    "author": "cottonbro studio",
+    "slug": "a-touch-of-human-and-prosthetic-arms",
+    "page": "https://www.pexels.com/video/a-touch-of-human-and-prosthetic-arms-6153459/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 5.8
+  },
+  "robotlab": {
+    "id": "8328048",
+    "fps": 25,
+    "author": "Pavel Danilyuk",
+    "slug": "a-man-and-a-woman-looking-at-a-robotic-arm",
+    "page": "https://www.pexels.com/video/a-man-and-a-woman-looking-at-a-robotic-arm-8328048/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 12.72
+  },
+  "professional": {
+    "id": "8731198",
+    "fps": 25,
+    "author": "Mikhail Nilov",
+    "slug": "a-businessman-talking-to-his-lawyer-while-sitting-at-a-table",
+    "page": "https://www.pexels.com/video/a-businessman-talking-to-his-lawyer-while-sitting-at-a-table-8731198/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 11.64
+  },
+  "developer": {
+    "id": "31155915",
+    "fps": 60,
+    "author": "Azhaan Bashmil",
+    "slug": "programmer-coding-on-computer-at-night",
+    "download_url": "https://videos.pexels.com/video-files/31155915/13312023_1920_1080_60fps.mp4",
+    "page": "https://www.pexels.com/video/programmer-coding-on-computer-at-night-31155915/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 5.939267
+  },
+  "kitchen": {
+    "id": "5020484",
+    "fps": 30,
+    "author": "martha chinyere",
+    "slug": "person-chopping-the-ingredients",
+    "page": "https://www.pexels.com/video/person-chopping-the-ingredients-5020484/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 49.2492
+  },
+  "wearable": {
+    "id": "7942933",
+    "fps": 25,
+    "author": "VAZHNIK",
+    "slug": "a-woman-wearing-virtual-reality-headset",
+    "page": "https://www.pexels.com/video/a-woman-wearing-virtual-reality-headset-7942933/",
+    "license": "https://www.pexels.com/license/",
+    "download_url": "https://videos.pexels.com/video-files/7942933/7942933-hd_2048_1080_25fps.mp4",
+    "source_seconds": 7.64
+  },
+  "cafe": {
+    "id": "9047393",
+    "fps": 24,
+    "author": "Mike Jones",
+    "slug": "a-man-and-woman-having-conversation-while-drinking-coffee",
+    "portrait": true,
+    "page": "https://www.pexels.com/video/a-man-and-woman-having-conversation-while-drinking-coffee-9047393/",
+    "license": "https://www.pexels.com/license/",
+    "source_seconds": 10.01
+  }
+}

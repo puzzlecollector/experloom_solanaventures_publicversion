@@ -1,0 +1,274 @@
+{
+  "films": [
+    {
+      "name": "v2-manifesto",
+      "duration": 32.0,
+      "cuts": [
+        {
+          "source": "human",
+          "start": 0,
+          "duration": 4
+        },
+        {
+          "source": "knowledge",
+          "start": 2,
+          "duration": 4
+        },
+        {
+          "source": "robotlab",
+          "start": 1,
+          "duration": 4
+        },
+        {
+          "source": "kitchen",
+          "start": 14,
+          "duration": 4
+        },
+        {
+          "source": "professional",
+          "start": 1,
+          "duration": 4
+        },
+        {
+          "source": "wearable",
+          "start": 0,
+          "duration": 4
+        },
+        {
+          "source": "cafe",
+          "start": 1,
+          "duration": 4
+        },
+        {
+          "source": "connection",
+          "start": 0,
+          "duration": 4
+        }
+      ],
+      "mp4_bytes": 9549114,
+      "webm_bytes": 7394697
+    },
+    {
+      "name": "v2-source",
+      "duration": 18.0,
+      "cuts": [
+        {
+          "source": "human",
+          "start": 2,
+          "duration": 5
+        },
+        {
+          "source": "knowledge",
+          "start": 4,
+          "duration": 4
+        },
+        {
+          "source": "professional",
+          "start": 3,
+          "duration": 5
+        },
+        {
+          "source": "connection",
+          "start": 0,
+          "duration": 4
+        }
+      ],
+      "mp4_bytes": 4861573,
+      "webm_bytes": 3091514
+    },
+    {
+      "name": "v2-api",
+      "duration": 18.0,
+      "cuts": [
+        {
+          "source": "knowledge",
+          "start": 0,
+          "duration": 6
+        },
+        {
+          "source": "developer",
+          "start": 0,
+          "duration": 4
+        },
+        {
+          "source": "knowledge",
+          "start": 8,
+          "duration": 5
+        },
+        {
+          "source": "human",
+          "start": 8,
+          "duration": 3
+        }
+      ],
+      "mp4_bytes": 3919956,
+      "webm_bytes": 2309858
+    },
+    {
+      "name": "v2-motion",
+      "duration": 20.0,
+      "cuts": [
+        {
+          "source": "robotlab",
+          "start": 0,
+          "duration": 7
+        },
+        {
+          "source": "kitchen",
+          "start": 14,
+          "duration": 7
+        },
+        {
+          "source": "robotics",
+          "start": 5,
+          "duration": 6
+        }
+      ],
+      "mp4_bytes": 5407214,
+      "webm_bytes": 3367652
+    },
+    {
+      "name": "v2-judgment",
+      "duration": 18.0,
+      "cuts": [
+        {
+          "source": "professional",
+          "start": 0,
+          "duration": 7
+        },
+        {
+          "source": "human",
+          "start": 4,
+          "duration": 5
+        },
+        {
+          "source": "professional",
+          "start": 6,
+          "duration": 6
+        }
+      ],
+      "mp4_bytes": 6598399,
+      "webm_bytes": 4209773
+    },
+    {
+      "name": "v2-perspective",
+      "duration": 18.0,
+      "cuts": [
+        {
+          "source": "cafe",
+          "start": 1,
+          "duration": 7
+        },
+        {
+          "source": "human",
+          "start": 4,
+          "duration": 5
+        },
+        {
+          "source": "perspective",
+          "start": 0,
+          "duration": 6
+        }
+      ],
+      "mp4_bytes": 10821609,
+      "webm_bytes": 10024178
+    },
+    {
+      "name": "v2-wearable",
+      "duration": 18.0,
+      "cuts": [
+        {
+          "source": "wearable",
+          "start": 0,
+          "duration": 7
+        },
+        {
+          "source": "perspective",
+          "start": 0,
+          "duration": 6
+        },
+        {
+          "source": "wearable",
+          "start": 3,
+          "duration": 5
+        }
+      ],
+      "mp4_bytes": 7407065,
+      "webm_bytes": 5428052
+    },
+    {
+      "name": "v2-exchange",
+      "duration": 20.0,
+      "cuts": [
+        {
+          "source": "knowledge",
+          "start": 3,
+          "duration": 4
+        },
+        {
+          "source": "professional",
+          "start": 2,
+          "duration": 4
+        },
+        {
+          "source": "cafe",
+          "start": 1,
+          "duration": 4
+        },
+        {
+          "source": "robotlab",
+          "start": 4,
+          "duration": 4
+        },
+        {
+          "source": "connection",
+          "start": 0,
+          "duration": 4
+        }
+      ],
+      "mp4_bytes": 6238577,
+      "webm_bytes": 5086981
+    },
+    {
+      "name": "v2-future",
+      "duration": 24.0,
+      "cuts": [
+        {
+          "source": "human",
+          "start": 4,
+          "duration": 4
+        },
+        {
+          "source": "robotlab",
+          "start": 5,
+          "duration": 4
+        },
+        {
+          "source": "wearable",
+          "start": 2,
+          "duration": 4
+        },
+        {
+          "source": "kitchen",
+          "start": 22,
+          "duration": 4
+        },
+        {
+          "source": "cafe",
+          "start": 4,
+          "duration": 4
+        },
+        {
+          "source": "connection",
+          "start": 1,
+          "duration": 4
+        }
+      ],
+      "mp4_bytes": 7633633,
+      "webm_bytes": 6493106
+    }
+  ],
+  "source_count": 11,
+  "purpose": "Editorial illustration of Experloom use cases; on-page labels and telemetry are illustrative, not measurements from these actors.",
+  "generated_with_ai": false
+}

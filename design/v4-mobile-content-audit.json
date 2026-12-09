@@ -1,0 +1,999 @@
+[
+  {
+    "route": "/",
+    "missing": [
+      {
+        "key": "46:AI LEARNED FROM US.",
+        "text": "AI LEARNED FROM US.",
+        "hidden": "hero-second-message",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "47:It\u2019s time the value came",
+        "text": "It\u2019s time the value came",
+        "hidden": "hero-second-message",
+        "tag": "H2",
+        "cls": ""
+      },
+      {
+        "key": "49:back to us.",
+        "text": "back to us.",
+        "hidden": "hero-second-message",
+        "tag": "EM",
+        "cls": ""
+      },
+      {
+        "key": "50:Human-origin knowledge. Shared ownership records. LIVD payments that return value to the source.",
+        "text": "Human-origin knowledge. Shared ownership records. LIVD payments that return value to the source.",
+        "hidden": "hero-second-message",
+        "tag": "P",
+        "cls": ""
+      },
+      {
+        "key": "64:ORIGINAL SOURCE",
+        "text": "ORIGINAL SOURCE",
+        "hidden": "hero-source-widget",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "65:Human. Always.",
+        "text": "Human. Always.",
+        "hidden": "hero-source-widget",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "68:Knowledge",
+        "text": "Knowledge",
+        "hidden": "hero-source-widget",
+        "tag": "LI",
+        "cls": ""
+      },
+      {
+        "key": "71:Physical skill",
+        "text": "Physical skill",
+        "hidden": "hero-source-widget",
+        "tag": "LI",
+        "cls": ""
+      },
+      {
+        "key": "74:Lived perspective",
+        "text": "Lived perspective",
+        "hidden": "hero-source-widget",
+        "tag": "LI",
+        "cls": ""
+      },
+      {
+        "key": "77:YOUR EXPERIENCE HAS VALUE",
+        "text": "YOUR EXPERIENCE HAS VALUE",
+        "hidden": "hero-source-widget",
+        "tag": "SPAN",
+        "cls": "source-widget-footer"
+      },
+      {
+        "key": "91:00:36",
+        "text": "00:36",
+        "hidden": "SMALL",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "92:ETHEREUM COMPATIBLE \u00b7 LIVD / ERC-20",
+        "text": "ETHEREUM COMPATIBLE \u00b7 LIVD / ERC-20",
+        "hidden": "hero-network-label",
+        "tag": "SPAN",
+        "cls": "hero-network-label"
+      },
+      {
+        "key": "101:KNOWLEDGE IS HUMAN. VALUE SHOULD BE, TOO.",
+        "text": "KNOWLEDGE IS HUMAN. VALUE SHOULD BE, TOO.",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "210:EXAMPLE BRIEFS / DEMO REWARDS",
+        "text": "EXAMPLE BRIEFS / DEMO REWARDS",
+        "hidden": "cinema-example-tag",
+        "tag": "SPAN",
+        "cls": "cinema-example-tag"
+      },
+      {
+        "key": "350:FOUR EVERYDAY WAYS IN",
+        "text": "FOUR EVERYDAY WAYS IN",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "421:ILLUSTRATIVE OPPORTUNITY",
+        "text": "ILLUSTRATIVE OPPORTUNITY",
+        "hidden": "cinema-example-tag",
+        "tag": "SPAN",
+        "cls": "cinema-example-tag"
+      },
+      {
+        "key": "501:Find a matching brief",
+        "text": "Find a matching brief",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": "active"
+      },
+      {
+        "key": "504:01",
+        "text": "01",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "505:Share an eligible clip",
+        "text": "Share an eligible clip",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "508:02",
+        "text": "02",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "509:Get paid if accepted",
+        "text": "Get paid if accepted",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "512:03",
+        "text": "03",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "524:ILLUSTRATIVE OPPORTUNITY",
+        "text": "ILLUSTRATIVE OPPORTUNITY",
+        "hidden": "cinema-example-tag",
+        "tag": "SPAN",
+        "cls": "cinema-example-tag"
+      },
+      {
+        "key": "603:Pick a simple task",
+        "text": "Pick a simple task",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": "active"
+      },
+      {
+        "key": "606:01",
+        "text": "01",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "607:Keep the useful correction",
+        "text": "Keep the useful correction",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "610:02",
+        "text": "02",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "611:Teach a reusable sequence",
+        "text": "Teach a reusable sequence",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "614:03",
+        "text": "03",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "626:ILLUSTRATIVE OPPORTUNITY",
+        "text": "ILLUSTRATIVE OPPORTUNITY",
+        "hidden": "cinema-example-tag",
+        "tag": "SPAN",
+        "cls": "cinema-example-tag"
+      },
+      {
+        "key": "728:Speak naturally",
+        "text": "Speak naturally",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": "active"
+      },
+      {
+        "key": "731:01",
+        "text": "01",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "732:Add the meaning",
+        "text": "Add the meaning",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "735:02",
+        "text": "02",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "736:Help AI understand",
+        "text": "Help AI understand",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "739:03",
+        "text": "03",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "751:ILLUSTRATIVE OPPORTUNITY",
+        "text": "ILLUSTRATIVE OPPORTUNITY",
+        "hidden": "cinema-example-tag",
+        "tag": "SPAN",
+        "cls": "cinema-example-tag"
+      },
+      {
+        "key": "832:Share what you see",
+        "text": "Share what you see",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": "active"
+      },
+      {
+        "key": "835:01",
+        "text": "01",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "836:Explain what you mean",
+        "text": "Explain what you mean",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "839:02",
+        "text": "02",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "840:Show whether it helped",
+        "text": "Show whether it helped",
+        "hidden": "cinema-phases",
+        "tag": "DIV",
+        "cls": ""
+      },
+      {
+        "key": "843:03",
+        "text": "03",
+        "hidden": "cinema-phases",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1080:0 1",
+        "text": "0 1",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": "rail-index"
+      },
+      {
+        "key": "1081:Capture",
+        "text": "Capture",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1085:0 2",
+        "text": "0 2",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": "rail-index"
+      },
+      {
+        "key": "1086:Add context",
+        "text": "Add context",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1090:0 3",
+        "text": "0 3",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": "rail-index"
+      },
+      {
+        "key": "1091:Choose rights",
+        "text": "Choose rights",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1095:0 4",
+        "text": "0 4",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": "rail-index"
+      },
+      {
+        "key": "1096:Record the asset",
+        "text": "Record the asset",
+        "hidden": "story-rail ",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1104:ILLUSTRATIVE SETTLEMENT",
+        "text": "ILLUSTRATIVE SETTLEMENT",
+        "hidden": "simulation-stamp",
+        "tag": "SPAN",
+        "cls": "simulation-stamp"
+      },
+      {
+        "key": "1138:PAYMENT",
+        "text": "PAYMENT",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1169:YOUR SHARE",
+        "text": "YOUR SHARE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1202:\u2197 ERC-20",
+        "text": "\u2197 ERC-20",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1207:Why a blockchain?",
+        "text": "Why a blockchain?",
+        "hidden": "story-text-link",
+        "tag": "A",
+        "cls": "story-text-link"
+      },
+      {
+        "key": "1243:A RESEARCH DIRECTION",
+        "text": "A RESEARCH DIRECTION",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1381:01",
+        "text": "01",
+        "hidden": "knowledge-number",
+        "tag": "SPAN",
+        "cls": "knowledge-number"
+      },
+      {
+        "key": "1384:HUMAN SOURCE",
+        "text": "HUMAN SOURCE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1410:CONTRIBUTED BY",
+        "text": "CONTRIBUTED BY",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1411:Alex Morgan",
+        "text": "Alex Morgan",
+        "hidden": "knowledge-source",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "1412:Consenting dashcam contributor",
+        "text": "Consenting dashcam contributor",
+        "hidden": "knowledge-source",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "1413:Illustrative asset",
+        "text": "Illustrative asset",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": "knowledge-source-mark"
+      },
+      {
+        "key": "1429:02",
+        "text": "02",
+        "hidden": "knowledge-number",
+        "tag": "SPAN",
+        "cls": "knowledge-number"
+      },
+      {
+        "key": "1432:HUMAN SOURCE",
+        "text": "HUMAN SOURCE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1457:CONTRIBUTED BY",
+        "text": "CONTRIBUTED BY",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1458:Jordan Lee",
+        "text": "Jordan Lee",
+        "hidden": "knowledge-source",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "1459:Everyday task demonstrator",
+        "text": "Everyday task demonstrator",
+        "hidden": "knowledge-source",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "1460:Illustrative asset",
+        "text": "Illustrative asset",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": "knowledge-source-mark"
+      },
+      {
+        "key": "1476:03",
+        "text": "03",
+        "hidden": "knowledge-number",
+        "tag": "SPAN",
+        "cls": "knowledge-number"
+      },
+      {
+        "key": "1479:HUMAN SOURCE",
+        "text": "HUMAN SOURCE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1504:CONTRIBUTED BY",
+        "text": "CONTRIBUTED BY",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1505:Sam Rivera",
+        "text": "Sam Rivera",
+        "hidden": "knowledge-source",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "1506:Consenting voice contributor",
+        "text": "Consenting voice contributor",
+        "hidden": "knowledge-source",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "1507:Illustrative asset",
+        "text": "Illustrative asset",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": "knowledge-source-mark"
+      },
+      {
+        "key": "1610:experloom",
+        "text": "experloom",
+        "hidden": "brand ",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "1611:.",
+        "text": ".",
+        "hidden": "brand ",
+        "tag": "SPAN",
+        "cls": "brand-period"
+      },
+      {
+        "key": "1612:LIVED EXPERIENCE. REAL VALUE.",
+        "text": "LIVED EXPERIENCE. REAL VALUE.",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      }
+    ]
+  },
+  {
+    "route": "/protocol",
+    "missing": [
+      {
+        "key": "31:PAYMENT + REGISTRY + CONTENT",
+        "text": "PAYMENT + REGISTRY + CONTENT",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "256:ILLUSTRATIVE SETTLEMENT",
+        "text": "ILLUSTRATIVE SETTLEMENT",
+        "hidden": "simulation-stamp",
+        "tag": "SPAN",
+        "cls": "simulation-stamp"
+      },
+      {
+        "key": "354:\u2197 ERC-20",
+        "text": "\u2197 ERC-20",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "359:Why a blockchain?",
+        "text": "Why a blockchain?",
+        "hidden": "story-text-link",
+        "tag": "A",
+        "cls": "story-text-link"
+      },
+      {
+        "key": "390:INTERPLANETARY FILE SYSTEM",
+        "text": "INTERPLANETARY FILE SYSTEM",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "409:experience.mp4",
+        "text": "experience.mp4",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "413:knowledge.json",
+        "text": "knowledge.json",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "417:action_trace.csv",
+        "text": "action_trace.csv",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "432:original_source",
+        "text": "original_source",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "436:current_owner",
+        "text": "current_owner",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "440:content_reference",
+        "text": "content_reference",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "454:approve payment",
+        "text": "approve payment",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "458:transfer ownership",
+        "text": "transfer ownership",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "462:release content access",
+        "text": "release content access",
+        "hidden": "storage-file-list",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "473:PRODUCTION ARCHITECTURE / LOCAL PREVIEW TODAY",
+        "text": "PRODUCTION ARCHITECTURE / LOCAL PREVIEW TODAY",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      }
+    ]
+  },
+  {
+    "route": "/about",
+    "missing": [
+      {
+        "key": "31:THREE CONVICTIONS / ONE EXCHANGE",
+        "text": "THREE CONVICTIONS / ONE EXCHANGE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      }
+    ]
+  },
+  {
+    "route": "/experience-model",
+    "missing": [
+      {
+        "key": "31:CONCEPTUAL LEARNING LOOP",
+        "text": "CONCEPTUAL LEARNING LOOP",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "87:A noise-sensitive visitor feels overwhelmed. A regular feels at home.",
+        "text": "A noise-sensitive visitor feels overwhelmed. A regular feels at home.",
+        "hidden": "P",
+        "tag": "P",
+        "cls": ""
+      },
+      {
+        "key": "97:One asks for a quieter table. Another joins the conversation.",
+        "text": "One asks for a quieter table. Another joins the conversation.",
+        "hidden": "P",
+        "tag": "P",
+        "cls": ""
+      },
+      {
+        "key": "107:A good accommodation builds trust. A familiar face changes the next visit.",
+        "text": "A good accommodation builds trust. A familiar face changes the next visit.",
+        "hidden": "P",
+        "tag": "P",
+        "cls": ""
+      },
+      {
+        "key": "113:THE NEXT SITUATION BEGINS WITH A DIFFERENT HISTORY.",
+        "text": "THE NEXT SITUATION BEGINS WITH A DIFFERENT HISTORY.",
+        "hidden": "loop-return",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "114:Try changing the inputs",
+        "text": "Try changing the inputs",
+        "hidden": "loop-return",
+        "tag": "A",
+        "cls": ""
+      }
+    ]
+  },
+  {
+    "route": "/explore",
+    "missing": [
+      {
+        "key": "25:EXPERLOOM / KNOWLEDGE ASSET",
+        "text": "EXPERLOOM / KNOWLEDGE ASSET",
+        "hidden": "page-film-extra",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "26:\u2116 00412",
+        "text": "\u2116 00412",
+        "hidden": "page-film-extra",
+        "tag": "SPAN",
+        "cls": ""
+      }
+    ]
+  },
+  {
+    "route": "/contribute",
+    "missing": [
+      {
+        "key": "57:Your files or your own words",
+        "text": "Your files or your own words",
+        "hidden": "SMALL",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "61:The story behind the data",
+        "text": "The story behind the data",
+        "hidden": "SMALL",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "65:A license you understand",
+        "text": "A license you understand",
+        "hidden": "SMALL",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "69:One last look",
+        "text": "One last look",
+        "hidden": "SMALL",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "81:A person behind every perspective.",
+        "text": "A person behind every perspective.",
+        "hidden": "contribute-tip",
+        "tag": "H3",
+        "cls": ""
+      },
+      {
+        "key": "83:Context gives an experience its value. What surprised you? What changed your mind? That part matters.",
+        "text": "Context gives an experience its value. What surprised you? What changed your mind? That part matters.",
+        "hidden": "contribute-tip",
+        "tag": "P",
+        "cls": ""
+      },
+      {
+        "key": "84:Why experience matters",
+        "text": "Why experience matters",
+        "hidden": "contribute-tip",
+        "tag": "A",
+        "cls": ""
+      },
+      {
+        "key": "92:Files stay in this browser in this preview.",
+        "text": "Files stay in this browser in this preview.",
+        "hidden": "local-save-note",
+        "tag": "SPAN",
+        "cls": ""
+      }
+    ]
+  },
+  {
+    "route": "/requests",
+    "missing": [
+      {
+        "key": "84:Illustrative briefs and locally created requests",
+        "text": "Illustrative briefs and locally created requests",
+        "hidden": "subdued",
+        "tag": "SPAN",
+        "cls": "subdued"
+      }
+    ]
+  },
+  {
+    "route": "/experience/road-009",
+    "missing": [
+      {
+        "key": "205:01",
+        "text": "01",
+        "hidden": "knowledge-number",
+        "tag": "SPAN",
+        "cls": "knowledge-number"
+      },
+      {
+        "key": "208:HUMAN SOURCE",
+        "text": "HUMAN SOURCE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "233:CONTRIBUTED BY",
+        "text": "CONTRIBUTED BY",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "234:Jordan Lee",
+        "text": "Jordan Lee",
+        "hidden": "knowledge-source",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "235:Everyday task demonstrator",
+        "text": "Everyday task demonstrator",
+        "hidden": "knowledge-source",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "236:Illustrative asset",
+        "text": "Illustrative asset",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": "knowledge-source-mark"
+      },
+      {
+        "key": "252:02",
+        "text": "02",
+        "hidden": "knowledge-number",
+        "tag": "SPAN",
+        "cls": "knowledge-number"
+      },
+      {
+        "key": "255:HUMAN SOURCE",
+        "text": "HUMAN SOURCE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "280:CONTRIBUTED BY",
+        "text": "CONTRIBUTED BY",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "281:Sam Rivera",
+        "text": "Sam Rivera",
+        "hidden": "knowledge-source",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "282:Consenting voice contributor",
+        "text": "Consenting voice contributor",
+        "hidden": "knowledge-source",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "283:Illustrative asset",
+        "text": "Illustrative asset",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": "knowledge-source-mark"
+      },
+      {
+        "key": "299:03",
+        "text": "03",
+        "hidden": "knowledge-number",
+        "tag": "SPAN",
+        "cls": "knowledge-number"
+      },
+      {
+        "key": "302:HUMAN SOURCE",
+        "text": "HUMAN SOURCE",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "328:CONTRIBUTED BY",
+        "text": "CONTRIBUTED BY",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "329:Mina Park",
+        "text": "Mina Park",
+        "hidden": "knowledge-source",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "330:Ceramic artist",
+        "text": "Ceramic artist",
+        "hidden": "knowledge-source",
+        "tag": "SMALL",
+        "cls": ""
+      },
+      {
+        "key": "331:Illustrative asset",
+        "text": "Illustrative asset",
+        "hidden": "knowledge-source",
+        "tag": "SPAN",
+        "cls": "knowledge-source-mark"
+      }
+    ]
+  },
+  {
+    "route": "/workspace",
+    "missing": [
+      {
+        "key": "8:YOUR CORNER OF THE COLLECTIVE",
+        "text": "YOUR CORNER OF THE COLLECTIVE",
+        "hidden": "eyebrow ",
+        "tag": "DIV",
+        "cls": "eyebrow "
+      },
+      {
+        "key": "59:Preview balance",
+        "text": "Preview balance",
+        "hidden": "sidebar-wallet",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "60:500 LIVD",
+        "text": "500 LIVD",
+        "hidden": "sidebar-wallet",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "61:Open preview wallet",
+        "text": "Open preview wallet",
+        "hidden": "sidebar-wallet",
+        "tag": "BUTTON",
+        "cls": "text-btn"
+      },
+      {
+        "key": "69:A new experience",
+        "text": "A new experience",
+        "hidden": "sidebar-contribute",
+        "tag": "SPAN",
+        "cls": ""
+      },
+      {
+        "key": "71:starts with you.",
+        "text": "starts with you.",
+        "hidden": "sidebar-contribute",
+        "tag": "STRONG",
+        "cls": ""
+      },
+      {
+        "key": "133:LAST 7 DAYS",
+        "text": "LAST 7 DAYS",
+        "hidden": "SPAN",
+        "tag": "SPAN",
+        "cls": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,336 @@
+{
+  "lead": {
+    "id": "8955475",
+    "author": "KoolShooters",
+    "slug": "close-up-of-a-pretty-woman",
+    "focus": 0.57,
+    "page": "https://www.pexels.com/video/close-up-of-a-pretty-woman-8955475/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "11.791667"
+      }
+    },
+    "source_seconds": 11.791667
+  },
+  "road": {
+    "id": "9882210",
+    "author": "Pexels contributor (see linked source)",
+    "slug": "point-of-view-of-car-driving-in-city",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/point-of-view-of-car-driving-in-city-9882210/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "15259/1000"
+        },
+        {
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "56.556655"
+      }
+    },
+    "source_seconds": 56.556655
+  },
+  "rain": {
+    "id": "15660166",
+    "author": "Aysenaz Bilgin",
+    "slug": "a-view-from-inside-a-car-on-a-rainy-day",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-view-from-inside-a-car-on-a-rainy-day-15660166/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1"
+        },
+        {
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "6.911667"
+      }
+    },
+    "source_seconds": 6.911667
+  },
+  "night": {
+    "id": "15442191",
+    "author": "Pexels contributor (see linked source)",
+    "slug": "a-car-parked-on-a-wet-road-on-a-rainy-day",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-car-parked-on-a-wet-road-on-a-rainy-day-15442191/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1440,
+          "height": 2562,
+          "r_frame_rate": "60/1"
+        },
+        {
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "20.053333"
+      }
+    },
+    "source_seconds": 20.053333
+  },
+  "voice": {
+    "id": "5941023",
+    "author": "Theo Decker",
+    "slug": "young-woman-recording-voice-message-in-office",
+    "focus": 0.58,
+    "page": "https://www.pexels.com/video/young-woman-recording-voice-message-in-office-5941023/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "9.000000"
+      }
+    },
+    "source_seconds": 9.0
+  },
+  "hands": {
+    "id": "7855149",
+    "author": "Pexels contributor (see linked source)",
+    "slug": "a-seller-preparing-clothes-for-packing",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-seller-preparing-clothes-for-packing-7855149/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        },
+        {
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "15.253333"
+      }
+    },
+    "source_seconds": 15.253333
+  },
+  "household": {
+    "id": "7218430",
+    "author": "Pexels contributor (see linked source)",
+    "slug": "a-woman-folding-clothes-while-on-the-bed",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-woman-folding-clothes-while-on-the-bed-7218430/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "30.040000"
+      }
+    },
+    "source_seconds": 30.04
+  },
+  "human": {
+    "id": "5336777",
+    "author": "Andy Barbour",
+    "slug": "close-up-video-of-a-woman-opening-and-closing-her-eyes",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/close-up-video-of-a-woman-opening-and-closing-her-eyes-5336777/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "13.880000"
+      }
+    },
+    "source_seconds": 13.88
+  },
+  "robotlab": {
+    "id": "8328048",
+    "author": "Pavel Danilyuk",
+    "slug": "a-man-and-a-woman-looking-at-a-robotic-arm",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-man-and-a-woman-looking-at-a-robotic-arm-8328048/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "12.720000"
+      }
+    },
+    "source_seconds": 12.72
+  },
+  "connection": {
+    "id": "6153459",
+    "author": "cottonbro studio",
+    "slug": "a-touch-of-human-and-prosthetic-arms",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-touch-of-human-and-prosthetic-arms-6153459/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "5.800000"
+      }
+    },
+    "source_seconds": 5.8
+  },
+  "kitchen": {
+    "id": "5020484",
+    "author": "martha chinyere",
+    "slug": "person-chopping-the-ingredients",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/person-chopping-the-ingredients-5020484/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "49.249200"
+      }
+    },
+    "source_seconds": 49.2492
+  },
+  "wearable": {
+    "id": "7942933",
+    "author": "VAZHNIK",
+    "slug": "a-woman-wearing-virtual-reality-headset",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-woman-wearing-virtual-reality-headset-7942933/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "7.640000"
+      }
+    },
+    "source_seconds": 7.64
+  },
+  "professional": {
+    "id": "8731198",
+    "author": "Mikhail Nilov",
+    "slug": "a-businessman-talking-to-his-lawyer-while-sitting-at-a-table",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-businessman-talking-to-his-lawyer-while-sitting-at-a-table-8731198/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "11.640000"
+      }
+    },
+    "source_seconds": 11.64
+  },
+  "cafe": {
+    "id": "9047393",
+    "author": "Mike Jones",
+    "slug": "a-man-and-woman-having-conversation-while-drinking-coffee",
+    "focus": 0.5,
+    "page": "https://www.pexels.com/video/a-man-and-woman-having-conversation-while-drinking-coffee-9047393/",
+    "license": "https://www.pexels.com/license/",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24000/1001"
+        }
+      ],
+      "format": {
+        "duration": "10.010000"
+      }
+    },
+    "source_seconds": 10.01
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "cluster": "devnet",
+  "rpc": "https://api.devnet.solana.com",
+  "programId": "Ga5PYNfgJVZHaTpanoNoTTaThsecwhGhpHhisfJkuk6m",
+  "admin": "5eaNovpmBkiFmmoCAaBKT5EwPK36rN5GoUN2nYCDvGwP",
+  "treasury": "9B4NbbT7PQmyhkkNXJNCowBFTf56Tw5gFnXzkgRo51wh",
+  "authority": "6qniiS3mJk15HquunFsu1C8AAJzaVGPeoDF6hckkPk28",
+  "mints": {
+    "USDC": "yqeGnHDwf4gt5WgtRz2qEiy24vL95RV5hyAkcYgm5Qa",
+    "LHX": "6NEAZ5DRaHPkVwKxmGJ2wbN5D5ZuvsajF5nAy6yJzyK3"
+  },
+  "feeBps": 1000,
+  "minMarginBps": 2000,
+  "maxRoyaltyBps": 1000
+}

@@ -1,0 +1,1120 @@
+/* The phone layout uses readable type and contained, wrapping components.
+   These rules deliberately do not apply to the approved desktop layout. */
+@media (max-width: 1000px), (max-width: 1200px) and (max-height: 600px) {
+  :root {
+    --touch-gutter: clamp(20px, 5vw, 40px);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  #root {
+    min-width: 0;
+    width: 100%;
+    font-size: 18px;
+  }
+
+  #root :where(main, footer, dialog) {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #root
+    :where(main, footer, dialog)
+    :where(div, section, article, aside, nav, form, fieldset, figure) {
+    min-width: 0;
+    max-inline-size: 100%;
+  }
+
+  #root :where(p, h1, h2, h3, h4, li, dt, dd, label, a, button, small, code) {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  #root :where(p, li) {
+    font-size: 18px;
+    line-height: 1.65;
+  }
+
+  #root :where(button, label, legend, dt, dd) {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  #root :where(small, code, .eyebrow, .index-label, .pill, .subdued) {
+    font-size: 14px;
+    line-height: 1.55;
+    letter-spacing: 0.02em;
+  }
+
+  #root :where(input, select, textarea) {
+    font-size: 18px;
+    line-height: 1.5;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #root
+    :where(
+      input:not([type='checkbox']):not([type='radio']):not([type='range']):not([type='file']),
+      select
+    ) {
+    min-height: 54px;
+  }
+
+  #root :where(h1, h2, h3, h4) {
+    white-space: normal;
+    text-wrap: balance;
+    max-width: 100%;
+  }
+
+  #root h1 {
+    font-size: clamp(42px, 11.8vw, 76px);
+    line-height: 1.06;
+  }
+
+  #root h2 {
+    font-size: clamp(34px, 8.6vw, 52px);
+    line-height: 1.13;
+  }
+
+  #root h3 {
+    font-size: clamp(25px, 6.5vw, 32px);
+    line-height: 1.2;
+  }
+
+  #root h4 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  #root :is(p, li, h1, h2, h3, h4) :where(span, strong, b, em, a) {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  #root
+    :where(main, dialog)
+    :where(button, .btn, .story-button, .cinema-button, .cinema-text-link, .text-link, .text-btn) {
+    min-height: 48px;
+    white-space: normal;
+    flex-shrink: 0;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  #root :where(button, label) :where(span, small, strong) {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  #root :where(svg) {
+    flex-shrink: 0;
+  }
+
+  /* Readable metadata across the story, market, forms and account pages. */
+  #root
+    :where(
+      .index-label > span,
+      .cinema-topline > span,
+      .scene-topline > span,
+      .cinema-example-tag,
+      .hero-second-message > span,
+      .hero-source-widget > div > span,
+      .source-widget-footer,
+      .hero-network-label,
+      .hero-source-widget li,
+      .cinema-hero-bottom > button > small,
+      .cinema-finale-bottom > span,
+      .knowledge-trail > span,
+      .payment-trail > span,
+      .value-ai > span,
+      .value-ai > div > span,
+      .value-gap-statement > span,
+      .demand-selector small,
+      .buyer-brief-image > span,
+      .buyer-brief-title > div > span,
+      .buyer-brief-reward > small,
+      .demand-cycle > div > span,
+      .case-entry > span,
+      .case-entry > div > span,
+      .case-kicker,
+      .case-formats > span,
+      .case-interactive-label,
+      .case-interactive-label > span,
+      .console-heading > span,
+      .road-tags > span,
+      .road-preview-caption,
+      .road-label,
+      .task-preview > span,
+      .task-sequence > div > span,
+      .voice-learning > span,
+      .pov-reading > span,
+      .expert-insight > span,
+      .perspective-reading > span,
+      .place-label > div > span,
+      .case-value-strip > div > span,
+      .cinema-phases > div > span,
+      .touch-case-caption > span,
+      .touch-film-meta,
+      .touch-film-meta > span,
+      .touch-film-tools > span,
+      .touch-chapters-heading,
+      .touch-chapters-heading > span,
+      .journey-source > span,
+      .journey-rights > span,
+      .journey-asset-film > span,
+      .journey-asset-copy > span,
+      .journey-seal > span,
+      .journey-chain-state,
+      .journey-chain-state > span,
+      .journey-bottom > span,
+      .machine-label,
+      .machine-amount > span,
+      .party-status,
+      .settlement-wire > span,
+      .contract-machine-top,
+      .contract-machine-top > span,
+      .contract-chain,
+      .license-delivery > span,
+      .fee-footnote > span,
+      .model-horizon-loop > div > span,
+      .model-horizon-loop > div > small,
+      .foundation-bottom > span,
+      .cinema-exchange-label > span,
+      .page-film-coordinate,
+      .page-film-coordinate > span,
+      .page-film-copy .index-label,
+      .certificate-top > span,
+      .certificate-film-label,
+      .certificate-title > span,
+      .certificate-license > span,
+      .certificate-footer > span,
+      .knowledge-number,
+      .knowledge-image > span,
+      .knowledge-category,
+      .knowledge-formats > span,
+      .knowledge-source > span,
+      .knowledge-source small,
+      .knowledge-value > span,
+      .knowledge-value small,
+      .page-breadcrumb,
+      .detail-breadcrumb,
+      .page-breadcrumb > span,
+      .page-breadcrumb > a,
+      .detail-breadcrumb > span,
+      .detail-breadcrumb > a,
+      .results-toolbar,
+      .results-toolbar > span,
+      .results-toolbar > span > strong,
+      .results-toolbar > div > span,
+      .results-toolbar > div > strong,
+      .sample-notice > span,
+      .request-card-meta,
+      .request-card-meta > span,
+      .request-card-bottom > div > span,
+      .request-process-strip > span,
+      .format-hints > span,
+      .upload-zone > span,
+      .field-hint,
+      .stage-save,
+      .stage-heading > span,
+      .form-divider,
+      .local-save-note,
+      .registry-person > span,
+      .registry-person > div,
+      .registry-person small,
+      .registry-record-header > span,
+      .registry-asset-id > span,
+      .registry-file > span,
+      .storage-number,
+      .storage-label,
+      .storage-standard,
+      .storage-file-list > span,
+      .storage-bottom > span,
+      .token-use-lines > span,
+      .token-use-lines b,
+      .touch-belief-film > span,
+      .touch-belief-copy > span,
+      .film-caption > span,
+      .perspective-editorial-film > span,
+      .perspective-editorial > div > span,
+      .manifesto-research-note,
+      .loop-film > span,
+      .loop-node-index,
+      .loop-node > div > span,
+      .loop-return > span,
+      .model-principles > article > span,
+      .lab-person .mini-note,
+      .lab-memory .memory-count > span,
+      .output-heading > span,
+      .output-state > span,
+      .output-action > span,
+      .output-outcome > span,
+      .output-source > span,
+      .bridge-stack > div > span,
+      .detail-category,
+      .detail-visual-bottom > span,
+      .detail-meta > div > span,
+      .detail-meta > div > span > span,
+      .asset-registry-mini > span,
+      .license-price > div > span,
+      .license-price > span,
+      .creator-split > span,
+      .creator-split > strong > span,
+      .purchase-perks > span,
+      .dataset-facts > div > span,
+      .workspace-profile > div > span,
+      .workspace-topline > span,
+      .workspace-topline > span > span,
+      .sidebar-wallet > span,
+      .stat-grid > div > span,
+      .stat-grid > div > a,
+      .stat-caption,
+      .chart-gridlines > span,
+      .chart-bars > div > span,
+      .chart-bottom > span,
+      .dashboard-chart .panel-heading > span,
+      .earnings-card > span,
+      .empty-activity > span,
+      .ownership-wallet-balance > span,
+      .ownership-wallet-address > span,
+      .ownership-inventory-heading > span,
+      .ownership-history-empty,
+      .ownership-preview-note,
+      .footer-bottom > span,
+      .footer-bottom a,
+      .edition-label
+    ) {
+    font-size: 14px;
+    line-height: 1.55;
+    letter-spacing: 0.02em;
+    overflow-wrap: anywhere;
+  }
+
+  #root .cinema-example-tag {
+    font-size: 14px !important;
+  }
+
+  #root
+    :where(
+      .cinema-phases > div,
+      .contract-checks > span,
+      .hero-source-widget li,
+      .journey-file strong,
+      .journey-file small,
+      .dataset-facts strong,
+      .detail-meta strong,
+      .creator-split strong,
+      .buyer-request strong,
+      .workspace-sidebar nav a,
+      .workspace-sidebar nav a > span,
+      .footer-links,
+      .footer-links a,
+      .information-layout > nav > a,
+      .protocol-source-links a,
+      .workspace-section-heading > a,
+      .ownership-inventory-heading > a,
+      .story-guide-button > strong,
+      .model-horizon-loop small,
+      .bridge-stack strong
+    ) {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  #root .cinema-hero-copy > p,
+  #root .hero-second-message p,
+  #root .case-copy > p {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+  #root .page-film-copy,
+  #root .page-film-extra,
+  #root .cinema-hero-copy {
+    min-width: 0;
+  }
+
+  #root .story-guide-button {
+    padding: 12px 14px;
+    min-height: 60px;
+    flex-shrink: 0;
+    gap: 10px;
+  }
+
+  #root .story-guide-button > strong {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+
+  #root .story-guide-button > span:not(.guide-progress) {
+    font-size: 14px;
+  }
+
+  #root .story-guide-panel {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    min-height: 0;
+  }
+
+  #root .story-guide {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: calc(100dvh - 96px - env(safe-area-inset-bottom, 0px));
+  }
+
+  #root .story-guide-panel a {
+    font-size: 18px;
+    min-height: 54px;
+    display: grid;
+    grid-template-columns: 26px minmax(0, 1fr) 18px;
+    gap: 10px;
+  }
+
+  #root .story-guide-panel a > span {
+    white-space: nowrap;
+    min-width: 26px;
+  }
+
+  #root .touch-chapters-heading {
+    flex-wrap: wrap;
+    gap: 8px 18px;
+  }
+
+  #root .touch-chapters nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  #root .touch-chapters nav > button {
+    padding: 16px;
+    min-height: 92px;
+    font-size: 18px;
+    gap: 10px;
+  }
+
+  #root .touch-chapters nav > button > span {
+    font-size: 14px;
+  }
+
+  #root .touch-chapter-description {
+    font-size: 18px;
+    min-height: 0;
+  }
+
+  #root .touch-film-meta {
+    flex-wrap: wrap;
+  }
+
+  #root .touch-film-tools {
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+
+  #root .touch-film-tools > button {
+    height: 48px;
+  }
+
+  /* Every card and choice fits the phone; no half-visible carousel items. */
+  #root .case-navigator-strip,
+  #root .case-navigation-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    overflow: visible;
+    width: 100%;
+    margin-inline: 0;
+    padding-inline: 0;
+    gap: 32px;
+  }
+
+  #root .case-entry,
+  #root .case-navigation-item {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #root .case-entry > div {
+    height: clamp(220px, 64vw, 390px);
+  }
+
+  #root .category-tabs,
+  #root .lab-scenarios,
+  #root .workspace-sidebar > nav,
+  #root .use-case-filter > div:not(.index-label) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow: visible;
+    width: 100%;
+    max-width: 100%;
+    margin-inline: 0;
+    padding-inline: 0;
+    gap: 10px;
+  }
+
+  #root .category-tabs > button,
+  #root .lab-scenarios > button,
+  #root .workspace-sidebar > nav > a {
+    white-space: normal;
+    min-width: 0;
+    width: 100%;
+    min-height: 54px;
+    padding: 13px 12px;
+    border: 1px solid #869c7466;
+    gap: 9px;
+    line-height: 1.45;
+    text-align: left;
+  }
+
+  #root .category-tabs {
+    padding-block: 24px;
+  }
+
+  #root .demand-board-grid,
+  #root .demand-selector,
+  #root .buyer-brief-preview,
+  #root .case-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #root .demand-selector > button {
+    grid-template-columns: 34px minmax(0, 1fr) 20px;
+    padding: 20px 16px;
+    gap: 12px;
+  }
+
+  #root .demand-selector strong {
+    font-size: 22px;
+    line-height: 1.35;
+  }
+
+  #root .demand-selector small {
+    font-size: 14px;
+  }
+
+  #root .buyer-brief-image {
+    min-height: 240px;
+    height: 240px;
+  }
+
+  #root .buyer-brief-content {
+    padding: 24px 20px;
+  }
+
+  #root .buyer-brief-title {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  #root .buyer-brief-reward {
+    max-width: none;
+    text-align: left;
+    display: block;
+  }
+
+  #root .buyer-brief-reward > strong {
+    display: block;
+    font-size: 40px;
+    white-space: normal;
+    line-height: 1.2;
+  }
+
+  #root .buyer-brief-reward > small {
+    display: block;
+    margin-top: 12px;
+  }
+
+  #root .buyer-brief-content li {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  #root .buyer-brief-content li svg {
+    margin-top: 6px;
+  }
+
+  #root .demand-cycle {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  #root .demand-cycle > div {
+    display: grid;
+    grid-template-columns: 28px 24px minmax(0, 1fr);
+    gap: 12px;
+    padding: 18px 0;
+  }
+
+  #root .demand-cycle strong {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  #root .demand-cycle > svg {
+    transform: rotate(90deg);
+    align-self: center;
+  }
+
+  #root .case-console {
+    padding: 22px 18px;
+  }
+
+  #root .scenario-switch,
+  #root .expert-choices,
+  #root .case-cta-row,
+  #root .loop-mode-switch,
+  #root .results-toolbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  #root .scenario-switch button {
+    flex: 1 1 120px;
+    padding: 13px;
+  }
+
+  #root .case-action {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  #root .case-interactive-label {
+    position: relative;
+    inset: auto;
+    margin-bottom: 14px;
+  }
+
+  #root .case-console .console-heading {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  #root .road-preview,
+  #root .task-preview,
+  #root .pov-preview {
+    min-height: 230px;
+  }
+
+  #root .task-sequence,
+  #root .case-value-strip,
+  #root .model-horizon-loop,
+  #root .knowledge-source {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #root .task-sequence > div {
+    padding: 20px 0;
+  }
+
+  #root .knowledge-source-mark {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 8px;
+  }
+
+  #root .knowledge-value {
+    grid-template-columns: minmax(0, 1fr) 48px;
+    gap: 16px;
+  }
+
+  #root .knowledge-value > span {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  #root .knowledge-value > strong {
+    grid-column: 1;
+    grid-row: 2;
+    font-size: 40px;
+  }
+
+  #root .knowledge-value > a {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    padding: 14px 0;
+    border-top: 1px solid #9eb18b66;
+  }
+
+  #root .knowledge-value .knowledge-save {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    width: 48px;
+    height: 48px;
+  }
+
+  #root .settlement-party {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 26px 22px;
+  }
+
+  #root .settlement-party h3 {
+    max-width: none;
+  }
+
+  #root .machine-amount {
+    align-self: flex-start;
+    align-items: baseline;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0 8px;
+  }
+
+  #root .machine-amount strong {
+    font-size: clamp(56px, 16vw, 76px);
+    line-height: 1;
+  }
+
+  #root .settlement-wire > span {
+    transform: none;
+    margin-right: 32px;
+    position: absolute;
+    right: 50%;
+    max-width: 45%;
+    text-align: right;
+  }
+
+  #root .registry-record dl > div,
+  #root .asset-certificate dl > div,
+  #root .journey-asset-copy dl > div,
+  #root .receipt-summary > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  #root .registry-record dd,
+  #root .asset-certificate dd,
+  #root .journey-asset-copy dd {
+    text-align: left;
+    margin-left: 0;
+  }
+
+  #root .asset-certificate {
+    width: 100%;
+    transform: none;
+  }
+
+  #root .asset-certificate h2 {
+    font-size: 32px;
+  }
+
+  #root .token-symbol-art > span {
+    font-size: min(52vw, 200px);
+    top: 6px;
+    right: 14%;
+    transform: none;
+    letter-spacing: 0;
+  }
+
+  #root .token-symbol-art > div {
+    bottom: 84px;
+  }
+
+  #root .information-layout > nav > a > span,
+  #root .avatar,
+  #root .memory-cards > button > footer {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  #root .avatar {
+    min-width: 32px;
+    min-height: 32px;
+  }
+
+  #root .contribute-steps nav > button > div,
+  #root .contribute-steps nav > button > div > small,
+  #root .buyer-request > div > a,
+  #root .cinema-hero-bottom > a,
+  #root .cinema-topline > a,
+  #root .cinema-finale-bottom > a {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  #root .contribute-steps nav > button {
+    padding: 18px 14px;
+  }
+
+  #root .road-crosshair {
+    bottom: 56px;
+  }
+
+  #root .loop-node {
+    display: grid;
+    grid-template-columns: 22px 22px minmax(0, 1fr);
+    gap: 10px;
+    padding: 26px 14px;
+  }
+
+  #root .loop-node > div {
+    min-width: 0;
+  }
+
+  #root .loop-node h3 {
+    font-size: 28px;
+  }
+
+  #root .experience-lab :is(.lab-inputs, .profile-choice, .memory-cards),
+  #root .model-principles,
+  #root .form-two-columns,
+  #root .market-grid,
+  #root .workspace-saved-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #root .lab-person,
+  #root .lab-memory,
+  #root .lab-output,
+  #root .contribute-stage,
+  #root .settings-form {
+    padding: 24px 20px;
+  }
+
+  #root .stage-actions {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  #root .stage-save {
+    max-width: none;
+    flex: 1 1 100%;
+  }
+
+  #root .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  #root .stat-grid > div {
+    padding: 20px 14px;
+  }
+
+  #root .stat-grid strong {
+    display: block;
+    font-size: 36px;
+    margin-block: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  #root .ownership-wallet,
+  #root .ownership-wallet-address,
+  #root .ownership-inventory-heading,
+  #root .workspace-heading,
+  #root .workspace-section-heading {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  #root .ownership-wallet code,
+  #root .asset-registry-mini code {
+    word-break: break-all;
+    white-space: normal;
+    font-size: 14px;
+  }
+
+  #root .footer-top,
+  #root .footer-bottom {
+    gap: 28px;
+  }
+
+  #root .footer-bottom > span {
+    max-width: 100%;
+  }
+
+  #root .modal {
+    max-width: calc(100dvw - 24px);
+    width: calc(100dvw - 24px);
+    left: 0;
+    right: 0;
+    margin-inline: auto;
+    max-height: calc(100dvh - 24px);
+  }
+
+  #root .modal-inner {
+    padding: 24px 20px;
+  }
+
+  #root .modal-head {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  #root .modal-head h2 {
+    font-size: 28px;
+  }
+
+  #root .modal-head > button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  #root
+    :where(
+      .story-guide-panel > a > span,
+      .experience-sequence > div > span,
+      .checkout-path > span,
+      .checkout-path b,
+      .wallet-visual > span,
+      .wallet-visual > div > span,
+      .subtle-note > span,
+      .owned-asset-main > span,
+      .ownership-history-row > div > span,
+      .ownership-history-row > span,
+      .content-reference-box > span,
+      .context-fields > div > span,
+      .price-input > span,
+      .pricing-split > div > span,
+      .pricing-split strong > span,
+      .review-details > div > span,
+      .review-source > span,
+      .publish-preview > div > span,
+      .uploaded-files span
+    ) {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  #root
+    :where(
+      .checkout-totals > div > span,
+      .cart-item-price > strong,
+      .checkout-receipt-rights strong,
+      .receipt-summary > span,
+      .receipt-summary > strong,
+      .ownership-history-row > div > strong,
+      .uploaded-files strong
+    ) {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  #root :where(code, pre) {
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-break: break-all;
+    overflow-wrap: anywhere;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #root .owned-reference > code,
+  #root .checkout-receipt-rights code {
+    white-space: normal;
+    word-break: break-all;
+    overflow-wrap: anywhere;
+    overflow: visible;
+    text-overflow: clip;
+    min-width: 0;
+  }
+
+  #root .checkout-receipt-rights > div > span {
+    min-width: 0;
+  }
+
+  #root .checkout-path {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  #root .checkout-path > span {
+    font-size: 16px;
+    gap: 14px;
+  }
+
+  #root .checkout-path > svg {
+    display: block;
+    transform: rotate(90deg);
+    margin-left: 24px;
+  }
+
+  #root .cart-item {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  #root .cart-item-price {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 16px;
+    padding-top: 16px;
+  }
+
+  #root .cart-item h3 {
+    font-size: 25px;
+  }
+
+  #root .detail-tabs {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    position: static;
+    height: auto;
+    width: 100%;
+    overflow: visible;
+    gap: 8px;
+    padding: 14px 0;
+  }
+
+  #root .detail-tabs > button {
+    min-width: 0;
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 16px;
+    text-align: left;
+    white-space: normal;
+    border: 1px solid #869c7466;
+  }
+
+  #root .toast {
+    font-size: 16px;
+    line-height: 1.5;
+    left: 16px;
+    right: 16px;
+    width: auto;
+    max-width: calc(100dvw - 32px);
+    bottom: calc(100px + env(safe-area-inset-bottom, 0px));
+    align-items: flex-start;
+    pointer-events: none;
+    transform: none;
+  }
+
+  #root .owned-asset-actions,
+  #root .ownership-wallet-address > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  #root .owned-asset-actions > button,
+  #root .ownership-wallet-address > div > button {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  #root .content-reference-box {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #root .review-details > div {
+    display: block;
+  }
+
+  #root .review-details > div > span {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  #root .review-card strong > span,
+  #root kbd {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+
+  #root .workspace-topline {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  #root .workspace-topline > div {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #root .workspace-topline .notification-trigger {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  #root .cinema-hero-actions,
+  #root .cinema-finale-copy > div,
+  #root .explore-toolbar,
+  #root .requests-filter {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  #root .cinema-hero-actions .cinema-button,
+  #root .cinema-hero-actions .cinema-text-link,
+  #root .cinema-finale-copy .cinema-button,
+  #root .explore-toolbar > *,
+  #root .requests-filter > * {
+    width: 100%;
+    max-width: 100%;
+    justify-content: space-between;
+  }
+
+  #root .cinema-hero-actions .cinema-button {
+    font-size: 18px;
+    min-height: 60px;
+    padding: 18px 20px;
+  }
+
+  #root .knowledge-row,
+  #root .related-knowledge-list .knowledge-row,
+  #root .request-card,
+  #root .information-layout > nav {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #root .knowledge-source,
+  #root .knowledge-main {
+    grid-column: 1;
+  }
+
+  #root .cinema-finale-bottom > .brand {
+    max-width: 100%;
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1000px) {
+  #root .case-navigator-strip,
+  #root .case-navigation-grid,
+  #root .demand-selector,
+  #root .model-horizon-loop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #root .touch-chapters nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  #root .demand-selector > .demand-evidence-link {
+    grid-column: 1 / -1;
+  }
+}

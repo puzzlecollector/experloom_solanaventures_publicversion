@@ -1,0 +1,15 @@
+{
+  "cluster": "local",
+  "rpc": "http://127.0.0.1:8899",
+  "programId": "Ga5PYNfgJVZHaTpanoNoTTaThsecwhGhpHhisfJkuk6m",
+  "admin": "5eaNovpmBkiFmmoCAaBKT5EwPK36rN5GoUN2nYCDvGwP",
+  "treasury": "A398KYgagmTar3HwkMxWf5zienoSmuTC6ADrFhstgbPY",
+  "authority": "GeZbdSwAT5kHTfxtsgTW6VuSb2zSnVmSiu4nFzxsDAkT",
+  "mints": {
+    "USDC": "273SxNp9oAoVjEJsotASdY9vuhV2kEKj7MzrSc8y3jSY",
+    "LHX": "2odcfAnkwncEevoAs9LaSXg2W8L3LbexcsoRP7oGMNaR"
+  },
+  "feeBps": 1000,
+  "minMarginBps": 2000,
+  "maxRoyaltyBps": 1000
+}

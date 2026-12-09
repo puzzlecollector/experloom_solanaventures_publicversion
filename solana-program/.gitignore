@@ -1,0 +1,11 @@
+target/
+node_modules/
+.anchor/
+*.keypair.json
+target/deploy/*-keypair.json
+.env
+server/keys/
+server/data/
+server/node_modules/
+app/node_modules/
+app/dist/

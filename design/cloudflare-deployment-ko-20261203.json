@@ -1,0 +1,68 @@
+{
+  "project": "experloom-v5",
+  "hosting": "Cloudflare Pages, static assets only",
+  "production_branch": "main",
+  "public_url": "https://experloom-v5.pages.dev/",
+  "deployment_url": "https://58ab5bca.experloom-v5.pages.dev/",
+  "deployment_id": "58ab5bca-127a-4063-a544-a5bb822ef490",
+  "initial_deployment_id": "02b412ef-9d38-4b91-98ec-b5c0781d5b60",
+  "recorded_at_utc": "2026-12-03T10:57:08.640316+00:00",
+  "wrangler_version": "4.170.0",
+  "build": {
+    "checked_at_utc": "2026-12-03T10:55:19.605252+00:00",
+    "file_count": 547,
+    "total_bytes": 742250702,
+    "largest_asset": "media/story/v3-driving.webm",
+    "largest_bytes": 12464267,
+    "static_only": true,
+    "spa_ready": true,
+    "private_files_absent": true,
+    "html_sha256": "872c8641e7103e9987934ad427fb4694730d73567324908438e9e039c447c823",
+    "korean_entries": {
+      "ko/about/index.html": "bfc7ab6f1604461d649b401284f202937831f11d29c8e7f58d56fde71c224ed0",
+      "ko/contribute/index.html": "495e49cb21916accc37f86cc6047bd4d4965cd161b9a64af0bc89adbac02fdbd",
+      "ko/experience-model/index.html": "5cfe769886821765db6c8f585f44f98de90626abf073a98b19b7d6cac497ed0c",
+      "ko/explore/index.html": "790a36948835b7a41e23201c394c0c2a492fd317fc7c46cdc39063d0639e46d0",
+      "ko/index.html": "40552372c0e5f5a48e844524949fee71609a29129754b7f7ffd482a62704c745",
+      "ko/privacy/index.html": "e02c15e2fb6d99b505350acfb6fce907247e315d9ec63066261f97560593b96c",
+      "ko/protocol/index.html": "9b4eea40421d0199916fe5a016fcbef56dc95751d0f8a2011ce397260c2b8de7",
+      "ko/requests/index.html": "65709292016661b2e388864ad5e715ee67cee6b42a6a76db9c5be25c9994ba78",
+      "ko/terms/index.html": "2c24a772ff3e8f089cd6d62263c59db97ab82c868f6c2b608af8a21657e26d3a",
+      "ko/use-cases/index.html": "f8a708e1382cf6ad13b6a6eaf6abc53453c8950662ec488eb3b7f794252a6067",
+      "ko/workspace/contributions/index.html": "4554f7d81d1998f9755159c7c3e6f58d32dcf675f82b0581a425f659bde00c74",
+      "ko/workspace/index.html": "882c83cdbdbd9c83fd8c252ce5c431c4882d4968df064c0025b2bd5206769331",
+      "ko/workspace/library/index.html": "5c3f10c6f5a0e896f1beb47f3f08b7f8de53eece7ac842bca8f567b4e0e74f2e",
+      "ko/workspace/ownership/index.html": "a379417507b8871b471479d716ae6c51bdec5ef93e5c052ccdefe35cb1a4d648",
+      "ko/workspace/requests/index.html": "2fd8144d8bd1239e7fe2be606bc3f9eadb30b81028e719a5688c59bd1f53157e",
+      "ko/workspace/saved/index.html": "3b75a19b4a715b45a79f7a9b78f0edabd304a82599e4b9129e602f0fac9aa021",
+      "ko/workspace/settings/index.html": "e1052f792a37c0ce46f2078689d802bfd38ada7df07df3cac15206d1e285e7b2"
+    },
+    "bundles": {
+      "assets/index-cY90IrzA.js": "6783352b0c616651dfb7640a3036884a6b49028b008a753e724148a0eb72eccb",
+      "assets/index-oULmkBzi.css": "607af41a430ed2be14fe74e93f6feef276bc52a750e826baf54200a1c51e6316",
+      "assets/rolldown-runtime-BLXQ4ufn.js": "a48dc314a578fa826f7bf2a99d74dd7a1459021e1a723eaf44bf290ec0e676d6",
+      "assets/vendor-BjxtyE_A.js": "0a5e296d84af438d4b992aad598cd59d6094e41a45d48f0d3915387282bf9592",
+      "assets/vendor-DSPRcpeE.css": "bae7b81fe5830a734a3a6b16170cf39803733d7f7658217482898c5869662db3"
+    }
+  },
+  "checks": {
+    "public": "test-results/korean-deploy/public-checks.json",
+    "korean_layout": "test-results/korean-layout-final/results.json",
+    "korean_compact_desktop_final": "test-results/korean-layout-desktop-final/results.json",
+    "korean_desktop_webkit_flows": "test-results/korean-flows-desktop-webkit/results.json",
+    "korean_public_media": "test-results/korean-deploy/media/results.json",
+    "korean_public_mobile_flows": "test-results/korean-deploy/flows/results.json",
+    "english_regression": "test-results/v5-experience/results.json"
+  },
+  "scope": "Browser-local frontend demo; no Functions, paid services or live blockchain/backend.",
+  "korean_url": "https://experloom-v5.pages.dev/ko/",
+  "previous_english_deployment_id": "24427f22-11c5-4c3c-9a20-513b31235333",
+  "verified_at_utc": "2026-12-03T10:57:40.338893+00:00",
+  "public_validation": {
+    "delivery_checks": 32,
+    "media_groups": 12,
+    "mobile_workflow_states": 46,
+    "runtime_errors": 0,
+    "layout_issues": 0
+  }
+}

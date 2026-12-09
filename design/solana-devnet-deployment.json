@@ -1,0 +1,22 @@
+{
+  "network": "devnet",
+  "symbol": "LIVD",
+  "name": "Lived",
+  "standard": "SPL Token",
+  "decimals": 6,
+  "rpc": "https://api.devnet.solana.com",
+  "payer": "5ihkFwbiqf7G9ae4PRyjCEduijMYxwjSNZVkNxEGn9oK",
+  "escrow": "2BbtHahdrJ6pGvcmRo9ykNcTrjSASxCxywZ8ZTiAMjWr",
+  "mint": "HeUzFRfnWCQr8HtYwYEWRbQvL2vo75U66ZUn9NyMiVoz",
+  "company": "HdAhxuTozURwCVkGGM2cCj5mZUaZk1ENXPsBDmJTfAWk",
+  "creators": [
+    "EbccME5VxUoVZxuDj8whKsh9r4eQqPoMTuEbHyrPGywv",
+    "FFy5K9YBw7ZVYEsdaGBo2MPTV3tWT3yaDb2bq9Mky9fe",
+    "3ZKT3zHZ9KKFa4kNhFgCn9JazhRgn7pRyV23pptsrYT2"
+  ],
+  "sampleCompanyFunding": "3QarzBtHEBu8iKBhvA1fRY63panEFymq8TmpRHgXKUXeknaLrbiHZQAL6zQuAkc8UEJHg4CwUM9UCQU21a3ceoTz",
+  "deployed": true,
+  "deployedAt": "2026-12-07T15:46:10.224Z",
+  "supply": "1000000",
+  "metadata": "HfGTUKkAWeFSKzJuqgCoQb9sLW14d1Coau3jWdbeZtCg"
+}

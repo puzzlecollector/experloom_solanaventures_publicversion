@@ -1,0 +1,12 @@
+{
+  "removed_unused_timecode_tracks_from": [
+    "v4-teaser-driving.mp4",
+    "v4-teaser-driving-mobile.mp4",
+    "v4-detail-software.mp4",
+    "v4-detail-software-mobile.mp4",
+    "v4-detail-robot.mp4",
+    "v4-detail-robot-mobile.mp4"
+  ],
+  "video_reencoded": false,
+  "preserved_opening_unchanged": true
+}

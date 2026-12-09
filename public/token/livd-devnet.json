@@ -1,0 +1,16 @@
+{
+  "name": "Lived",
+  "symbol": "LIVD",
+  "description": "Experloom Solana devnet test token for human-experience licensing and funded data tasks. No monetary value. Not a mainnet launch.",
+  "image": "https://experloom-v5.pages.dev/token/livd.png",
+  "external_url": "https://experloom-v5.pages.dev",
+  "extensions": {
+    "website": "https://experloom-v5.pages.dev"
+  },
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Solana devnet"
+    }
+  ]
+}

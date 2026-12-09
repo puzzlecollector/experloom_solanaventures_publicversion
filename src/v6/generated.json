@@ -1,0 +1,13 @@
+{
+  "closed-vault": true,
+  "creator-keys": true,
+  "artist-session": true,
+  "robot-seam": true,
+  "robot-dumpling": true,
+  "robot-jewel": true,
+  "hands": true,
+  "robot": true,
+  "reward": true,
+  "campaign": true,
+  "closing": true
+}

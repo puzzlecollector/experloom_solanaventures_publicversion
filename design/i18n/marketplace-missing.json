@@ -1,0 +1,1075 @@
+{
+  "TASK_": [
+    "src/store.jsx:66",
+    "src/marketplace/model.js:117"
+  ],
+  "SAVE": [
+    "src/store.jsx:67",
+    "src/components.jsx:522",
+    "src/story.jsx:581",
+    "src/pages/ExperienceDetail.jsx:214"
+  ],
+  "CONNECT": [
+    "src/store.jsx:74",
+    "src/components.jsx:610",
+    "src/components.jsx:659"
+  ],
+  "CART_REMOVE": [
+    "src/store.jsx:81",
+    "src/components.jsx:925"
+  ],
+  "CART_LICENSE": [
+    "src/store.jsx:83",
+    "src/components.jsx:902"
+  ],
+  "Paid": [
+    "src/store.jsx:123",
+    "src/store.jsx:138",
+    "src/marketplace/model.js:221",
+    "src/marketplace/model.js:275",
+    "src/marketplace/Shared.jsx:62",
+    "src/marketplace/Company.jsx:71",
+    "src/marketplace/Company.jsx:323",
+    "src/marketplace/Company.jsx:488",
+    "src/marketplace/Company.jsx:491",
+    "src/marketplace/Company.jsx:591",
+    "src/marketplace/TaskDetail.jsx:204",
+    "src/marketplace/TaskDetail.jsx:242"
+  ],
+  "READ_NOTIFICATIONS": [
+    "src/store.jsx:148",
+    "src/components.jsx:1034"
+  ],
+  "PURCHASE": [
+    "src/store.jsx:150",
+    "src/components.jsx:755"
+  ],
+  "TOP_UP": [
+    "src/store.jsx:273",
+    "src/components.jsx:648"
+  ],
+  "LIVD": [
+    "src/store.jsx:418",
+    "src/chain.js:6",
+    "src/marketplace/model.js:261",
+    "src/components.jsx:728",
+    "src/story.jsx:598",
+    "src/pages/Home.jsx:618",
+    "src/pages/Home.jsx:690",
+    "src/v5/DemandBoard.jsx:117",
+    "src/marketplace/Shared.jsx:120",
+    "src/marketplace/Shared.jsx:149",
+    "src/pages/Contribute.jsx:798",
+    "src/pages/OwnershipPanel.jsx:209",
+    "src/pages/Protocol.jsx:340",
+    "src/pages/Protocol.jsx:350"
+  ],
+  "ERC-20": [
+    "src/chain.js:6",
+    "src/components.jsx:729",
+    "src/pages/Protocol.jsx:354"
+  ],
+  "Submitted": [
+    "src/marketplace/model.js:5",
+    "src/marketplace/model.js:206",
+    "src/marketplace/model.js:229",
+    "src/marketplace/model.js:311",
+    "src/marketplace/Shared.jsx:64",
+    "src/marketplace/Company.jsx:67",
+    "src/marketplace/Company.jsx:71",
+    "src/marketplace/Company.jsx:250",
+    "src/marketplace/Company.jsx:323",
+    "src/marketplace/Company.jsx:410",
+    "src/marketplace/Company.jsx:421",
+    "src/marketplace/TaskDetail.jsx:181"
+  ],
+  "Not joined": [
+    "src/marketplace/model.js:5"
+  ],
+  "5–10 minutes": [
+    "src/marketplace/model.js:9"
+  ],
+  "Existing dashcam footage": [
+    "src/marketplace/model.js:10"
+  ],
+  "Improve perception in rain and low contrast.": [
+    "src/marketplace/model.js:11"
+  ],
+  "5 minutes": [
+    "src/marketplace/model.js:15",
+    "src/marketplace/CreateTask.jsx:278"
+  ],
+  "Phone microphone": [
+    "src/marketplace/model.js:16"
+  ],
+  "Evaluate natural speech and regional pronunciation.": [
+    "src/marketplace/model.js:17"
+  ],
+  "10 minutes": [
+    "src/marketplace/model.js:21",
+    "src/marketplace/model.js:39",
+    "src/marketplace/model.js:45",
+    "src/marketplace/CreateTask.jsx:279"
+  ],
+  "Phone or smart glasses": [
+    "src/marketplace/model.js:22"
+  ],
+  "Teach visual assistants to connect a goal, action, and result.": [
+    "src/marketplace/model.js:23"
+  ],
+  "20–30 minutes": [
+    "src/marketplace/model.js:27",
+    "src/marketplace/CreateTask.jsx:281"
+  ],
+  "Your professional knowledge": [
+    "src/marketplace/model.js:28"
+  ],
+  "Evaluate specialist reasoning using original teaching cases.": [
+    "src/marketplace/model.js:29"
+  ],
+  "15 minutes": [
+    "src/marketplace/model.js:33"
+  ],
+  "Screen recorder": [
+    "src/marketplace/model.js:34"
+  ],
+  "Understand where people get stuck using unfamiliar software.": [
+    "src/marketplace/model.js:35"
+  ],
+  "Phone camera": [
+    "src/marketplace/model.js:40"
+  ],
+  "Learn the small corrections behind everyday physical tasks.": [
+    "src/marketplace/model.js:41"
+  ],
+  "Phone or written account": [
+    "src/marketplace/model.js:46"
+  ],
+  "Understand the preferences behind everyday choices.": [
+    "src/marketplace/model.js:47"
+  ],
+  "About 15 minutes": [
+    "src/marketplace/model.js:54",
+    "src/marketplace/CreateTask.jsx:40",
+    "src/marketplace/CreateTask.jsx:280"
+  ],
+  "See the task requirements": [
+    "src/marketplace/model.js:55"
+  ],
+  "Deadline passed": [
+    "src/marketplace/model.js:79"
+  ],
+  "Needs funding": [
+    "src/marketplace/model.js:80"
+  ],
+  "Filled": [
+    "src/marketplace/model.js:81"
+  ],
+  "Open": [
+    "src/marketplace/model.js:82",
+    "src/marketplace/model.js:168",
+    "src/marketplace/TaskDetail.jsx:141",
+    "src/marketplace/TaskDetail.jsx:175",
+    "src/marketplace/Tasks.jsx:198",
+    "src/marketplace/Tasks.jsx:199"
+  ],
+  "Enter 1–10,000 LIVD, with at most two decimal places.": [
+    "src/marketplace/model.js:98"
+  ],
+  "Choose how the data may be used.": [
+    "src/marketplace/model.js:109"
+  ],
+  "TASK_COMPANY_CREDIT": [
+    "src/marketplace/model.js:135",
+    "src/marketplace/Company.jsx:107",
+    "src/marketplace/CreateTask.jsx:364"
+  ],
+  "Enter a valid demo credit amount.": [
+    "src/marketplace/model.js:138"
+  ],
+  "TASK_CREATE": [
+    "src/marketplace/model.js:141",
+    "src/marketplace/CreateTask.jsx:96"
+  ],
+  "Check the task requirements and budget.": [
+    "src/marketplace/model.js:144"
+  ],
+  "This task already exists.": [
+    "src/marketplace/model.js:145"
+  ],
+  "Add demo LIVD to the company account before funding this task.": [
+    "src/marketplace/model.js:148",
+    "src/marketplace/model.js:322",
+    "src/marketplace/CreateTask.jsx:360"
+  ],
+  "Your task is ready": [
+    "src/marketplace/model.js:161"
+  ],
+  "The demo budget is reserved. Contributors can now join this task.": [
+    "src/marketplace/model.js:162"
+  ],
+  "This task is no longer available.": [
+    "src/marketplace/model.js:166",
+    "src/marketplace/Tasks.jsx:248"
+  ],
+  "TASK_JOIN": [
+    "src/marketplace/model.js:170",
+    "src/marketplace/TaskDetail.jsx:161"
+  ],
+  "This task is not accepting new contributions.": [
+    "src/marketplace/model.js:171",
+    "src/marketplace/model.js:190"
+  ],
+  "Withdrawn": [
+    "src/marketplace/model.js:172",
+    "src/marketplace/model.js:221",
+    "src/marketplace/model.js:225",
+    "src/marketplace/TaskDetail.jsx:51",
+    "src/marketplace/TaskDetail.jsx:242",
+    "src/marketplace/Tasks.jsx:211"
+  ],
+  "You have already joined this task.": [
+    "src/marketplace/model.js:172"
+  ],
+  "Accept the task requirements and permitted use to continue.": [
+    "src/marketplace/model.js:174"
+  ],
+  "TASK_SUBMIT": [
+    "src/marketplace/model.js:189",
+    "src/marketplace/TaskDetail.jsx:320"
+  ],
+  "Changes requested": [
+    "src/marketplace/model.js:191",
+    "src/marketplace/model.js:235",
+    "src/marketplace/model.js:311",
+    "src/marketplace/Shared.jsx:64",
+    "src/marketplace/Company.jsx:71",
+    "src/marketplace/Company.jsx:323",
+    "src/marketplace/TaskDetail.jsx:175",
+    "src/marketplace/TaskDetail.jsx:332",
+    "src/marketplace/TaskDetail.jsx:440"
+  ],
+  "Join the task before submitting your experience.": [
+    "src/marketplace/model.js:192"
+  ],
+  "Add at least 40 characters of context and confirm your rights.": [
+    "src/marketplace/model.js:194",
+    "src/marketplace/TaskDetail.jsx:317"
+  ],
+  "Check your submission files.": [
+    "src/marketplace/model.js:200"
+  ],
+  "Submission ready for review": [
+    "src/marketplace/model.js:215"
+  ],
+  "Your submission is saved. Switch to the company view to preview its review.": [
+    "src/marketplace/model.js:216"
+  ],
+  "TASK_WITHDRAW": [
+    "src/marketplace/model.js:220",
+    "src/marketplace/TaskDetail.jsx:198",
+    "src/marketplace/TaskDetail.jsx:245",
+    "src/marketplace/TaskDetail.jsx:449"
+  ],
+  "Rejected": [
+    "src/marketplace/model.js:221",
+    "src/marketplace/model.js:235",
+    "src/marketplace/Shared.jsx:64",
+    "src/marketplace/Company.jsx:71",
+    "src/marketplace/Company.jsx:323",
+    "src/marketplace/TaskDetail.jsx:237",
+    "src/marketplace/TaskDetail.jsx:242"
+  ],
+  "This contribution cannot be withdrawn.": [
+    "src/marketplace/model.js:222"
+  ],
+  "TASK_REVIEW": [
+    "src/marketplace/model.js:228",
+    "src/marketplace/Company.jsx:426"
+  ],
+  "Only a submitted contribution can be reviewed.": [
+    "src/marketplace/model.js:229"
+  ],
+  "Choose a review decision.": [
+    "src/marketplace/model.js:231"
+  ],
+  "Explain the requested change or rejection in at least 10 characters.": [
+    "src/marketplace/model.js:233"
+  ],
+  "Confirm that the submission meets the published requirements.": [
+    "src/marketplace/model.js:248"
+  ],
+  "The task has insufficient reserved funds or is closed.": [
+    "src/marketplace/model.js:255"
+  ],
+  "Contributor": [
+    "src/marketplace/model.js:266"
+  ],
+  "Browser-local simulation; no blockchain transaction": [
+    "src/marketplace/model.js:269"
+  ],
+  "Accepted task ·": [
+    "src/marketplace/model.js:294"
+  ],
+  "Your contribution earned LIVD": [
+    "src/marketplace/model.js:302"
+  ],
+  "TASK_TOGGLE": [
+    "src/marketplace/model.js:305",
+    "src/marketplace/Company.jsx:205"
+  ],
+  "Only your company tasks can be opened or closed here.": [
+    "src/marketplace/model.js:306"
+  ],
+  "Finish the pending review before closing this task.": [
+    "src/marketplace/model.js:314"
+  ],
+  "A filled or expired task cannot be reopened.": [
+    "src/marketplace/model.js:320"
+  ],
+  "Unknown task action.": [
+    "src/marketplace/model.js:340"
+  ],
+  "(prefers-reduced-motion: reduce)": [
+    "src/motion.jsx:9",
+    "src/motion.jsx:13",
+    "src/components.jsx:312"
+  ],
+  "Lived (LIVD) · ERC-20 + IPFS": [
+    "src/components.jsx:290"
+  ],
+  "당신의 지식과 경험을 당신의 자산으로. Experloom은 사람이 만든 경험 데이터를 AI 팀과 연결하고, LIVD 결제·소유권 기록·IPFS 콘텐츠 접근을 함께 설계하는 지식 거래 플랫폼입니다.": [
+    "src/components.jsx:297"
+  ],
+  "AI learned from us. It’s time it paid us. Own and exchange human knowledge, expertise, and lived experience through LIVD payments, on-chain ownership, and IPFS content.": [
+    "src/components.jsx:298"
+  ],
+  "meta[name=\"description\"]": [
+    "src/components.jsx:299"
+  ],
+  "meta[property=\"og:description\"]": [
+    "src/components.jsx:300"
+  ],
+  "meta[property=\"og:title\"]": [
+    "src/components.jsx:301"
+  ],
+  "Buy experiences": [
+    "src/components.jsx:340",
+    "src/marketplace/Shared.jsx:38"
+  ],
+  "Find paid tasks": [
+    "src/components.jsx:341",
+    "src/v5/Home.jsx:200",
+    "src/marketplace/Shared.jsx:46",
+    "src/marketplace/Shared.jsx:152",
+    "src/marketplace/Company.jsx:551",
+    "src/marketplace/Company.jsx:606"
+  ],
+  "For AI teams": [
+    "src/components.jsx:342",
+    "src/components.jsx:449",
+    "src/marketplace/Shared.jsx:54"
+  ],
+  "Sell an experience": [
+    "src/components.jsx:375",
+    "src/components.jsx:403",
+    "src/v5/Home.jsx:204",
+    "src/marketplace/Shared.jsx:123",
+    "src/marketplace/Tasks.jsx:237"
+  ],
+  "Switch to English": [
+    "src/components.jsx:427",
+    "src/components.jsx:428"
+  ],
+  "EN": [
+    "src/components.jsx:431"
+  ],
+  "ERC-20 + IPFS": [
+    "src/components.jsx:473"
+  ],
+  "currentColor": [
+    "src/components.jsx:526",
+    "src/story.jsx:585",
+    "src/pages/ExperienceDetail.jsx:218"
+  ],
+  "LIVED / ERC-20": [
+    "src/components.jsx:626",
+    "src/pages/OwnershipPanel.jsx:201"
+  ],
+  "100 LIVD": [
+    "src/components.jsx:640"
+  ],
+  "250 LIVD": [
+    "src/components.jsx:641"
+  ],
+  "500 LIVD": [
+    "src/components.jsx:642"
+  ],
+  "LIVD-": [
+    "src/components.jsx:724"
+  ],
+  "Your knowledge bag": [
+    "src/components.jsx:771"
+  ],
+  "Escape": [
+    "src/v5/Sound.jsx:233",
+    "src/v5/Home.jsx:1007"
+  ],
+  "(max-width: 760px)": [
+    "src/v5/Home.jsx:58",
+    "src/v5/Home.jsx:60",
+    "src/story.jsx:217",
+    "src/story.jsx:246"
+  ],
+  "For AI teams: buy data or post a paid task": [
+    "src/v5/Home.jsx:210"
+  ],
+  "Two ways to earn LIVD": [
+    "src/v5/Home.jsx:961"
+  ],
+  "Interactive demo. Tasks, reviews, and LIVD balances are saved in this browser. No real payments or uploads to a server.": [
+    "src/marketplace/Shared.jsx:22"
+  ],
+  "Marketplace paths": [
+    "src/marketplace/Shared.jsx:31"
+  ],
+  "Task progress": [
+    "src/marketplace/Shared.jsx:70"
+  ],
+  "Join the task": [
+    "src/marketplace/Shared.jsx:71"
+  ],
+  "Company review": [
+    "src/marketplace/Shared.jsx:71"
+  ],
+  "Earn LIVD": [
+    "src/marketplace/Shared.jsx:71"
+  ],
+  "TWO WAYS YOUR EXPERIENCE CREATES VALUE": [
+    "src/marketplace/Shared.jsx:89"
+  ],
+  "What you know.": [
+    "src/marketplace/Shared.jsx:92"
+  ],
+  "What they need.": [
+    "src/marketplace/Shared.jsx:94"
+  ],
+  "Offer an experience you already have. Or answer a paid request from an AI team. You choose the contribution and the terms.": [
+    "src/marketplace/Shared.jsx:98"
+  ],
+  "01 / YOU SET THE OFFER": [
+    "src/marketplace/Shared.jsx:108"
+  ],
+  "Sell what you know.": [
+    "src/marketplace/Shared.jsx:109"
+  ],
+  "Your footage, skills, insight, or lived experience. Add context, choose the rights, and set a price in LIVD.": [
+    "src/marketplace/Shared.jsx:112"
+  ],
+  "AI buyer": [
+    "src/marketplace/Shared.jsx:118"
+  ],
+  "See what people can offer": [
+    "src/marketplace/Shared.jsx:127"
+  ],
+  "02 / A COMPANY SETS THE TASK": [
+    "src/marketplace/Shared.jsx:137"
+  ],
+  "Do what they need.": [
+    "src/marketplace/Shared.jsx:138"
+  ],
+  "A clear brief. A reward set upfront. Join a task, submit your work, and earn LIVD when the company accepts it.": [
+    "src/marketplace/Shared.jsx:141"
+  ],
+  "Funded task": [
+    "src/marketplace/Shared.jsx:145"
+  ],
+  "Post a task for your team": [
+    "src/marketplace/Shared.jsx:156"
+  ],
+  "Human experience. Clear terms. A traceable exchange.": [
+    "src/marketplace/Shared.jsx:166"
+  ],
+  "LIVD carries the payment. The experience record carries the agreed rights. Encrypted IPFS storage is planned for the live platform.": [
+    "src/marketplace/Shared.jsx:169"
+  ],
+  "INPUT": [
+    "src/pages/Explore.jsx:31"
+  ],
+  "TEXTAREA": [
+    "src/pages/Explore.jsx:31"
+  ],
+  "SELECT": [
+    "src/pages/Explore.jsx:31"
+  ],
+  "Buy an existing experience, with clear rights and a LIVD price.": [
+    "src/pages/Explore.jsx:123"
+  ],
+  "Need custom data? Post a task": [
+    "src/pages/Explore.jsx:125"
+  ],
+  "KB": [
+    "src/pages/ExperienceDetail.jsx:313",
+    "src/marketplace/TaskDetail.jsx:401"
+  ],
+  "Ask for the data": [
+    "src/marketplace/Company.jsx:33"
+  ],
+  "you cannot find.": [
+    "src/marketplace/Company.jsx:35"
+  ],
+  "Define a real-world data gap. Set a LIVD reward. Let people contribute the experience, context, and expertise your model needs.": [
+    "src/marketplace/Company.jsx:38"
+  ],
+  "THE COMPANY WORKSPACE": [
+    "src/marketplace/Company.jsx:77"
+  ],
+  "Better data starts": [
+    "src/marketplace/Company.jsx:79"
+  ],
+  "with a clear ask.": [
+    "src/marketplace/Company.jsx:81"
+  ],
+  "Start with a small batch. Fund accepted contributions from your own budget, then expand the collection that works.": [
+    "src/marketplace/Company.jsx:85"
+  ],
+  "Post a paid task": [
+    "src/marketplace/Company.jsx:96",
+    "src/marketplace/CreateTask.jsx:104",
+    "src/marketplace/Tasks.jsx:91"
+  ],
+  "Available demo LIVD": [
+    "src/marketplace/Company.jsx:103"
+  ],
+  "Add 1,000 demo LIVD": [
+    "src/marketplace/Company.jsx:109"
+  ],
+  "Reserved for your tasks": [
+    "src/marketplace/Company.jsx:115"
+  ],
+  "Only accepted work releases payment.": [
+    "src/marketplace/Company.jsx:117"
+  ],
+  "Waiting for review": [
+    "src/marketplace/Company.jsx:121"
+  ],
+  "Open the review queue": [
+    "src/marketplace/Company.jsx:124"
+  ],
+  "All demo task payouts": [
+    "src/marketplace/Company.jsx:130"
+  ],
+  "An equal amount reaches contributor earnings.": [
+    "src/marketplace/Company.jsx:132"
+  ],
+  "Specify": [
+    "src/marketplace/Company.jsx:138"
+  ],
+  "The task, the format, and what acceptance means.": [
+    "src/marketplace/Company.jsx:139"
+  ],
+  "Fund": [
+    "src/marketplace/Company.jsx:143"
+  ],
+  "Reward per contribution × the number you need.": [
+    "src/marketplace/Company.jsx:144"
+  ],
+  "Review & pay": [
+    "src/marketplace/Company.jsx:148"
+  ],
+  "Accept useful work, request changes, or explain a rejection.": [
+    "src/marketplace/Company.jsx:149"
+  ],
+  "Company workspace views": [
+    "src/marketplace/Company.jsx:152"
+  ],
+  "Your funded tasks": [
+    "src/marketplace/Company.jsx:158"
+  ],
+  "Review contributions": [
+    "src/marketplace/Company.jsx:166"
+  ],
+  "{0} per contribution × {1} places": [
+    "src/marketplace/Company.jsx:181",
+    "src/marketplace/CreateTask.jsx:308"
+  ],
+  "Reserved": [
+    "src/marketplace/Company.jsx:190"
+  ],
+  "Accepted": [
+    "src/marketplace/Company.jsx:194"
+  ],
+  "View task": [
+    "src/marketplace/Company.jsx:200",
+    "src/marketplace/Company.jsx:334",
+    "src/marketplace/Tasks.jsx:211"
+  ],
+  "Fund & reopen task": [
+    "src/marketplace/Company.jsx:209"
+  ],
+  "Close & return unused funds": [
+    "src/marketplace/Company.jsx:210"
+  ],
+  "Your first collection can start small.": [
+    "src/marketplace/Company.jsx:221"
+  ],
+  "Try five contributions with clear acceptance criteria. You choose the reward and the total budget.": [
+    "src/marketplace/Company.jsx:222"
+  ],
+  "Create your first task": [
+    "src/marketplace/Company.jsx:225"
+  ],
+  "Contributor demo account": [
+    "src/marketplace/Company.jsx:242"
+  ],
+  "Revision {0}": [
+    "src/marketplace/Company.jsx:245"
+  ],
+  "Review submission": [
+    "src/marketplace/Company.jsx:250"
+  ],
+  "View review": [
+    "src/marketplace/Company.jsx:250"
+  ],
+  "No submissions to review yet.": [
+    "src/marketplace/Company.jsx:261"
+  ],
+  "Try a task as a contributor, then return here to review it from the company side.": [
+    "src/marketplace/Company.jsx:262",
+    "src/marketplace/Company.jsx:330"
+  ],
+  "Try the contributor flow": [
+    "src/marketplace/Company.jsx:265"
+  ],
+  "START WITH A REAL DATA NEED": [
+    "src/marketplace/Company.jsx:273"
+  ],
+  "A useful brief beats a big upload.": [
+    "src/marketplace/Company.jsx:274"
+  ],
+  "Or buy an existing experience": [
+    "src/marketplace/Company.jsx:277"
+  ],
+  "Use this brief as a template": [
+    "src/marketplace/Company.jsx:297"
+  ],
+  "No submission to review yet.": [
+    "src/marketplace/Company.jsx:327"
+  ],
+  "Review contribution": [
+    "src/marketplace/Company.jsx:357"
+  ],
+  "COMPANY DEMO ACCOUNT": [
+    "src/marketplace/Company.jsx:362"
+  ],
+  "Fictional demo response": [
+    "src/marketplace/Company.jsx:366",
+    "src/marketplace/TaskDetail.jsx:354"
+  ],
+  "Submitted experience": [
+    "src/marketplace/Company.jsx:371"
+  ],
+  "Review against the published criteria": [
+    "src/marketplace/Company.jsx:384"
+  ],
+  "Agreed reward": [
+    "src/marketplace/Company.jsx:398"
+  ],
+  "Demo budget remaining": [
+    "src/marketplace/Company.jsx:402",
+    "src/marketplace/TaskDetail.jsx:116"
+  ],
+  "Acceptance releases the fixed reward once. Changes and rejection release no funds.": [
+    "src/marketplace/Company.jsx:416"
+  ],
+  "Accepted. Demo LIVD moved from the reserved budget to contributor earnings.": [
+    "src/marketplace/Company.jsx:429"
+  ],
+  "Review saved. No funds were released.": [
+    "src/marketplace/Company.jsx:430"
+  ],
+  "Your review decision": [
+    "src/marketplace/Company.jsx:435"
+  ],
+  "Accept & release LIVD": [
+    "src/marketplace/Company.jsx:437"
+  ],
+  "Request changes": [
+    "src/marketplace/Company.jsx:438"
+  ],
+  "Reject with feedback": [
+    "src/marketplace/Company.jsx:439"
+  ],
+  "Review note (optional)": [
+    "src/marketplace/Company.jsx:454"
+  ],
+  "Explain your decision": [
+    "src/marketplace/Company.jsx:454"
+  ],
+  "Useful feedback helps the next contribution.": [
+    "src/marketplace/Company.jsx:457"
+  ],
+  "Give specific feedback, with at least 10 characters.": [
+    "src/marketplace/Company.jsx:458"
+  ],
+  "I reviewed the submission and confirm it meets the published requirements.": [
+    "src/marketplace/Company.jsx:476"
+  ],
+  "Accept & release {0}": [
+    "src/marketplace/Company.jsx:481"
+  ],
+  "Save review": [
+    "src/marketplace/Company.jsx:481"
+  ],
+  "Reward released. Receipt saved.": [
+    "src/marketplace/Company.jsx:491"
+  ],
+  "You can return to the contributor view to see this decision.": [
+    "src/marketplace/Company.jsx:494"
+  ],
+  "Download payout receipt": [
+    "src/marketplace/Company.jsx:505",
+    "src/marketplace/TaskDetail.jsx:223"
+  ],
+  "Download accepted contribution": [
+    "src/marketplace/Company.jsx:522"
+  ],
+  "View as contributor": [
+    "src/marketplace/Company.jsx:527"
+  ],
+  "YOUR EXPERIENCE AT WORK": [
+    "src/marketplace/Company.jsx:546"
+  ],
+  "Tasks. Progress. Rewards.": [
+    "src/marketplace/Company.jsx:547"
+  ],
+  "Follow your submissions from the first brief to the final LIVD receipt.": [
+    "src/marketplace/Company.jsx:548"
+  ],
+  "Task account views": [
+    "src/marketplace/Company.jsx:555"
+  ],
+  "Company view": [
+    "src/marketplace/Company.jsx:569"
+  ],
+  "View payout receipt": [
+    "src/marketplace/Company.jsx:591"
+  ],
+  "View my progress": [
+    "src/marketplace/Company.jsx:591",
+    "src/marketplace/Tasks.jsx:211"
+  ],
+  "Your first paid task is waiting.": [
+    "src/marketplace/Company.jsx:602"
+  ],
+  "Find a brief that fits your experience. Join, contribute, and follow its review here.": [
+    "src/marketplace/Company.jsx:603"
+  ],
+  "[aria-invalid=\"true\"]": [
+    "src/marketplace/CreateTask.jsx:74"
+  ],
+  "Confirm the published terms before reserving the demo budget.": [
+    "src/marketplace/CreateTask.jsx:88"
+  ],
+  "Task published. Its demo LIVD budget is reserved.": [
+    "src/marketplace/CreateTask.jsx:98"
+  ],
+  "The brief": [
+    "src/marketplace/CreateTask.jsx:110"
+  ],
+  "Terms & budget": [
+    "src/marketplace/CreateTask.jsx:110"
+  ],
+  "Review & fund": [
+    "src/marketplace/CreateTask.jsx:110"
+  ],
+  "Start with one useful data gap. Describe what a person should deliver and how you will decide whether it meets the brief.": [
+    "src/marketplace/CreateTask.jsx:126"
+  ],
+  "A specific experience your team needs": [
+    "src/marketplace/CreateTask.jsx:134"
+  ],
+  "Your AI team or data company": [
+    "src/marketplace/CreateTask.jsx:143"
+  ],
+  "Why this helps your AI": [
+    "src/marketplace/CreateTask.jsx:171"
+  ],
+  "Acceptance criteria": [
+    "src/marketplace/CreateTask.jsx:181"
+  ],
+  "What must a successful contribution include?": [
+    "src/marketplace/CreateTask.jsx:190"
+  ],
+  "Review target": [
+    "src/marketplace/CreateTask.jsx:230",
+    "src/marketplace/TaskDetail.jsx:112"
+  ],
+  "reviewDays": [
+    "src/marketplace/CreateTask.jsx:233"
+  ],
+  "Within {0} days": [
+    "src/marketplace/CreateTask.jsx:237",
+    "src/marketplace/TaskDetail.jsx:113"
+  ],
+  "Audio + transcript": [
+    "src/marketplace/CreateTask.jsx:255"
+  ],
+  "Estimated contributor time": [
+    "src/marketplace/CreateTask.jsx:269"
+  ],
+  "Budget to reserve": [
+    "src/marketplace/CreateTask.jsx:305",
+    "src/marketplace/CreateTask.jsx:349"
+  ],
+  "READY FOR CONTRIBUTORS": [
+    "src/marketplace/CreateTask.jsx:320"
+  ],
+  "Company": [
+    "src/marketplace/CreateTask.jsx:333"
+  ],
+  "Reward": [
+    "src/marketplace/CreateTask.jsx:337"
+  ],
+  "Places": [
+    "src/marketplace/CreateTask.jsx:341"
+  ],
+  "Available company balance": [
+    "src/marketplace/CreateTask.jsx:353"
+  ],
+  "Add demo company funds": [
+    "src/marketplace/CreateTask.jsx:370"
+  ],
+  "I agree to review against these criteria and release the stated reward for each accepted contribution.": [
+    "src/marketplace/CreateTask.jsx:385"
+  ],
+  "The full demo budget is reserved when published. Unused funds return to the company account when the task closes after pending reviews are resolved.": [
+    "src/marketplace/CreateTask.jsx:396"
+  ],
+  "Reserve budget & publish": [
+    "src/marketplace/CreateTask.jsx:409"
+  ],
+  "This file is not available in this browser. Upload it again.": [
+    "src/marketplace/TaskDetail.jsx:37"
+  ],
+  "Task brief": [
+    "src/marketplace/TaskDetail.jsx:54"
+  ],
+  "Community task · demo": [
+    "src/marketplace/TaskDetail.jsx:62",
+    "src/marketplace/Tasks.jsx:182"
+  ],
+  "Example company task": [
+    "src/marketplace/TaskDetail.jsx:62",
+    "src/marketplace/Tasks.jsx:182"
+  ],
+  "What the company needs": [
+    "src/marketplace/TaskDetail.jsx:81"
+  ],
+  "Why this helps AI": [
+    "src/marketplace/TaskDetail.jsx:83"
+  ],
+  "What an accepted contribution includes": [
+    "src/marketplace/TaskDetail.jsx:85"
+  ],
+  "Know the terms first.": [
+    "src/marketplace/TaskDetail.jsx:97"
+  ],
+  "Format": [
+    "src/marketplace/TaskDetail.jsx:104"
+  ],
+  "Submit by": [
+    "src/marketplace/TaskDetail.jsx:108"
+  ],
+  "Payment follows acceptance against this brief. Joining does not guarantee acceptance or reserve a place.": [
+    "src/marketplace/TaskDetail.jsx:122"
+  ],
+  "You keep source attribution. The company receives the specified license; no raw-data resale.": [
+    "src/marketplace/TaskDetail.jsx:127"
+  ],
+  "This sounds like you?": [
+    "src/marketplace/TaskDetail.jsx:140"
+  ],
+  "Join with the contributor demo account. Your progress stays in your workspace.": [
+    "src/marketplace/TaskDetail.jsx:145"
+  ],
+  "I can meet the requirements and agree to the stated use and reward.": [
+    "src/marketplace/TaskDetail.jsx:155"
+  ],
+  "You joined the demo task. Add your contribution next.": [
+    "src/marketplace/TaskDetail.jsx:162"
+  ],
+  "Join this task": [
+    "src/marketplace/TaskDetail.jsx:167"
+  ],
+  "Awaiting review": [
+    "src/marketplace/TaskDetail.jsx:183"
+  ],
+  "Your experience is in the review queue.": [
+    "src/marketplace/TaskDetail.jsx:184"
+  ],
+  "For this demo, switch to the company view to accept the work, request changes, or reject it. No payout happens automatically.": [
+    "src/marketplace/TaskDetail.jsx:187"
+  ],
+  "Preview company review": [
+    "src/marketplace/TaskDetail.jsx:193"
+  ],
+  "Withdraw submission": [
+    "src/marketplace/TaskDetail.jsx:200",
+    "src/marketplace/TaskDetail.jsx:247"
+  ],
+  "Accepted · demo payout": [
+    "src/marketplace/TaskDetail.jsx:208"
+  ],
+  "Your experience earned {0}.": [
+    "src/marketplace/TaskDetail.jsx:209"
+  ],
+  "The company budget decreased by the same amount. Your demo earnings and receipt are saved in your workspace.": [
+    "src/marketplace/TaskDetail.jsx:212"
+  ],
+  "View my earnings": [
+    "src/marketplace/TaskDetail.jsx:226"
+  ],
+  "This contribution was not accepted. No LIVD was paid; the company feedback explains why.": [
+    "src/marketplace/TaskDetail.jsx:238"
+  ],
+  "This task is no longer accepting submissions. Your saved progress remains in your workspace.": [
+    "src/marketplace/TaskDetail.jsx:239"
+  ],
+  "Use up to five files, 25 MB per file and 50 MB in total.": [
+    "src/marketplace/TaskDetail.jsx:285"
+  ],
+  "Could not save every file. Check browser storage and try again.": [
+    "src/marketplace/TaskDetail.jsx:306"
+  ],
+  "Submission saved for company review. No real data was sent.": [
+    "src/marketplace/TaskDetail.jsx:322"
+  ],
+  "Update your submission.": [
+    "src/marketplace/TaskDetail.jsx:333"
+  ],
+  "Show the useful part.": [
+    "src/marketplace/TaskDetail.jsx:334"
+  ],
+  "Example submission: I documented the situation, the action I took, and the result. The unexpected detail changed my decision. This is fictional demonstration text for testing the review and payment flow, not collected human training data.": [
+    "src/marketplace/TaskDetail.jsx:344"
+  ],
+  "Try an example response": [
+    "src/marketplace/TaskDetail.jsx:351"
+  ],
+  "Your experience and context": [
+    "src/marketplace/TaskDetail.jsx:356"
+  ],
+  "What happened, what did you do, and what changed?": [
+    "src/marketplace/TaskDetail.jsx:368"
+  ],
+  "Add your source files": [
+    "src/marketplace/TaskDetail.jsx:374"
+  ],
+  "Video, audio, images, documents, or structured data. Up to five files; 25 MB each, 50 MB total.": [
+    "src/marketplace/TaskDetail.jsx:377"
+  ],
+  "Saving files…": [
+    "src/marketplace/TaskDetail.jsx:383"
+  ],
+  "Submission files": [
+    "src/marketplace/TaskDetail.jsx:390"
+  ],
+  "Remove file: {0}": [
+    "src/marketplace/TaskDetail.jsx:405"
+  ],
+  "I have the right to share this material, have removed private information, and accept this task’s permitted use.": [
+    "src/marketplace/TaskDetail.jsx:433"
+  ],
+  "Resubmit for review": [
+    "src/marketplace/TaskDetail.jsx:441"
+  ],
+  "Submit for review": [
+    "src/marketplace/TaskDetail.jsx:442"
+  ],
+  "Leave this task": [
+    "src/marketplace/TaskDetail.jsx:451"
+  ],
+  "Task submissions are private to the demo review flow. They are not automatically listed for sale in the experience marketplace.": [
+    "src/marketplace/TaskDetail.jsx:456"
+  ],
+  "Your everyday.": [
+    "src/marketplace/Tasks.jsx:57"
+  ],
+  "Their missing data.": [
+    "src/marketplace/Tasks.jsx:59"
+  ],
+  "AI teams and data buyers set a task and a LIVD reward. Choose a brief, share the experience, and get paid when your work is accepted.": [
+    "src/marketplace/Tasks.jsx:62"
+  ],
+  "HUMAN EXPERIENCE. SPECIFIC DEMAND.": [
+    "src/marketplace/Tasks.jsx:72"
+  ],
+  "Make your next": [
+    "src/marketplace/Tasks.jsx:74"
+  ],
+  "experience count.": [
+    "src/marketplace/Tasks.jsx:76"
+  ],
+  "No need to guess what to upload. Start with what a company is looking for.": [
+    "src/marketplace/Tasks.jsx:79"
+  ],
+  "Need something specific?": [
+    "src/marketplace/Tasks.jsx:84"
+  ],
+  "Start a small collection. Set the criteria, reserve the reward, and review each contribution.": [
+    "src/marketplace/Tasks.jsx:87"
+  ],
+  "Choose a task": [
+    "src/marketplace/Tasks.jsx:99"
+  ],
+  "Submit your experience": [
+    "src/marketplace/Tasks.jsx:104"
+  ],
+  "Get accepted. Earn LIVD.": [
+    "src/marketplace/Tasks.jsx:109"
+  ],
+  "Search driving, voice, skills…": [
+    "src/marketplace/Tasks.jsx:118"
+  ],
+  "Sort tasks": [
+    "src/marketplace/Tasks.jsx:147",
+    "src/marketplace/Tasks.jsx:150"
+  ],
+  "Recommended": [
+    "src/marketplace/Tasks.jsx:153"
+  ],
+  "Highest reward": [
+    "src/marketplace/Tasks.jsx:154"
+  ],
+  "Deadline first": [
+    "src/marketplace/Tasks.jsx:155"
+  ],
+  "{0} tasks to explore": [
+    "src/marketplace/Tasks.jsx:160"
+  ],
+  "My task progress": [
+    "src/marketplace/Tasks.jsx:162"
+  ],
+  "Demo reward reserved": [
+    "src/marketplace/Tasks.jsx:199"
+  ],
+  "{0} places remaining": [
+    "src/marketplace/Tasks.jsx:201"
+  ],
+  "No tasks match these filters.": [
+    "src/marketplace/Tasks.jsx:224"
+  ],
+  "Try another search or explore a different category.": [
+    "src/marketplace/Tasks.jsx:225"
+  ],
+  "Already have something worth sharing?": [
+    "src/marketplace/Tasks.jsx:234"
+  ],
+  "You can offer an experience directly and set your own LIVD price.": [
+    "src/marketplace/Tasks.jsx:235"
+  ],
+  "Dismiss": [
+    "src/marketplace/Tasks.jsx:249"
+  ]
+}

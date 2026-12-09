@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "id": "6459905",
+    "author": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/woman-in-white-longsleeves-shirt-carefully-cutting-the-fabrics-6459905/",
+    "title": "A tailor cutting fabric in a workshop",
+    "start": 0,
+    "seconds": 13,
+    "type": "licensed documentary footage; not generated",
+    "license": "https://www.pexels.com/license/",
+    "duration": 12.76,
+    "sha256": "1a067ce35b9795af5ec96e77aa6874eae5272e6758c2d49b2adc4637deadbf21"
+  },
+  "athlete": {
+    "id": "10340707",
+    "author": "cottonbro studio",
+    "page": "https://www.pexels.com/video/man-serving-tennis-ball-10340707/",
+    "title": "A tennis serve under a spotlight",
+    "start": 0,
+    "seconds": 7,
+    "type": "licensed documentary footage; not generated",
+    "license": "https://www.pexels.com/license/",
+    "duration": 7,
+    "sha256": "6ae8b065dbcabc5bd698312804b319ae7ee8be2c9026df7624dbcdc574afd64a"
+  },
+  "record": {
+    "id": "8357897",
+    "author": "Ron Lach",
+    "page": "https://www.pexels.com/video/woman-recording-herself-cooking-8357897/",
+    "title": "Recording a cooking demonstration on a phone",
+    "start": 0,
+    "seconds": 12,
+    "type": "licensed documentary footage; not generated",
+    "license": "https://www.pexels.com/license/",
+    "duration": 12,
+    "sha256": "e05233c871e01c6a9fd427daf9a8cf11328f977cacce0e113b3bd5af1b0c512f"
+  },
+  "power": {
+    "id": "7140928",
+    "author": "MrColo",
+    "page": "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+    "title": "Server units in a data center",
+    "start": 0,
+    "seconds": 9,
+    "type": "licensed documentary footage; not generated",
+    "license": "https://www.pexels.com/license/",
+    "duration": 9,
+    "sha256": "bc9185115154846f9cb5b53d5bf24d309142435b2fc08906c4c84ebb7ef0dead"
+  }
+}

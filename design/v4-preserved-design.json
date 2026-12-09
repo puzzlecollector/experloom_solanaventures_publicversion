@@ -1,0 +1,37 @@
+[
+  {
+    "v3": "src/styles.css",
+    "v4": "src/styles.css",
+    "same_normalized_text": true
+  },
+  {
+    "v3": "src/responsive.css",
+    "v4": "src/responsive.css",
+    "same_normalized_text": true
+  },
+  {
+    "v3": "src/story.css",
+    "v4": "src/story.css",
+    "same_normalized_text": true
+  },
+  {
+    "v3": "src/workspace.css",
+    "v4": "src/workspace.css",
+    "same_normalized_text": true
+  },
+  {
+    "v3": "src/v3/cinema.css",
+    "v4": "src/v4/cinema.css",
+    "same_normalized_text": true
+  },
+  {
+    "v3": "src/v3/edition-three.css",
+    "v4": "src/v4/edition-three.css",
+    "same_normalized_text": true
+  },
+  {
+    "v3": "src/v3/Sound.jsx",
+    "v4": "src/v4/Sound.jsx",
+    "same_normalized_text": true
+  }
+]

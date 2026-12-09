@@ -1,0 +1,101 @@
+{
+  "closed-vault": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25705-8f13-76e3-8f5d-6ae905023a8c",
+    "sha256": "97a6e8e490bf9ac3de6753aa396a26491589305132124915a50de50bcb28aefc",
+    "bytes": 3282169,
+    "estimated_cost_usd": 0.7,
+    "purpose": "A practical close-up of the moment several workers’ recordings disappear behind a single lock."
+  },
+  "creator-keys": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25705-8fea-73e2-bdc3-a4b710d07af3",
+    "sha256": "5922f0b5e12a3cea72fbcd6b56cdd478f297ff1c5f8a58e9521e222a87a4f862",
+    "bytes": 4927097,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Three makers each hold a key to their own recording."
+  },
+  "artist-session": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25705-90b9-7070-862d-a05153ca51ea",
+    "sha256": "d321b1e738b19513e1df8e13a3558af7365496ca3293c70c5cbf946855afd0c6",
+    "bytes": 3575094,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Illustrative private rehearsal that a living artist could offer independently of any public performance."
+  },
+  "robot-seam": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25705-9187-7ed1-b078-233f06eb6c68",
+    "sha256": "246bd72fe53d1cc935c06a98d01a08e1949ca8e64bc58302ab620c00f18b410b",
+    "bytes": 3355153,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Illustrative manufacturing trial paired with a real sewing operator."
+  },
+  "robot-dumpling": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25705-9256-7851-b3bf-3ac9ede006fe",
+    "sha256": "acee6d86672d3eb1298655b45e089a57e6de9b06e82323c2df1d43b18628ff0a",
+    "bytes": 2983056,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Illustrative cooking trial paired with a real manual dumpling fold."
+  },
+  "robot-jewel": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25705-9321-79a1-a158-bd7c35c2e329",
+    "sha256": "5d86478ae99d5c1e551245ebb94feccc7bde8e8be5da0458efc27dcc073804de",
+    "bytes": 3799365,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Illustrative precision-assembly trial paired with real watchmaking footage."
+  },
+  "hands": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25707-ce00-7631-8d06-1bf139f300e6",
+    "sha256": "57a3f7b27624c0ccbf8a90b2b7612c2aea07ca44773cc1b19931c6e9f1d6eab1",
+    "bytes": 5903693,
+    "estimated_cost_usd": 0.7,
+    "purpose": "The skill: tacit pressure, timing, and correction."
+  },
+  "robot": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25707-cecf-7903-9aad-e54ce54be6e4",
+    "sha256": "24479c0ac89126b035a3e2d4b92fce696262bb97511924bc911ddc147833e364",
+    "bytes": 3865185,
+    "estimated_cost_usd": 0.7,
+    "purpose": "A potential buyer: robotic manipulation training."
+  },
+  "reward": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25707-cfa3-7f51-a93a-cba0231bd562",
+    "sha256": "5c22cb93e10944444892055d6b8884d3a59497fd9fd9ae11a4e361d5eb6cf431",
+    "bytes": 4992403,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Return: pride and payment go back to the person."
+  },
+  "campaign": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25707-d073-73a0-86dc-a0b65d08dd69",
+    "sha256": "291a3ace59237fa82917910fcd4044b5b0b880434ad5d5f16655b810713ca196",
+    "bytes": 3968358,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Paid request: follow a buyer brief and record a practical task."
+  },
+  "closing": {
+    "provider": "fal.ai",
+    "model": "fal-ai/kling-video/v2.5-turbo/pro/text-to-video",
+    "request_id": "01a25707-d140-72c2-b1a9-ec97c402acd8",
+    "sha256": "deeb1b2bef89dd9aa8f752c2958100931e970273a32aa0fc43379790e1435cbf",
+    "bytes": 3793226,
+    "estimated_cost_usd": 0.7,
+    "purpose": "Human agency: the future belongs to its contributors."
+  }
+}

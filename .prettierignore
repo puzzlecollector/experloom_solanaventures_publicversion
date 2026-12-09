@@ -1,0 +1,7 @@
+node_modules
+dist
+.env*
+design/reference
+design/raw
+test-results
+public/media

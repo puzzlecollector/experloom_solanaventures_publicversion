@@ -1,0 +1,36 @@
+{
+  "project": "experloom-v5",
+  "hosting": "Cloudflare Pages, static assets only",
+  "production_branch": "main",
+  "public_url": "https://experloom-v5.pages.dev/",
+  "deployment_url": "https://24427f22.experloom-v5.pages.dev/",
+  "deployment_id": "24427f22-11c5-4c3c-9a20-513b31235333",
+  "initial_deployment_id": "02b412ef-9d38-4b91-98ec-b5c0781d5b60",
+  "recorded_at_utc": "2026-12-03T05:32:42.343180+00:00",
+  "wrangler_version": "4.170.0",
+  "build": {
+    "checked_at_utc": "2026-12-03T05:29:02.009446+00:00",
+    "file_count": 403,
+    "total_bytes": 738145904,
+    "largest_asset": "media/story/v3-driving.webm",
+    "largest_bytes": 12464267,
+    "static_only": true,
+    "spa_ready": true,
+    "private_files_absent": true,
+    "html_sha256": "06f06c77daa6443d5e03c7be5694ca77bdf41a61c31201e77f38c50caa615e83",
+    "bundles": {
+      "assets/index-BiBmaOUy.js": "52412b1cb968fdfbd7ea2d24fbd1c782020487d2ebe937ba5f5be36c70d7eaf6",
+      "assets/index-C9LpHkMQ.css": "b62b6f73097acfecced66089681af2e3bc871d59c8aaf4de270faa673b53a58e",
+      "assets/rolldown-runtime-BLXQ4ufn.js": "a48dc314a578fa826f7bf2a99d74dd7a1459021e1a723eaf44bf290ec0e676d6",
+      "assets/vendor-BofDG0-X.css": "6b3e69053668c2bbee77bbb21e47888774c0ede0eb399d22da7f2f1dc72a3097",
+      "assets/vendor-CVTY4HUd.js": "0a5e296d84af438d4b992aad598cd59d6094e41a45d48f0d3915387282bf9592"
+    }
+  },
+  "checks": {
+    "public": "test-results/cloudflare-deploy/public-checks.json",
+    "static_media": "test-results/cloudflare-deploy/static-media/results.json",
+    "native_media_and_interactions": "test-results/v5-experience/results.json",
+    "public_interactions_before_media_fix": "test-results/cloudflare-deploy/interactions/results.json"
+  },
+  "scope": "Browser-local frontend demo; no Functions, paid services or live blockchain/backend."
+}

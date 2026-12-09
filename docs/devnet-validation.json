@@ -1,0 +1,116 @@
+{
+  "checkedAt": "2026-12-07T10:02:08.086690+00:00",
+  "network": "Solana devnet",
+  "mint": "pHUR5HX5zSwvLyAhgkYELwdXQwVmehCUtckh1E5r6mN",
+  "production": "https://experloom-v5.pages.dev",
+  "deployedBuild": "https://130a4538.experloom-v5.pages.dev",
+  "isolatedTests": 23,
+  "liveJourneys": [
+    "three-independent-wallet-accounts-and-profiles",
+    "real-devnet-faucets-and-refresh",
+    "contributor-real-upload-publish-and-private-access",
+    "ai-company-purchase-download-and-duplicate-protection",
+    "data-broker-ownership-and-existing-license-survival",
+    "company-creates-and-funds-task",
+    "contributor-task-submission-and-reviewer-access",
+    "review-request-changes-and-new-ipfs-revision",
+    "actual-payout-and-idempotent-paid-state",
+    "unused-budget-refund-reopen-and-close",
+    "defined-rights-transfer-and-livd-wallet-transfer"
+  ],
+  "realSignatures": [
+    {
+      "kind": "faucet",
+      "role": "company",
+      "signature": "3E5MZ9mGCTULyzDSR236cdhhoBWhFyv4scES86FLBf6LV1gFNggpRBDGJ6EAffYyQBcWYiutwxcuZ2veWcyKRDrX"
+    },
+    {
+      "kind": "faucet",
+      "role": "broker",
+      "signature": "4i4pvsQcXwkBhSutkFhkcKCJpGYkavK7zQbTqwfMEQSpZFjXyQRNLCtEoaq2G6rjbbPAL34irgZBVaHpW2GEeuXr"
+    },
+    {
+      "kind": "purchase",
+      "role": "company",
+      "signature": "4bafg9TV4S7w1QbCj8x6kA8ei6eR9YXsRSERgqirmryFjsyjdosEXRxFiYP1Rf2uYcAqJ23z7Mi7VPG1Erw91X8w",
+      "scope": "research"
+    },
+    {
+      "kind": "purchase",
+      "role": "broker",
+      "signature": "43eWQfP3YpA2BuWWujmh18sECCwoB1f1gVJw8zTmaB7ZX9iVrykDPmhtWNPqm7HknxPEUQCgp5sDY5kgbisXGTam",
+      "scope": "ownership"
+    },
+    {
+      "kind": "fund-task",
+      "signature": "4snfLDxCQk2rjajhufYMK2LBEmAdNMHrqvFgBdzeG8yJqfptq9YNwfosNQ7X7fncoTP82j9h3PNidd2iw984EjCD"
+    },
+    {
+      "kind": "payout",
+      "signature": "2JHhnFNVKiFAdTuTfBJVG8VM398c4D5jvLWAmYwoj9t93zfoH3oJVuF47A96AbgvHtHdQirM52eHHpvF63LoE5y6"
+    },
+    {
+      "kind": "refund-task",
+      "signature": "5DYBW8ehJoX8MxfprLgXULUHU3qfA9Tj9iH3Zon7iPdT7BudTTraXzPJevXnxfreTfWoW1kpdgmNcQJ6mb3xQF6h"
+    },
+    {
+      "kind": "refund-task",
+      "signature": "669EHfD5oecCCF8ray6EP9TRNgwVqWdDinDBAYJSFAM2xuv1uXhdqB786XeJm2nc1jwdnz9Tpg8aCcfNACBmX1PV"
+    },
+    {
+      "kind": "transfer",
+      "signature": "2iBSQURRW2dXXKqG36aezKiXyjFMdnX25xz6Li4ScuvPbeoPuZ1GKTpsYXJFMyFfKkc7uwmJeZBCuAZqzNGXkLCg"
+    },
+    {
+      "kind": "transfer-rights",
+      "signature": "43YPzsnNgF7SRtSSQhLPEjoYNgB2Aa4hryjvjiips8bQr8MtDHUGxvci4fieXhjq7wvvnTbibWYBmqspbDLfif13"
+    }
+  ],
+  "walletProtocol": "Disposable simulator, real backend signatures and devnet payment; installed personal extensions not automated",
+  "walletChecks": [
+    "discover-wallet-and-verify-real-ed25519-sign-in",
+    "external-wallet-receives-actual-devnet-livd",
+    "rejected-signature-submits-no-payment",
+    "reload-rebind-and-resume-same-real-signed-transfer",
+    "wallet-account-change-invalidates-signed-in-session"
+  ],
+  "authenticatedChecks": [
+    "korean-jsonl-upload-cold-draft-recovery-and-real-unpin",
+    "live-search-format-price-filter-and-saved-item-persistence",
+    "pause-and-resume-listing-shared-in-backend",
+    "workspace-export-excludes-wallet-and-provider-secrets",
+    "real-notifications-mark-read-and-populated-phone-tablet-layouts",
+    "korean-task-join-withdraw-and-rejoin-no-duplicate",
+    "korean-company-prefill-and-paid-review"
+  ],
+  "authenticatedScreens": 21,
+  "layoutInitialStates": 504,
+  "layoutCorrections": "Two compact labels enlarged; 120 affected states rechecked",
+  "layoutRecheck": {
+    "states": 120,
+    "clipped": 0,
+    "small": 0,
+    "brokenWords": 0,
+    "horizontalOverflow": 0,
+    "browserErrors": []
+  },
+  "mediaChecks": 12,
+  "fileBoundary": {
+    "bytes": 26214400,
+    "seconds": 23.45,
+    "hashVerified": true,
+    "oversizedRejected": true,
+    "realIPFS": true,
+    "cid": "bafybeiabhcdph2eyflrvzoywwadimm4vhm4sqynd5oggeu4zi5kv33eu6e",
+    "temporaryPinRemoved": true
+  },
+  "productionChecks": [
+    "public-production-api-korean-entry-and-token-metadata",
+    "fresh-production-account-receives-real-test-livd",
+    "public-mobile-purchase-finalizes-and-unlocks-license",
+    "korean-public-library-download-matches-source-hash"
+  ],
+  "productionPurchaseSignature": "5gDYwrUBV54HvZ9kht6wGPzfCxtA4XAtqEK7LsexstbcH2oDPKvuKEkEUFAE6FeLRYYdYQpnRU274sDREFQg6pNB",
+  "productionSourceHash": "4349bf252deed8977cd7153ccb9fb62acdb7f5ce394e79fd9df3977d3c20463a",
+  "privateCredentialsIncluded": false
+}

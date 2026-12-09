@@ -1,0 +1,1806 @@
+{
+  "8322341": {
+    "id": "8322341",
+    "title": "Person Repairing A Clock",
+    "page": "https://www.pexels.com/video/person-repairing-a-clock-8322341/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Tima Miroshnichenko",
+    "search": "v4-skills",
+    "film": "v4-value-skill",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/8322341/8322341-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1366,
+          "height": 720,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "14.200000"
+      }
+    },
+    "source_seconds": 14.2,
+    "sha256": "342d6d14892c3d8d0ae4bbc7a8f1759c18fc35fc4d192afee359b29fbfb298c2"
+  },
+  "6381261": {
+    "id": "6381261",
+    "title": "Thoughtful Young Woman",
+    "page": "https://www.pexels.com/video/thoughtful-young-woman-6381261/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Liza Summer",
+    "search": "v4-reflect",
+    "film": "v4-value-perspective",
+    "focus": 0.5,
+    "desktop_focus_y": 0.32,
+    "download_url": "https://videos.pexels.com/video-files/6381261/6381261-hd_1080_1920_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280,
+          "r_frame_rate": "24000/1001"
+        }
+      ],
+      "format": {
+        "duration": "10.010000"
+      }
+    },
+    "source_seconds": 10.01,
+    "sha256": "d8291c746875799aa880f27cd8d646f8e91df1d932346e3d9216766a918a021b"
+  },
+  "28180175": {
+    "id": "28180175",
+    "title": "Aerial view of a car driving on a road",
+    "page": "https://www.pexels.com/video/aerial-view-of-a-car-driving-on-a-road-28180175/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Oskar Gross",
+    "search": "v4-roads",
+    "film": "v4-teaser-driving",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/28180175/12319948_3840_2160_60fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 2160,
+          "r_frame_rate": "60000/1001"
+        }
+      ],
+      "format": {
+        "duration": "10.643967"
+      }
+    },
+    "source_seconds": 10.643967,
+    "sha256": "c6924d70ff6b1e0a9c6ba6e77abe9e129586f7fac21cd075e6f4f48e97793108"
+  },
+  "4277721": {
+    "id": "4277721",
+    "title": "A Man Using A Packing Tape To Close A Box",
+    "page": "https://www.pexels.com/video/a-man-using-a-packing-tape-to-close-a-box-4277721/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Ketut Subiyanto",
+    "search": "v4-ordinary",
+    "film": "v4-teaser-tasks",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/4277721/4277721-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "21.400000"
+      }
+    },
+    "source_seconds": 21.4,
+    "sha256": "367a2da3ec7840a7510c2850f3672624b7eb0e2e90e5311ad74b4eed1a94c0fa"
+  },
+  "5321796": {
+    "id": "5321796",
+    "title": "Young Elegant Man Recording a Voice Message",
+    "page": "https://www.pexels.com/video/young-elegant-man-recording-a-voice-message-5321796/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Theo Decker",
+    "search": "v4-speech",
+    "film": "v4-teaser-voices",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/5321796/5321796-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "16.560000"
+      }
+    },
+    "source_seconds": 16.56,
+    "sha256": "6730868481b65efa84c02be024efbda019b0c458233ac4024dbb37273429f591"
+  },
+  "7547572": {
+    "id": "7547572",
+    "title": "Woman Wearing Virtual Reality Headset Looking Around",
+    "page": "https://www.pexels.com/video/woman-wearing-virtual-reality-headset-looking-around-7547572/",
+    "license": "https://www.pexels.com/license/",
+    "author": "SHVETS production",
+    "search": "v4-devices",
+    "film": "v4-teaser-wearable",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7547572/7547572-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "7.320000"
+      }
+    },
+    "source_seconds": 7.32,
+    "sha256": "fd6db1d7c01b4d8e7ce26606326e0d7390f6d8395f9b109b1c3bb624d454d5b7"
+  },
+  "15330792": {
+    "id": "15330792",
+    "title": "Point of View of a Car Driving along the Road",
+    "page": "https://www.pexels.com/video/point-of-view-of-a-car-driving-along-the-road-15330792/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Dimitri Baret",
+    "search": "v4-firstperson",
+    "film": "v4-driving",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/15330792/15330792-uhd_3840_1620_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 1620,
+          "r_frame_rate": "24000/1001"
+        }
+      ],
+      "format": {
+        "duration": "19.018333"
+      }
+    },
+    "source_seconds": 19.018333,
+    "sha256": "34208dfb38caca479e522b48155ad0a9eab9f93ac38668a7422ac96b9a9b2893"
+  },
+  "15814794": {
+    "id": "15814794",
+    "title": "A view from inside a car as it drives through a rainy city",
+    "page": "https://www.pexels.com/video/a-view-from-inside-a-car-as-it-drives-through-a-rainy-city-15814794/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Nothing Ahead",
+    "search": "v4-weather",
+    "film": "v4-driving",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/15814794/15814794-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "50.986667"
+      }
+    },
+    "source_seconds": 50.986667,
+    "sha256": "92325d926b0d56bf6e3bcb8d7db02d9945c0d205ed2357d85f0e623cea83feb8"
+  },
+  "3913495": {
+    "id": "3913495",
+    "title": "A Person Driving a Car while Raining Wipers on Working on the Windshield",
+    "page": "https://www.pexels.com/video/a-person-driving-a-car-while-raining-wipers-on-working-on-the-windshield-3913495/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Lars Mai",
+    "search": "v4-weather",
+    "film": "v4-driving",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/3913495/3913495-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "19.760000"
+      }
+    },
+    "source_seconds": 19.76,
+    "sha256": "ad8177fca1c7829883d96528b9518e6ee42f591670f63755aa5499edc03e70a9"
+  },
+  "9862356": {
+    "id": "9862356",
+    "title": "A Woman Folding Clothes",
+    "page": "https://www.pexels.com/video/a-woman-folding-clothes-9862356/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Ron Lach",
+    "search": "v4search1",
+    "film": "v4-tasks",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/9862356/9862356-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "38.360000"
+      }
+    },
+    "source_seconds": 38.36,
+    "sha256": "28cf2fdd79a5b75e025fe211e5314efa6b090749cafa6fdfbdaa718ac9d3f9d2"
+  },
+  "7463996": {
+    "id": "7463996",
+    "title": "A Person Packing a Box Using a Red Packing Tape",
+    "page": "https://www.pexels.com/video/a-person-packing-a-box-using-a-red-packing-tape-7463996/",
+    "license": "https://www.pexels.com/license/",
+    "author": "RDNE Stock project",
+    "search": "v4-ordinary",
+    "film": "v4-tasks",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7463996/7463996-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "18.233333"
+      }
+    },
+    "source_seconds": 18.233333,
+    "sha256": "17835a133303977c4abe25710ee57d9905ddb8315a6b3fb25f6e63679cc12de2"
+  },
+  "6391698": {
+    "id": "6391698",
+    "title": "Woman Folding Clothes",
+    "page": "https://www.pexels.com/video/woman-folding-clothes-6391698/",
+    "license": "https://www.pexels.com/license/",
+    "author": "William Fortunato",
+    "search": "v4search1",
+    "film": "v4-tasks",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6391698/6391698-hd_1080_1920_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24000/1001"
+        }
+      ],
+      "format": {
+        "duration": "10.010000"
+      }
+    },
+    "source_seconds": 10.01,
+    "sha256": "5411e88bbd26bc3e1a8f903e981bea2054ea1260161fe3aab107b62aecdc6587"
+  },
+  "6948558": {
+    "id": "6948558",
+    "title": "Woman Recording Voice Using Laptop and Microphone",
+    "page": "https://www.pexels.com/video/woman-recording-voice-using-laptop-and-microphone-6948558/",
+    "license": "https://www.pexels.com/license/",
+    "author": "George Milton",
+    "search": "v4-speech",
+    "film": "v4-voices",
+    "focus": 0.5,
+    "desktop_focus_y": 0.2,
+    "download_url": "https://videos.pexels.com/video-files/6948558/6948558-hd_1080_1920_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24000/1001"
+        }
+      ],
+      "format": {
+        "duration": "10.010000"
+      }
+    },
+    "source_seconds": 10.01,
+    "sha256": "ffcc281463bfcc4fa323cfb90c1acceccba3d7289e3a8a6d5830ed9c3f0d77b2"
+  },
+  "4553939": {
+    "id": "4553939",
+    "title": "A Man Doing a Voice Recording",
+    "page": "https://www.pexels.com/video/a-man-doing-a-voice-recording-4553939/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Pavel Danilyuk",
+    "search": "v4-speech",
+    "film": "v4-voices",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/4553939/4553939-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "26.960267"
+      }
+    },
+    "source_seconds": 26.960267,
+    "sha256": "3113d84cff77641c5fa7a8b964526978e250011c67cd5b50445fc2b29512d0fe"
+  },
+  "6615050": {
+    "id": "6615050",
+    "title": "Woman Using a Virtual Reality Headset at Work",
+    "page": "https://www.pexels.com/video/woman-using-a-virtual-reality-headset-at-work-6615050/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Tima Miroshnichenko",
+    "search": "v4-devices",
+    "film": "v4-wearable",
+    "focus": 0.5,
+    "mobile_focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6615050/6615050-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "21.960000"
+      }
+    },
+    "source_seconds": 21.96,
+    "sha256": "6c804e18b57f7df701f07b736f6fcb8b8f24c87299baea4f0b2f8c84f1cb1da4"
+  },
+  "6666668": {
+    "id": "6666668",
+    "title": "Hands Carrying Cooking Pot with Food",
+    "page": "https://www.pexels.com/video/hands-carrying-cooking-pot-with-food-6666668/",
+    "license": "https://www.pexels.com/license/",
+    "author": "ROMAN ODINTSOV",
+    "search": "v4-povcook",
+    "film": "v4-wearable",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6666668/6666668-uhd_4096_1974_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 4096,
+          "height": 1974,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "9.086667"
+      }
+    },
+    "source_seconds": 9.086667,
+    "sha256": "08452c0b9857656f69e00b146517a604b5ff5078c47811d9ff157896dee32b98"
+  },
+  "7680114": {
+    "id": "7680114",
+    "title": "Packing Ceramics into a Box",
+    "page": "https://www.pexels.com/video/packing-ceramics-into-a-box-7680114/",
+    "license": "https://www.pexels.com/license/",
+    "author": "MART PRODUCTION",
+    "search": "v4-ordinary",
+    "film": "v4-wearable",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7680114/7680114-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "43.480000"
+      }
+    },
+    "source_seconds": 43.48,
+    "sha256": "4649d8ffca6d552c4bb1613b00f4f624e75d3d034fafaa5aa6593fef9a98b52b"
+  },
+  "8135313": {
+    "id": "8135313",
+    "title": "A Lawyer in a Suit Talking",
+    "page": "https://www.pexels.com/video/a-lawyer-in-a-suit-talking-8135313/",
+    "license": "https://www.pexels.com/license/",
+    "author": "https://kaboompics.com/",
+    "search": "v4-law",
+    "film": "v4-expertise",
+    "focus": 0.5,
+    "mobile_focus": 0.36,
+    "download_url": "https://videos.pexels.com/video-files/8135313/8135313-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "14.240000"
+      }
+    },
+    "source_seconds": 14.24,
+    "sha256": "05111ff3fcd084cdb080fdb85c4bf78c7607c81594939554f5788b1e42913aa6"
+  },
+  "7426670": {
+    "id": "7426670",
+    "title": "Man Signing a Contract",
+    "page": "https://www.pexels.com/video/man-signing-a-contract-7426670/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Pavel Danilyuk",
+    "search": "v4-contracts",
+    "film": "v4-expertise",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7426670/7426670-uhd_2560_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2560,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "30.760000"
+      }
+    },
+    "source_seconds": 30.76,
+    "sha256": "03f76b2a8668389c0effcec169c2ecf038952fb9d2eddbff004de10ccb4d0856"
+  },
+  "4919459": {
+    "id": "4919459",
+    "title": "Friends Enjoying Coffee at Cozy Caf\u00e9",
+    "page": "https://www.pexels.com/video/faceless-people-having-a-coffee-4919459/",
+    "license": "https://www.pexels.com/license/",
+    "author": "RDNE Stock project",
+    "search": "v4-cafes",
+    "film": "v4-perspective",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/4919459/4919459-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "7.941267"
+      }
+    },
+    "source_seconds": 7.941267,
+    "sha256": "e94928325855c11e53fa369aefc8abb0392de8bfb8cba7c5a231c291e9d869d7"
+  },
+  "6262598": {
+    "id": "6262598",
+    "title": "A Woman Looking Out the Window",
+    "page": "https://www.pexels.com/video/a-woman-looking-out-the-window-6262598/",
+    "license": "https://www.pexels.com/license/",
+    "author": "cottonbro studio",
+    "search": "v4-reflect",
+    "film": "v4-perspective",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6262598/6262598-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "52.320000"
+      }
+    },
+    "source_seconds": 52.32,
+    "sha256": "0cae28cf70cd6f9ffdbc85040448d79235a8ebbd07fce59037259a203abf14ec"
+  },
+  "35186918": {
+    "id": "35186918",
+    "title": "Driving on a Busy Road in Daylight",
+    "page": "https://www.pexels.com/video/driving-on-a-busy-road-in-daylight-35186918/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Nothing Ahead",
+    "search": "v4-roads",
+    "film": "v4-asset",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/35186918/14907374_1920_1080_60fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "60000/1001"
+        }
+      ],
+      "format": {
+        "duration": "39.739700"
+      }
+    },
+    "source_seconds": 39.7397,
+    "sha256": "1fb1993b45ee6a891902ac24308ed2c45d82ded7863bcf4b96cbfbc122f702ac"
+  },
+  "19229723": {
+    "id": "19229723",
+    "title": "A man driving a car with a dashboard and a view of the road",
+    "page": "https://www.pexels.com/video/a-man-driving-a-car-with-a-dashboard-and-a-view-of-the-road-19229723/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Matheus Bertelli",
+    "search": "v4-roads",
+    "film": "v4-asset",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/19229723/19229723-hd_1920_1080_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "5.625000"
+      }
+    },
+    "source_seconds": 5.625,
+    "sha256": "88ae6375ea068cfb5dd18761c55a6808485e8848b15ffdde735d1ce37038d0c6"
+  },
+  "6985493": {
+    "id": "6985493",
+    "title": "Teacher Explaining Her Lesson Through Video Call",
+    "page": "https://www.pexels.com/video/teacher-explaining-her-lesson-through-video-call-6985493/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Diva Plavalaguna",
+    "search": "v4-education",
+    "film": "v4-model-knowledge",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6985493/6985493-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "26.400000"
+      }
+    },
+    "source_seconds": 26.4,
+    "sha256": "ebb783d95181be817699c0d22f374c001a9798da0f6fcbe89df18a0bb597078e"
+  },
+  "4120948": {
+    "id": "4120948",
+    "title": "A Man Writing Something about his Research",
+    "page": "https://www.pexels.com/video/a-man-writing-something-about-his-research-4120948/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Edward Jenner",
+    "search": "v4-research",
+    "film": "v4-model-knowledge",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/4120948/4120948-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "13.360000"
+      }
+    },
+    "source_seconds": 13.36,
+    "sha256": "411fff53b89a031722d2bb478526a7cc9cd97f0b8ed75627edc67865164c0df9"
+  },
+  "7314025": {
+    "id": "7314025",
+    "title": "A Electrician is Working using Pliers and Magnifying Glass",
+    "page": "https://www.pexels.com/video/a-electrician-is-working-using-pliers-and-magnifying-glass-7314025/",
+    "license": "https://www.pexels.com/license/",
+    "author": "https://kaboompics.com/",
+    "search": "v4-skills",
+    "film": "v4-model-skill",
+    "focus": 0.5,
+    "mobile_focus": 0.65,
+    "download_url": "https://videos.pexels.com/video-files/7314025/7314025-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "32.560000"
+      }
+    },
+    "source_seconds": 32.56,
+    "sha256": "96233933ba8004d4d4843ed47b27d7bb88c8a5073586affa181d852edf1fcdb6"
+  },
+  "7057342": {
+    "id": "7057342",
+    "title": "Person Fixing Electronics",
+    "page": "https://www.pexels.com/video/person-fixing-electronics-7057342/",
+    "license": "https://www.pexels.com/license/",
+    "author": "M 511",
+    "search": "v4-skills",
+    "film": "v4-model-skill",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7057342/7057342-hd_1920_1080_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24000/1001"
+        }
+      ],
+      "format": {
+        "duration": "25.321667"
+      }
+    },
+    "source_seconds": 25.321667,
+    "sha256": "942c015fae2891d61a83bc4972065f021414369f6bfead618f5f4fbd910f6e6a"
+  },
+  "30485101": {
+    "id": "30485101",
+    "title": "Cozy Caf\u00e9 Gathering with Coffee Cups",
+    "page": "https://www.pexels.com/video/cozy-cafe-gathering-with-coffee-cups-30485101/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Esra Af\u015far",
+    "search": "v4-cafes",
+    "film": "v4-model-person",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/30485101/13062865_1080_1920_60fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "60000/1001"
+        }
+      ],
+      "format": {
+        "duration": "8.324983"
+      }
+    },
+    "source_seconds": 8.324983,
+    "sha256": "f6d98dfe3a37639d915df60a47a210d1d0bbcf5a59d97a324a580db6347272b5"
+  },
+  "7277923": {
+    "id": "7277923",
+    "title": "Low Angle Footage of a Woman Looking Through The Window",
+    "page": "https://www.pexels.com/video/low-angle-footage-of-a-woman-looking-through-the-window-7277923/",
+    "license": "https://www.pexels.com/license/",
+    "author": "MART PRODUCTION",
+    "search": "v4-reflect",
+    "film": "v4-model-person",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7277923/7277923-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "37.360000"
+      }
+    },
+    "source_seconds": 37.36,
+    "sha256": "00408cbb2c8a42e163cdfafa06d8ab5b1e8bd41b4c6dcc3f7bf734095a9a1116"
+  },
+  "36673526": {
+    "id": "36673526",
+    "title": "Aerial View of Bustling City Crosswalk",
+    "page": "https://www.pexels.com/video/aerial-view-of-bustling-city-crosswalk-36673526/",
+    "license": "https://www.pexels.com/license/",
+    "author": "G\u00fcl I\u015f\u0131k",
+    "search": "v4-city",
+    "film": "v4-future",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/36673526/15546948_1080_1920_50fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "50/1"
+        }
+      ],
+      "format": {
+        "duration": "11.040000"
+      }
+    },
+    "source_seconds": 11.04,
+    "sha256": "ef5022356ebd749d3066684145bf79f9d7f315567fbfc22f885481a18da3eef6"
+  },
+  "6587456": {
+    "id": "6587456",
+    "title": "People Working Together",
+    "page": "https://www.pexels.com/video/people-working-together-6587456/",
+    "license": "https://www.pexels.com/license/",
+    "author": "brahim el ghamri",
+    "search": "v4-collaboration",
+    "film": "v4-future",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6587456/6587456-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "13.360000"
+      }
+    },
+    "source_seconds": 13.36,
+    "sha256": "41c137ce1bed9b247c886fedc886594d4dd9694e01804a5ce65ff168a8e80906"
+  },
+  "8774845": {
+    "id": "8774845",
+    "title": "A Group of Friends Smiling Together",
+    "page": "https://www.pexels.com/video/a-group-of-friends-smiling-together-8774845/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Kampus Production",
+    "search": "v4-humanity",
+    "film": "v4-future",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/8774845/8774845-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "8.160000"
+      }
+    },
+    "source_seconds": 8.16,
+    "sha256": "a27b5f40ff93393a31c14e9f6fad1b9165016b3cb77ba9780b0fc3a9801619ca"
+  },
+  "5734830": {
+    "id": "5734830",
+    "title": "Teacher Teaching in the Board",
+    "page": "https://www.pexels.com/video/teacher-teaching-in-the-board-5734830/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Pavel Danilyuk",
+    "search": "v4-education",
+    "film": "v4-usecases",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/5734830/5734830-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "18.184833"
+      }
+    },
+    "source_seconds": 18.184833,
+    "sha256": "ce014354fbdd5e6d82e4a0ca81c5ab949db1406bea5ee4ac4a37ad0b810569e6"
+  },
+  "5176974": {
+    "id": "5176974",
+    "title": "Person Using a Lawn Mower",
+    "page": "https://www.pexels.com/video/person-using-a-lawn-mower-5176974/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Pawel Perzanowski",
+    "search": "v4-firstperson",
+    "film": "v4-usecases",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/5176974/5176974-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "19.988333"
+      }
+    },
+    "source_seconds": 19.988333,
+    "sha256": "ef4a4f98e49418f60aa15d7ebc6c21699b9a17d4f5951da728280105f5f36a16"
+  },
+  "7599935": {
+    "id": "7599935",
+    "title": "A Woman Doing a Podcast",
+    "page": "https://www.pexels.com/video/a-woman-doing-a-podcast-7599935/",
+    "license": "https://www.pexels.com/license/",
+    "author": "cottonbro studio",
+    "search": "v4-speech",
+    "film": "v4-usecases",
+    "focus": 0.5,
+    "desktop_focus_y": 0.23,
+    "download_url": "https://videos.pexels.com/video-files/7599935/7599935-hd_1080_2048_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 2048,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "20.920000"
+      }
+    },
+    "source_seconds": 20.92,
+    "sha256": "fd5179a459c0116cc7d3c8ff27db9d23d9a86f4525aaaf5f45ab86af5e042b06"
+  },
+  "6563891": {
+    "id": "6563891",
+    "title": "People Working in the Office",
+    "page": "https://www.pexels.com/video/people-working-in-the-office-6563891/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Mikhail Nilov",
+    "search": "v4-collaboration",
+    "film": "v4-market",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6563891/6563891-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "14.200000"
+      }
+    },
+    "source_seconds": 14.2,
+    "sha256": "f70fad5af77722e56dde512eb54e2effae2e6f9cc5abc58d667a799b6ecba6ed"
+  },
+  "7989700": {
+    "id": "7989700",
+    "title": "Close Up Shot of a Person Typing on the Laptop",
+    "page": "https://www.pexels.com/video/close-up-shot-of-a-person-typing-on-the-laptop-7989700/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Mikhail Nilov",
+    "search": "v4-code",
+    "film": "v4-market",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7989700/7989700-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "23.935000"
+      }
+    },
+    "source_seconds": 23.935,
+    "sha256": "b682157ba35ef92d89769f000ad8eb7755cc0defd24d7b4eecd0ea633450b953"
+  },
+  "5741022": {
+    "id": "5741022",
+    "title": "Young Adult Working in a Science Lab",
+    "page": "https://www.pexels.com/video/young-adult-working-in-a-science-lab-5741022/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Artem Podrez",
+    "search": "v4-research",
+    "film": "v4-requests",
+    "focus": 0.5,
+    "desktop_focus_y": 0.22,
+    "download_url": "https://videos.pexels.com/video-files/5741022/5741022-hd_1080_1920_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "11.133333"
+      }
+    },
+    "source_seconds": 11.133333,
+    "sha256": "38ca5eb3220ff0d245aca4bd9b147a5aa29b7170361dd442be2b489eaf5abc65"
+  },
+  "6773473": {
+    "id": "6773473",
+    "title": "People in the Office Having Discussion",
+    "page": "https://www.pexels.com/video/people-in-the-office-having-discussion-6773473/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Kindel Media",
+    "search": "v4-collaboration",
+    "film": "v4-requests",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6773473/6773473-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "10.303333"
+      }
+    },
+    "source_seconds": 10.303333,
+    "sha256": "4138e17b3ae13cb129e2001ed872aea25ffec176950ce95d2d89cbadafb9299c"
+  },
+  "7690405": {
+    "id": "7690405",
+    "title": "Woman Setting Up a Smartphone To Record Herself",
+    "page": "https://www.pexels.com/video/woman-setting-up-a-smartphone-to-record-herself-7690405/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Polina Tankilevitch",
+    "search": "v4-capture",
+    "film": "v4-contribute",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7690405/7690405-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "5.120000"
+      }
+    },
+    "source_seconds": 5.12,
+    "sha256": "290b9d205db61bbf09e86f8b46571f1cc9e1fe37a53e01bc977da48f5c987cd0"
+  },
+  "8360260": {
+    "id": "8360260",
+    "title": "Man Recording Himself in a Smartphone",
+    "page": "https://www.pexels.com/video/man-recording-himself-in-a-smartphone-8360260/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Ron Lach",
+    "search": "v4-capture",
+    "film": "v4-contribute",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/8360260/8360260-hd_1080_2048_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 2048,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "42.840000"
+      }
+    },
+    "source_seconds": 42.84,
+    "sha256": "0826f2b23496bbf908cebdec1330a646a23d3300bc0a633c4751545b23be2954"
+  },
+  "1085656": {
+    "id": "1085656",
+    "title": "Blue Colored Cables",
+    "page": "https://www.pexels.com/video/blue-colored-cables-1085656/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Dima Krivoy",
+    "search": "v4-network",
+    "film": "v4-protocol",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/1085656/1085656-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "23.551667"
+      }
+    },
+    "source_seconds": 23.551667,
+    "sha256": "5a5040d37c438c2af2db31f6dc8f19bff4a48de70c331af77cc0a2f638911a80"
+  },
+  "5520043": {
+    "id": "5520043",
+    "title": "A Woman Signing a Contract",
+    "page": "https://www.pexels.com/video/a-woman-signing-a-contract-5520043/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Pavel Danilyuk",
+    "search": "v4-contracts",
+    "film": "v4-protocol",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/5520043/5520043-hd_1080_1920_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "9.909900"
+      }
+    },
+    "source_seconds": 9.9099,
+    "sha256": "a2f98a5bcd48d6a70616e5ffd28e684b842e7a8c7c4fffa945484236babebcc9"
+  },
+  "8225858": {
+    "id": "8225858",
+    "title": "A Bored Face of a Woman",
+    "page": "https://www.pexels.com/video/a-bored-face-of-a-woman-8225858/",
+    "license": "https://www.pexels.com/license/",
+    "author": "ArtHouse Studio",
+    "search": "v4-reflect",
+    "film": "v4-research",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/8225858/8225858-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "5.525000"
+      }
+    },
+    "source_seconds": 5.525,
+    "sha256": "55b7c103b66d243273de6c4d297bda31bc13ae798867637ad13b16237f7777f1"
+  },
+  "8381404": {
+    "id": "8381404",
+    "title": "Scientist Taking Notes of the Results",
+    "page": "https://www.pexels.com/video/scientist-taking-notes-of-the-results-8381404/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Pavel Danilyuk",
+    "search": "v4-research",
+    "film": "v4-research",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/8381404/8381404-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "13.920000"
+      }
+    },
+    "source_seconds": 13.92,
+    "sha256": "27340ca0d0a452215793cb30bed44099a487b3d9d2c424582f2acc08a75e98e0"
+  },
+  "5897656": {
+    "id": "5897656",
+    "title": "Teacher Explaining a Lesson",
+    "page": "https://www.pexels.com/video/teacher-explaining-a-lesson-5897656/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Katerina Holmes",
+    "search": "v4-education",
+    "film": "v4-about",
+    "focus": 0.5,
+    "desktop_focus_y": 0.25,
+    "download_url": "https://videos.pexels.com/video-files/5897656/5897656-hd_1080_1920_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24000/1001"
+        }
+      ],
+      "format": {
+        "duration": "10.026667"
+      }
+    },
+    "source_seconds": 10.026667,
+    "sha256": "33ae0c155c94bddcac3053d4123202d2a0da87b1096ffdd566d201b4aabc7a9c"
+  },
+  "34740373": {
+    "id": "34740373",
+    "title": "Craftsman Repairing Leather Bag Zipper",
+    "page": "https://www.pexels.com/video/craftsman-repairing-leather-bag-zipper-34740373/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Sururi Ball\u0131da\u011f Director",
+    "search": "v4-skills",
+    "film": "v4-about",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/34740373/14727125_2560_1440_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2560,
+          "height": 1440,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "7.907900"
+      }
+    },
+    "source_seconds": 7.9079,
+    "sha256": "62d4eae6a797497fffe02324e04ded09f077161c044625877cb0b61344b8d921"
+  },
+  "9431253": {
+    "id": "9431253",
+    "title": "A Person Fixing Electronic",
+    "page": "https://www.pexels.com/video/a-person-fixing-electronic-9431253/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Mikhail Nilov",
+    "search": "v4-skills",
+    "film": "v4-belief-source",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/9431253/9431253-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "13.760000"
+      }
+    },
+    "source_seconds": 13.76,
+    "sha256": "6388d485e547f122a91c4635c064e61a670bf5a2a65212cd409c8dbb20f37286"
+  },
+  "7981902": {
+    "id": "7981902",
+    "title": "Signing of Contract",
+    "page": "https://www.pexels.com/video/signing-of-contract-7981902/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Kindel Media",
+    "search": "v4-contracts",
+    "film": "v4-belief-value",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/7981902/7981902-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "11.113333"
+      }
+    },
+    "source_seconds": 11.113333,
+    "sha256": "f2f44e7c3606d7b9a95adb43f599b9a166bec01c6ecc91b72c05eddc8be51784"
+  },
+  "8201291": {
+    "id": "8201291",
+    "title": "People Working in an Office",
+    "page": "https://www.pexels.com/video/people-working-in-an-office-8201291/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Kampus Production",
+    "search": "v4-collaboration",
+    "film": "v4-belief-open",
+    "focus": 0.5,
+    "desktop_focus_y": 0.3,
+    "download_url": "https://videos.pexels.com/video-files/8201291/8201291-hd_1080_1920_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "8.400000"
+      }
+    },
+    "source_seconds": 8.4,
+    "sha256": "9015dd2cd783c87f2725a8fcb9927cfd25a2d03548a634e52ed3662b78d38c1e"
+  },
+  "5083544": {
+    "id": "5083544",
+    "title": "A person is typing on a computer",
+    "page": "https://www.pexels.com/video/a-person-is-typing-on-a-computer-5083544/",
+    "license": "https://www.pexels.com/license/",
+    "author": "cottonbro studio",
+    "search": "v4-code",
+    "film": "v4-about-knowledge",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/5083544/5083544-hd_1080_2048_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 2048,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "16.240000"
+      }
+    },
+    "source_seconds": 16.24,
+    "sha256": "dc1e747630efdc5807188923e931739727facab9717fcb415e1c7af91e0bcf81"
+  },
+  "9142419": {
+    "id": "9142419",
+    "title": "A Woman Folding Clothes",
+    "page": "https://www.pexels.com/video/a-woman-folding-clothes-9142419/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Timur Weber",
+    "search": "v4search1",
+    "film": "v4-about-skill",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/9142419/9142419-hd_1080_1920_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "14.114100"
+      }
+    },
+    "source_seconds": 14.1141,
+    "sha256": "07832b6b790d7197128b28de9be637fd5c610db30d64b5975c1b2fb5452089e5"
+  },
+  "34506061": {
+    "id": "34506061",
+    "title": "Sharing Turkish Coffee and Lemonade with Friends",
+    "page": "https://www.pexels.com/video/sharing-turkish-coffee-and-lemonade-with-friends-34506061/",
+    "license": "https://www.pexels.com/license/",
+    "author": "hatice ya\u011fc\u0131\u0131",
+    "search": "v4-cafes",
+    "film": "v4-about-perspective",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/34506061/14620143_2160_3840_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2160,
+          "height": 3840,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "6.033333"
+      }
+    },
+    "source_seconds": 6.033333,
+    "sha256": "894c3f4757be5fd4ac55378cf29365bec6477572aa2a0cced198fdd7d829f89a"
+  },
+  "8531304": {
+    "id": "8531304",
+    "title": "A Scientist Observing A Specimen Under A Microscope",
+    "page": "https://www.pexels.com/video/a-scientist-observing-a-specimen-under-a-microscope-8531304/",
+    "license": "https://www.pexels.com/license/",
+    "author": "olia danilevich",
+    "search": "v4-research",
+    "film": "v4-about-research",
+    "focus": 0.5,
+    "desktop_focus_y": 0.3,
+    "download_url": "https://videos.pexels.com/video-files/8531304/8531304-hd_1080_1920_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "14.655000"
+      }
+    },
+    "source_seconds": 14.655,
+    "sha256": "abcfa0eb1d135e51c264d749859411812d9ce252f560250c6f3e97a0dd468d7c"
+  },
+  "8829373": {
+    "id": "8829373",
+    "title": "Man Wearing Personal Protective Equipment Observing the Water on the Erlenmeyer Flask",
+    "page": "https://www.pexels.com/video/man-wearing-personal-protective-equipment-observing-the-water-on-the-erlenmeyer-flask-8829373/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Gustavo Fring",
+    "search": "v4-research",
+    "film": "v4-about-research",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/8829373/8829373-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "14.800000"
+      }
+    },
+    "source_seconds": 14.8,
+    "sha256": "15e3ee4ac7857081a2c000072e7dafd30d5c6a570ca8122700ba3bc7a0b306ad"
+  },
+  "27385370": {
+    "id": "27385370",
+    "title": "A person typing on a laptop keyboard",
+    "page": "https://www.pexels.com/video/a-person-typing-on-a-laptop-keyboard-27385370/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Diyorbek Mirzamakhmudov",
+    "search": "v4-code",
+    "film": "v4-certificate",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/27385370/12131768_2160_3840_24fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2160,
+          "height": 3840,
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "format": {
+        "duration": "7.041667"
+      }
+    },
+    "source_seconds": 7.041667,
+    "sha256": "650e217a8efeeae9bfbd35bb79f9bc06d453db5d27335dba1055ea92525535ef"
+  },
+  "36628014": {
+    "id": "36628014",
+    "title": "Tech Workspace Coding and Programming",
+    "page": "https://www.pexels.com/video/tech-workspace-coding-and-programming-36628014/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Jakub Zerdzicki",
+    "search": "v4-code",
+    "film": "v4-detail-software",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/36628014/15529023_1080_1920_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "15.440000"
+      }
+    },
+    "source_seconds": 15.44,
+    "sha256": "f09b89a6edbc2ae92005b237706e57c57f3de800f1c98f98bade2b274ea80e8a"
+  },
+  "32386519": {
+    "id": "32386519",
+    "title": "Industrial Robotic Arm Operating in a Laboratory",
+    "page": "https://www.pexels.com/video/industrial-robotic-arm-operating-in-a-laboratory-32386519/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Usman AbdulrasheedGambo",
+    "search": "v4-robots",
+    "film": "v4-detail-robot",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/32386519/13814713_3840_2160_100fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 3840,
+          "height": 2160,
+          "r_frame_rate": "100/1"
+        }
+      ],
+      "format": {
+        "duration": "10.560000"
+      }
+    },
+    "source_seconds": 10.56,
+    "sha256": "cb36aa3e53990eecaf24149142b58e68c490981c723208b1b5422e5f32e0cd96"
+  },
+  "9363330": {
+    "id": "9363330",
+    "title": "A Potter Scraping the Bottom Part of a Bowl while Spinning on a Pottery Wheel",
+    "page": "https://www.pexels.com/video/a-potter-scraping-the-bottom-part-of-a-bowl-while-spinning-on-a-pottery-wheel-9363330/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Mikhail Nilov",
+    "search": "v4-potter",
+    "film": "v4-detail-craft",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/9363330/9363330-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "28.360000"
+      }
+    },
+    "source_seconds": 28.36,
+    "sha256": "354ebfdb091e541519ef6ed1801a4551a2a8073231a86702c888508d765b52e8"
+  },
+  "5657923": {
+    "id": "5657923",
+    "title": "Close-Up View of a Person Slicing Up a Vegetable",
+    "page": "https://www.pexels.com/video/close-up-view-of-a-person-slicing-up-a-vegetable-5657923/",
+    "license": "https://www.pexels.com/license/",
+    "author": "ROMAN ODINTSOV",
+    "search": "v4-kitchen2",
+    "film": "v4-detail-kitchen",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/5657923/5657923-hd_2048_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "33.800433"
+      }
+    },
+    "source_seconds": 33.800433,
+    "sha256": "3beb5040c56321e35bd3d5b2d24807c97a5b435e2035d0467431663ccff7820c"
+  },
+  "6024547": {
+    "id": "6024547",
+    "title": "People Talking While Drinking Coffee",
+    "page": "https://www.pexels.com/video/people-talking-while-drinking-coffee-6024547/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Pavel Danilyuk",
+    "search": "v4-cafes",
+    "film": "v4-loop-person",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/6024547/6024547-hd_1920_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "6.640000"
+      }
+    },
+    "source_seconds": 6.64,
+    "sha256": "3e237a61aaafce9d248e3f0c5bbd2a5fcff23e975649245f6fa0c7aa917267ee"
+  },
+  "18838532": {
+    "id": "18838532",
+    "title": "A person typing on a laptop computer",
+    "page": "https://www.pexels.com/video/a-person-typing-on-a-laptop-computer-18838532/",
+    "license": "https://www.pexels.com/license/",
+    "author": "indra projects",
+    "search": "v4-code",
+    "film": "v4-loop-knowledge",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/18838532/18838532-hd_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30/1"
+        }
+      ],
+      "format": {
+        "duration": "10.046667"
+      }
+    },
+    "source_seconds": 10.046667,
+    "sha256": "e69bef53bf9edd005689c0e20cc5266c92d383202488a0238b925fa92d4efda8"
+  },
+  "8375434": {
+    "id": "8375434",
+    "title": "Doctor Using Laptop for Online Consultation",
+    "page": "https://www.pexels.com/video/doctor-using-laptop-for-online-consultation-8375434/",
+    "license": "https://www.pexels.com/license/",
+    "author": "Tima Miroshnichenko",
+    "search": "v4-expert",
+    "film": "v4-value-knowledge",
+    "focus": 0.5,
+    "desktop_zoom": 1.8,
+    "desktop_focus_y": 0.85,
+    "download_url": "https://videos.pexels.com/video-files/8375434/8375434-hd_2048_1080_25fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 2048,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "20.720000"
+      }
+    },
+    "source_seconds": 20.72,
+    "sha256": "ccfcaa0060cf96f2bf2a28ba3604b2f6f9153e5d42f83588eeaafd38d94833aa"
+  },
+  "36294727": {
+    "id": "36294727",
+    "title": "Bustling Street Scene in Urban South Korea",
+    "page": "https://www.pexels.com/video/bustling-street-scene-in-urban-south-korea-36294727/",
+    "license": "https://www.pexels.com/license/",
+    "author": "FREE VIDEO HAPPY",
+    "search": "Korean urban setting",
+    "film": "v4-detail-city",
+    "focus": 0.5,
+    "download_url": "https://videos.pexels.com/video-files/36294727/15391029_1920_1080_30fps.mp4",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001"
+        }
+      ],
+      "format": {
+        "duration": "14.614600"
+      }
+    },
+    "source_seconds": 14.6146,
+    "sha256": "f171a7ff7ffdb39e3cca8f87c269870ff3b335b3fa15a1f407803b4a8be2aff6"
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "films": [
+    {
+      "name": "v3-manifesto",
+      "cuts": [
+        [
+          "lead",
+          1,
+          6
+        ],
+        [
+          "road",
+          1,
+          6
+        ],
+        [
+          "hands",
+          2,
+          4
+        ],
+        [
+          "voice",
+          0,
+          4
+        ],
+        [
+          "robotlab",
+          1,
+          4
+        ],
+        [
+          "wearable",
+          0,
+          4
+        ],
+        [
+          "human",
+          3,
+          4
+        ],
+        [
+          "connection",
+          0,
+          4
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-manifesto",
+          "width": 1440,
+          "height": 810,
+          "seconds": 36.0,
+          "mp4_bytes": 7092165,
+          "webm_bytes": 6901245
+        },
+        {
+          "name": "v3-manifesto-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 36.0,
+          "mp4_bytes": 3582958,
+          "webm_bytes": 3891692
+        }
+      ]
+    },
+    {
+      "name": "v3-source",
+      "cuts": [
+        [
+          "lead",
+          2,
+          6
+        ],
+        [
+          "household",
+          9,
+          5
+        ],
+        [
+          "voice",
+          2,
+          5
+        ],
+        [
+          "human",
+          3,
+          4
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-source",
+          "width": 1440,
+          "height": 810,
+          "seconds": 20.0,
+          "mp4_bytes": 3450985,
+          "webm_bytes": 2258630
+        },
+        {
+          "name": "v3-source-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 20.0,
+          "mp4_bytes": 1971425,
+          "webm_bytes": 1628854
+        }
+      ]
+    },
+    {
+      "name": "v3-driving",
+      "cuts": [
+        [
+          "road",
+          0,
+          8
+        ],
+        [
+          "rain",
+          0,
+          6
+        ],
+        [
+          "night",
+          0,
+          6
+        ],
+        [
+          "road",
+          6,
+          6
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-driving",
+          "width": 1440,
+          "height": 810,
+          "seconds": 26.0,
+          "mp4_bytes": 8145757,
+          "webm_bytes": 12464267
+        },
+        {
+          "name": "v3-driving-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 26.0,
+          "mp4_bytes": 3834884,
+          "webm_bytes": 6246463
+        }
+      ]
+    },
+    {
+      "name": "v3-tasks",
+      "cuts": [
+        [
+          "hands",
+          0,
+          7
+        ],
+        [
+          "household",
+          9,
+          6
+        ],
+        [
+          "kitchen",
+          16,
+          6
+        ],
+        [
+          "robotlab",
+          2,
+          5
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-tasks",
+          "width": 1440,
+          "height": 810,
+          "seconds": 24.0,
+          "mp4_bytes": 4268758,
+          "webm_bytes": 2371373
+        },
+        {
+          "name": "v3-tasks-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 24.0,
+          "mp4_bytes": 2322091,
+          "webm_bytes": 1593182
+        }
+      ]
+    },
+    {
+      "name": "v3-voices",
+      "cuts": [
+        [
+          "voice",
+          0,
+          7
+        ],
+        [
+          "human",
+          2,
+          5
+        ],
+        [
+          "lead",
+          2,
+          5
+        ],
+        [
+          "cafe",
+          1,
+          5
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-voices",
+          "width": 1440,
+          "height": 810,
+          "seconds": 22.0,
+          "mp4_bytes": 4774363,
+          "webm_bytes": 4239259
+        },
+        {
+          "name": "v3-voices-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 22.0,
+          "mp4_bytes": 2545540,
+          "webm_bytes": 2983775
+        }
+      ]
+    },
+    {
+      "name": "v3-wearable",
+      "cuts": [
+        [
+          "wearable",
+          0,
+          6
+        ],
+        [
+          "hands",
+          7,
+          6
+        ],
+        [
+          "kitchen",
+          24,
+          6
+        ],
+        [
+          "wearable",
+          1,
+          6
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-wearable",
+          "width": 1440,
+          "height": 810,
+          "seconds": 24.0,
+          "mp4_bytes": 4200408,
+          "webm_bytes": 2495457
+        },
+        {
+          "name": "v3-wearable-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 24.0,
+          "mp4_bytes": 2463386,
+          "webm_bytes": 1771073
+        }
+      ]
+    },
+    {
+      "name": "v3-expertise",
+      "cuts": [
+        [
+          "professional",
+          0,
+          6
+        ],
+        [
+          "human",
+          5,
+          5
+        ],
+        [
+          "professional",
+          5,
+          7
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-expertise",
+          "width": 1440,
+          "height": 810,
+          "seconds": 18.0,
+          "mp4_bytes": 3787172,
+          "webm_bytes": 2680482
+        },
+        {
+          "name": "v3-expertise-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 18.0,
+          "mp4_bytes": 1864473,
+          "webm_bytes": 1466521
+        }
+      ]
+    },
+    {
+      "name": "v3-perspective",
+      "cuts": [
+        [
+          "cafe",
+          0,
+          6
+        ],
+        [
+          "lead",
+          4,
+          6
+        ],
+        [
+          "human",
+          3,
+          6
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-perspective",
+          "width": 1440,
+          "height": 810,
+          "seconds": 18.0,
+          "mp4_bytes": 4842387,
+          "webm_bytes": 4280769
+        },
+        {
+          "name": "v3-perspective-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 18.0,
+          "mp4_bytes": 2444646,
+          "webm_bytes": 2852624
+        }
+      ]
+    },
+    {
+      "name": "v3-exchange",
+      "cuts": [
+        [
+          "road",
+          1,
+          5
+        ],
+        [
+          "hands",
+          3,
+          5
+        ],
+        [
+          "voice",
+          2,
+          5
+        ],
+        [
+          "robotlab",
+          2,
+          5
+        ],
+        [
+          "connection",
+          0,
+          4
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-exchange",
+          "width": 1440,
+          "height": 810,
+          "seconds": 24.0,
+          "mp4_bytes": 4829246,
+          "webm_bytes": 5485295
+        },
+        {
+          "name": "v3-exchange-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 24.0,
+          "mp4_bytes": 2366258,
+          "webm_bytes": 2729174
+        }
+      ]
+    },
+    {
+      "name": "v3-future",
+      "cuts": [
+        [
+          "lead",
+          1,
+          5
+        ],
+        [
+          "road",
+          4,
+          5
+        ],
+        [
+          "household",
+          9,
+          4
+        ],
+        [
+          "voice",
+          1,
+          4
+        ],
+        [
+          "robotlab",
+          3,
+          4
+        ],
+        [
+          "human",
+          6,
+          4
+        ],
+        [
+          "connection",
+          0,
+          4
+        ]
+      ],
+      "versions": [
+        {
+          "name": "v3-future",
+          "width": 1440,
+          "height": 810,
+          "seconds": 30.0,
+          "mp4_bytes": 5910266,
+          "webm_bytes": 6489714
+        },
+        {
+          "name": "v3-future-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 30.0,
+          "mp4_bytes": 3070347,
+          "webm_bytes": 3342771
+        }
+      ]
+    }
+  ],
+  "generated_with_ai": false,
+  "purpose": "Licensed editorial illustration. Not contributor data or measured model outputs.",
+  "delivery": {
+    "desktop": "1440x810 / 24 fps / H.264 and VP9",
+    "mobile": "640x900 / 24 fps / H.264 and VP9",
+    "keyframe_interval_seconds": 0.5,
+    "optimized": true,
+    "audio": "Muted film; separate opt-in original Web Audio score"
+  }
+}

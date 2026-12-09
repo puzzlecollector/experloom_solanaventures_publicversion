@@ -1,0 +1,1944 @@
+{
+  "films": [
+    {
+      "id": "v4-manifesto",
+      "section": "Home / opening and its film-player replay",
+      "preserve": "v3-manifesto",
+      "source_ids": [
+        "8955475",
+        "9882210",
+        "7855149",
+        "5941023",
+        "8328048",
+        "7942933",
+        "5336777",
+        "6153459"
+      ],
+      "versions": [
+        {
+          "name": "v4-manifesto",
+          "width": 1440,
+          "height": 810,
+          "seconds": 36.0,
+          "mp4_bytes": 7092165,
+          "webm_bytes": 6901245
+        },
+        {
+          "name": "v4-manifesto-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 36.0,
+          "mp4_bytes": 3582958,
+          "webm_bytes": 3891692
+        }
+      ]
+    },
+    {
+      "id": "v4-value-skill",
+      "section": "Home / value / skill",
+      "cuts": [
+        {
+          "source": "8322341",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "8322341"
+      ],
+      "versions": [
+        {
+          "name": "v4-value-skill",
+          "width": 1440,
+          "height": 810,
+          "seconds": 14.0,
+          "mp4_bytes": 2469060,
+          "webm_bytes": 1515597
+        },
+        {
+          "name": "v4-value-skill-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 14.0,
+          "mp4_bytes": 1471075,
+          "webm_bytes": 1158344
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "8322341",
+          "start": 0.16,
+          "seconds": 14
+        }
+      ]
+    },
+    {
+      "id": "v4-value-perspective",
+      "section": "Home / value / perspective",
+      "cuts": [
+        {
+          "source": "6381261",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "6381261"
+      ],
+      "versions": [
+        {
+          "name": "v4-value-perspective",
+          "width": 1440,
+          "height": 810,
+          "seconds": 9.875,
+          "mp4_bytes": 1977184,
+          "webm_bytes": 1290946
+        },
+        {
+          "name": "v4-value-perspective-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 9.875,
+          "mp4_bytes": 1066262,
+          "webm_bytes": 1086435
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "6381261",
+          "start": 0.06,
+          "seconds": 9.91
+        }
+      ]
+    },
+    {
+      "id": "v4-teaser-driving",
+      "section": "Home / driving preview",
+      "cuts": [
+        {
+          "source": "28180175",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "28180175"
+      ],
+      "versions": [
+        {
+          "name": "v4-teaser-driving",
+          "width": 1440,
+          "height": 810,
+          "seconds": 10.0,
+          "mp4_bytes": 3761696,
+          "webm_bytes": 9060771
+        },
+        {
+          "name": "v4-teaser-driving-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 10.0,
+          "mp4_bytes": 1883984,
+          "webm_bytes": 4664555
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "28180175",
+          "start": 0.604,
+          "seconds": 10
+        }
+      ]
+    },
+    {
+      "id": "v4-teaser-tasks",
+      "section": "Home / tasks preview",
+      "cuts": [
+        {
+          "source": "4277721",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "4277721"
+      ],
+      "versions": [
+        {
+          "name": "v4-teaser-tasks",
+          "width": 1440,
+          "height": 810,
+          "seconds": 10.0,
+          "mp4_bytes": 2396988,
+          "webm_bytes": 1399209
+        },
+        {
+          "name": "v4-teaser-tasks-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 10.0,
+          "mp4_bytes": 1159545,
+          "webm_bytes": 780111
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "4277721",
+          "start": 1,
+          "seconds": 10
+        }
+      ]
+    },
+    {
+      "id": "v4-teaser-wearable",
+      "section": "Home / first-person preview",
+      "cuts": [
+        {
+          "source": "7547572",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "7547572"
+      ],
+      "versions": [
+        {
+          "name": "v4-teaser-wearable",
+          "width": 1440,
+          "height": 810,
+          "seconds": 7.208333,
+          "mp4_bytes": 1866945,
+          "webm_bytes": 1178650
+        },
+        {
+          "name": "v4-teaser-wearable-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 7.208333,
+          "mp4_bytes": 956521,
+          "webm_bytes": 624344
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "7547572",
+          "start": 0.06,
+          "seconds": 7.22
+        }
+      ]
+    },
+    {
+      "id": "v4-driving",
+      "section": "Driving experience",
+      "cuts": [
+        {
+          "source": "15330792",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "15814794",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "3913495",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "15330792",
+        "15814794",
+        "3913495"
+      ],
+      "versions": [
+        {
+          "name": "v4-driving",
+          "width": 1440,
+          "height": 810,
+          "seconds": 26.0,
+          "mp4_bytes": 8402152,
+          "webm_bytes": 5946535
+        },
+        {
+          "name": "v4-driving-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 26.0,
+          "mp4_bytes": 4132398,
+          "webm_bytes": 3150508
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "15330792",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "15814794",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "3913495",
+          "start": 1,
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "v4-tasks",
+      "section": "Household task experience",
+      "cuts": [
+        {
+          "source": "9862356",
+          "start": 3,
+          "seconds": 8
+        },
+        {
+          "source": "7463996",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "6391698",
+          "start": 2,
+          "seconds": 8
+        }
+      ],
+      "source_ids": [
+        "9862356",
+        "7463996",
+        "6391698"
+      ],
+      "versions": [
+        {
+          "name": "v4-tasks",
+          "width": 1440,
+          "height": 810,
+          "seconds": 23.958333,
+          "mp4_bytes": 6150223,
+          "webm_bytes": 3231968
+        },
+        {
+          "name": "v4-tasks-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 23.958333,
+          "mp4_bytes": 3240621,
+          "webm_bytes": 2295855
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "9862356",
+          "start": 3,
+          "seconds": 8
+        },
+        {
+          "source": "7463996",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "6391698",
+          "start": 1.97,
+          "seconds": 8
+        }
+      ]
+    },
+    {
+      "id": "v4-voices",
+      "section": "Natural speech experience",
+      "cuts": [
+        {
+          "source": "6948558",
+          "start": 1,
+          "seconds": 11
+        },
+        {
+          "source": "4553939",
+          "start": 1,
+          "seconds": 11
+        }
+      ],
+      "source_ids": [
+        "6948558",
+        "4553939"
+      ],
+      "versions": [
+        {
+          "name": "v4-voices",
+          "width": 1440,
+          "height": 810,
+          "seconds": 20.875,
+          "mp4_bytes": 5434023,
+          "webm_bytes": 3734580
+        },
+        {
+          "name": "v4-voices-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 20.875,
+          "mp4_bytes": 3011811,
+          "webm_bytes": 2958389
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "6948558",
+          "start": 0.06,
+          "seconds": 9.91
+        },
+        {
+          "source": "4553939",
+          "start": 1,
+          "seconds": 11
+        }
+      ]
+    },
+    {
+      "id": "v4-expertise",
+      "section": "Professional judgment experience",
+      "cuts": [
+        {
+          "source": "8135313",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "7426670",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "8135313",
+        "7426670"
+      ],
+      "versions": [
+        {
+          "name": "v4-expertise",
+          "width": 1440,
+          "height": 810,
+          "seconds": 20.0,
+          "mp4_bytes": 4218323,
+          "webm_bytes": 3506627
+        },
+        {
+          "name": "v4-expertise-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 20.0,
+          "mp4_bytes": 1898683,
+          "webm_bytes": 1761017
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "8135313",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "7426670",
+          "start": 1,
+          "seconds": 10
+        }
+      ]
+    },
+    {
+      "id": "v4-perspective",
+      "section": "Individual perspectives experience",
+      "cuts": [
+        {
+          "source": "4919459",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "6262598",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "4919459",
+        "6262598"
+      ],
+      "versions": [
+        {
+          "name": "v4-perspective",
+          "width": 1440,
+          "height": 810,
+          "seconds": 16.833333,
+          "mp4_bytes": 2900810,
+          "webm_bytes": 1659603
+        },
+        {
+          "name": "v4-perspective-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 16.833333,
+          "mp4_bytes": 1341259,
+          "webm_bytes": 757855
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "4919459",
+          "start": 0.06,
+          "seconds": 7.841
+        },
+        {
+          "source": "6262598",
+          "start": 1,
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "v4-asset",
+      "section": "Home / creating a road asset",
+      "cuts": [
+        {
+          "source": "35186918",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "19229723",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "35186918",
+        "19229723"
+      ],
+      "versions": [
+        {
+          "name": "v4-asset",
+          "width": 1440,
+          "height": 810,
+          "seconds": 14.541667,
+          "mp4_bytes": 3052945,
+          "webm_bytes": 2046213
+        },
+        {
+          "name": "v4-asset-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 14.541667,
+          "mp4_bytes": 1466393,
+          "webm_bytes": 1141212
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "35186918",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "19229723",
+          "start": 0.06,
+          "seconds": 5.525
+        }
+      ]
+    },
+    {
+      "id": "v4-model-knowledge",
+      "section": "Home / Experience Model / knowledge",
+      "cuts": [
+        {
+          "source": "6985493",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "4120948",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "6985493",
+        "4120948"
+      ],
+      "versions": [
+        {
+          "name": "v4-model-knowledge",
+          "width": 1440,
+          "height": 810,
+          "seconds": 18.0,
+          "mp4_bytes": 3908004,
+          "webm_bytes": 3528633
+        },
+        {
+          "name": "v4-model-knowledge-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 18.0,
+          "mp4_bytes": 2200479,
+          "webm_bytes": 2385917
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "6985493",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "4120948",
+          "start": 1,
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "v4-model-skill",
+      "section": "Home / Experience Model / physical skill",
+      "cuts": [
+        {
+          "source": "7314025",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "7057342",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "7314025",
+        "7057342"
+      ],
+      "versions": [
+        {
+          "name": "v4-model-skill",
+          "width": 1440,
+          "height": 810,
+          "seconds": 18.0,
+          "mp4_bytes": 4934920,
+          "webm_bytes": 4005094
+        },
+        {
+          "name": "v4-model-skill-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 18.0,
+          "mp4_bytes": 2653658,
+          "webm_bytes": 2492412
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "7314025",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "7057342",
+          "start": 1,
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "v4-model-person",
+      "section": "Home / Experience Model / personal context",
+      "cuts": [
+        {
+          "source": "30485101",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "7277923",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "30485101",
+        "7277923"
+      ],
+      "versions": [
+        {
+          "name": "v4-model-person",
+          "width": 1440,
+          "height": 810,
+          "seconds": 17.208333,
+          "mp4_bytes": 3367105,
+          "webm_bytes": 2665201
+        },
+        {
+          "name": "v4-model-person-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 17.208333,
+          "mp4_bytes": 1766854,
+          "webm_bytes": 1860368
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "30485101",
+          "start": 0.06,
+          "seconds": 8.225
+        },
+        {
+          "source": "7277923",
+          "start": 1,
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "v4-future",
+      "section": "Home / closing film",
+      "cuts": [
+        {
+          "source": "36673526",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "6587456",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "8774845",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "36673526",
+        "6587456",
+        "8774845"
+      ],
+      "versions": [
+        {
+          "name": "v4-future",
+          "width": 1440,
+          "height": 810,
+          "seconds": 28.041667,
+          "mp4_bytes": 7633868,
+          "webm_bytes": 7499060
+        },
+        {
+          "name": "v4-future-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 28.041667,
+          "mp4_bytes": 3711124,
+          "webm_bytes": 5115970
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "36673526",
+          "start": 1.0,
+          "seconds": 10
+        },
+        {
+          "source": "6587456",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "8774845",
+          "start": 0.06,
+          "seconds": 8.06
+        }
+      ]
+    },
+    {
+      "id": "v4-usecases",
+      "section": "Use cases / introduction",
+      "cuts": [
+        {
+          "source": "5734830",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "5176974",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "7599935",
+          "start": 1,
+          "seconds": 8
+        }
+      ],
+      "source_ids": [
+        "5734830",
+        "5176974",
+        "7599935"
+      ],
+      "versions": [
+        {
+          "name": "v4-usecases",
+          "width": 1440,
+          "height": 810,
+          "seconds": 24.0,
+          "mp4_bytes": 5689999,
+          "webm_bytes": 4128850
+        },
+        {
+          "name": "v4-usecases-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 24.0,
+          "mp4_bytes": 2968358,
+          "webm_bytes": 2412292
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "5734830",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "5176974",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "7599935",
+          "start": 1,
+          "seconds": 8
+        }
+      ]
+    },
+    {
+      "id": "v4-market",
+      "section": "Exchange / introduction",
+      "cuts": [
+        {
+          "source": "6563891",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "7989700",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "6563891",
+        "7989700"
+      ],
+      "versions": [
+        {
+          "name": "v4-market",
+          "width": 1440,
+          "height": 810,
+          "seconds": 20.0,
+          "mp4_bytes": 4345401,
+          "webm_bytes": 3232559
+        },
+        {
+          "name": "v4-market-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 20.0,
+          "mp4_bytes": 2064029,
+          "webm_bytes": 1647250
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "6563891",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "7989700",
+          "start": 1,
+          "seconds": 10
+        }
+      ]
+    },
+    {
+      "id": "v4-requests",
+      "section": "Buyer briefs / introduction",
+      "cuts": [
+        {
+          "source": "5741022",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "6773473",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "5741022",
+        "6773473"
+      ],
+      "versions": [
+        {
+          "name": "v4-requests",
+          "width": 1440,
+          "height": 810,
+          "seconds": 20.0,
+          "mp4_bytes": 5983062,
+          "webm_bytes": 5175652
+        },
+        {
+          "name": "v4-requests-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 20.0,
+          "mp4_bytes": 2514931,
+          "webm_bytes": 2928008
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "5741022",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "6773473",
+          "start": 0.263,
+          "seconds": 10
+        }
+      ]
+    },
+    {
+      "id": "v4-contribute",
+      "section": "Contribution / introduction",
+      "cuts": [
+        {
+          "source": "7690405",
+          "start": 1,
+          "seconds": 9
+        },
+        {
+          "source": "8360260",
+          "start": 1,
+          "seconds": 9
+        }
+      ],
+      "source_ids": [
+        "7690405",
+        "8360260"
+      ],
+      "versions": [
+        {
+          "name": "v4-contribute",
+          "width": 1440,
+          "height": 810,
+          "seconds": 14.0,
+          "mp4_bytes": 1921139,
+          "webm_bytes": 1434869
+        },
+        {
+          "name": "v4-contribute-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 14.0,
+          "mp4_bytes": 1013715,
+          "webm_bytes": 992631
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "7690405",
+          "start": 0.06,
+          "seconds": 5.02
+        },
+        {
+          "source": "8360260",
+          "start": 1,
+          "seconds": 9
+        }
+      ]
+    },
+    {
+      "id": "v4-protocol",
+      "section": "Protocol / introduction",
+      "cuts": [
+        {
+          "source": "1085656",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "5520043",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "1085656",
+        "5520043"
+      ],
+      "versions": [
+        {
+          "name": "v4-protocol",
+          "width": 1440,
+          "height": 810,
+          "seconds": 19.791667,
+          "mp4_bytes": 4732426,
+          "webm_bytes": 3643622
+        },
+        {
+          "name": "v4-protocol-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 19.791667,
+          "mp4_bytes": 2124004,
+          "webm_bytes": 1894364
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "1085656",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "5520043",
+          "start": 0.06,
+          "seconds": 9.81
+        }
+      ]
+    },
+    {
+      "id": "v4-research",
+      "section": "Experience Model / introduction",
+      "cuts": [
+        {
+          "source": "8225858",
+          "start": 1,
+          "seconds": 12
+        },
+        {
+          "source": "8381404",
+          "start": 1,
+          "seconds": 12
+        }
+      ],
+      "source_ids": [
+        "8225858",
+        "8381404"
+      ],
+      "versions": [
+        {
+          "name": "v4-research",
+          "width": 1440,
+          "height": 810,
+          "seconds": 17.416667,
+          "mp4_bytes": 2693666,
+          "webm_bytes": 1726553
+        },
+        {
+          "name": "v4-research-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 17.416667,
+          "mp4_bytes": 1309515,
+          "webm_bytes": 864952
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "8225858",
+          "start": 0.06,
+          "seconds": 5.425
+        },
+        {
+          "source": "8381404",
+          "start": 1,
+          "seconds": 12
+        }
+      ]
+    },
+    {
+      "id": "v4-about",
+      "section": "About / introduction",
+      "cuts": [
+        {
+          "source": "5897656",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "34740373",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "5897656",
+        "34740373"
+      ],
+      "versions": [
+        {
+          "name": "v4-about",
+          "width": 1440,
+          "height": 810,
+          "seconds": 17.708333,
+          "mp4_bytes": 5439035,
+          "webm_bytes": 4974754
+        },
+        {
+          "name": "v4-about-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 17.708333,
+          "mp4_bytes": 2850124,
+          "webm_bytes": 3012311
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "5897656",
+          "start": 0.06,
+          "seconds": 9.927
+        },
+        {
+          "source": "34740373",
+          "start": 0.06,
+          "seconds": 7.808
+        }
+      ]
+    },
+    {
+      "id": "v4-belief-source",
+      "section": "About / human source",
+      "cuts": [
+        {
+          "source": "9431253",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "9431253"
+      ],
+      "versions": [
+        {
+          "name": "v4-belief-source",
+          "width": 1440,
+          "height": 810,
+          "seconds": 13.666667,
+          "mp4_bytes": 2738557,
+          "webm_bytes": 1637419
+        },
+        {
+          "name": "v4-belief-source-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 13.666667,
+          "mp4_bytes": 1198171,
+          "webm_bytes": 727908
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "9431253",
+          "start": 0.06,
+          "seconds": 13.66
+        }
+      ]
+    },
+    {
+      "id": "v4-belief-value",
+      "section": "About / shared value",
+      "cuts": [
+        {
+          "source": "7981902",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "7981902"
+      ],
+      "versions": [
+        {
+          "name": "v4-belief-value",
+          "width": 1440,
+          "height": 810,
+          "seconds": 11.0,
+          "mp4_bytes": 2640704,
+          "webm_bytes": 1175569
+        },
+        {
+          "name": "v4-belief-value-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 11.0,
+          "mp4_bytes": 1215293,
+          "webm_bytes": 594136
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "7981902",
+          "start": 0.06,
+          "seconds": 11.013
+        }
+      ]
+    },
+    {
+      "id": "v4-belief-open",
+      "section": "About / open participation",
+      "cuts": [
+        {
+          "source": "8201291",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "8201291"
+      ],
+      "versions": [
+        {
+          "name": "v4-belief-open",
+          "width": 1440,
+          "height": 810,
+          "seconds": 8.291667,
+          "mp4_bytes": 1471720,
+          "webm_bytes": 716421
+        },
+        {
+          "name": "v4-belief-open-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 8.291667,
+          "mp4_bytes": 874297,
+          "webm_bytes": 676418
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "8201291",
+          "start": 0.06,
+          "seconds": 8.3
+        }
+      ]
+    },
+    {
+      "id": "v4-about-knowledge",
+      "section": "About / new knowledge",
+      "cuts": [
+        {
+          "source": "5083544",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "5083544"
+      ],
+      "versions": [
+        {
+          "name": "v4-about-knowledge",
+          "width": 1440,
+          "height": 810,
+          "seconds": 14.0,
+          "mp4_bytes": 1379795,
+          "webm_bytes": 511649
+        },
+        {
+          "name": "v4-about-knowledge-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 14.0,
+          "mp4_bytes": 811572,
+          "webm_bytes": 502571
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "5083544",
+          "start": 1,
+          "seconds": 14
+        }
+      ]
+    },
+    {
+      "id": "v4-about-skill",
+      "section": "About / learned skill",
+      "cuts": [
+        {
+          "source": "9142419",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "9142419"
+      ],
+      "versions": [
+        {
+          "name": "v4-about-skill",
+          "width": 1440,
+          "height": 810,
+          "seconds": 13.958333,
+          "mp4_bytes": 4398001,
+          "webm_bytes": 1922675
+        },
+        {
+          "name": "v4-about-skill-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 13.958333,
+          "mp4_bytes": 2583793,
+          "webm_bytes": 1554385
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "9142419",
+          "start": 0.074,
+          "seconds": 14
+        }
+      ]
+    },
+    {
+      "id": "v4-about-perspective",
+      "section": "About / personal perspective",
+      "cuts": [
+        {
+          "source": "34506061",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "34506061"
+      ],
+      "versions": [
+        {
+          "name": "v4-about-perspective",
+          "width": 1440,
+          "height": 810,
+          "seconds": 5.916667,
+          "mp4_bytes": 1837426,
+          "webm_bytes": 1233122
+        },
+        {
+          "name": "v4-about-perspective-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 5.916667,
+          "mp4_bytes": 1058226,
+          "webm_bytes": 989393
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "34506061",
+          "start": 0.06,
+          "seconds": 5.933
+        }
+      ]
+    },
+    {
+      "id": "v4-about-research",
+      "section": "About / future research",
+      "cuts": [
+        {
+          "source": "8531304",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "8829373",
+          "start": 1,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "8531304",
+        "8829373"
+      ],
+      "versions": [
+        {
+          "name": "v4-about-research",
+          "width": 1440,
+          "height": 810,
+          "seconds": 20.0,
+          "mp4_bytes": 2879706,
+          "webm_bytes": 2141036
+        },
+        {
+          "name": "v4-about-research-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 20.0,
+          "mp4_bytes": 1661183,
+          "webm_bytes": 1630414
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "8531304",
+          "start": 1,
+          "seconds": 10
+        },
+        {
+          "source": "8829373",
+          "start": 1,
+          "seconds": 10
+        }
+      ]
+    },
+    {
+      "id": "v4-certificate",
+      "section": "Exchange / source certificate",
+      "cuts": [
+        {
+          "source": "27385370",
+          "start": 1,
+          "seconds": 12
+        }
+      ],
+      "source_ids": [
+        "27385370"
+      ],
+      "versions": [
+        {
+          "name": "v4-certificate",
+          "width": 1440,
+          "height": 810,
+          "seconds": 6.916667,
+          "mp4_bytes": 2316227,
+          "webm_bytes": 1294938
+        },
+        {
+          "name": "v4-certificate-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 6.916667,
+          "mp4_bytes": 1193922,
+          "webm_bytes": 1237412
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "27385370",
+          "start": 0.06,
+          "seconds": 6.942
+        }
+      ]
+    },
+    {
+      "id": "v4-detail-software",
+      "section": "Software knowledge asset",
+      "cuts": [
+        {
+          "source": "36628014",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "36628014"
+      ],
+      "versions": [
+        {
+          "name": "v4-detail-software",
+          "width": 1440,
+          "height": 810,
+          "seconds": 15.333333,
+          "mp4_bytes": 2790566,
+          "webm_bytes": 1540642
+        },
+        {
+          "name": "v4-detail-software-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 15.333333,
+          "mp4_bytes": 1244807,
+          "webm_bytes": 1072797
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "36628014",
+          "start": 0.06,
+          "seconds": 15.34
+        }
+      ]
+    },
+    {
+      "id": "v4-detail-robot",
+      "section": "Robot manipulation asset",
+      "cuts": [
+        {
+          "source": "32386519",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "32386519"
+      ],
+      "versions": [
+        {
+          "name": "v4-detail-robot",
+          "width": 1440,
+          "height": 810,
+          "seconds": 10.458333,
+          "mp4_bytes": 2349462,
+          "webm_bytes": 1413342
+        },
+        {
+          "name": "v4-detail-robot-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 10.458333,
+          "mp4_bytes": 1190398,
+          "webm_bytes": 820908
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "32386519",
+          "start": 0.06,
+          "seconds": 10.46
+        }
+      ]
+    },
+    {
+      "id": "v4-detail-craft",
+      "section": "Craft knowledge asset",
+      "cuts": [
+        {
+          "source": "9363330",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "9363330"
+      ],
+      "versions": [
+        {
+          "name": "v4-detail-craft",
+          "width": 1440,
+          "height": 810,
+          "seconds": 16.0,
+          "mp4_bytes": 4311789,
+          "webm_bytes": 2307836
+        },
+        {
+          "name": "v4-detail-craft-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 16.0,
+          "mp4_bytes": 1973830,
+          "webm_bytes": 1045458
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "9363330",
+          "start": 1,
+          "seconds": 16
+        }
+      ]
+    },
+    {
+      "id": "v4-detail-kitchen",
+      "section": "Cooking skill asset",
+      "cuts": [
+        {
+          "source": "5657923",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "5657923"
+      ],
+      "versions": [
+        {
+          "name": "v4-detail-kitchen",
+          "width": 1440,
+          "height": 810,
+          "seconds": 16.0,
+          "mp4_bytes": 3001469,
+          "webm_bytes": 1121086
+        },
+        {
+          "name": "v4-detail-kitchen-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 16.0,
+          "mp4_bytes": 1496141,
+          "webm_bytes": 657214
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "5657923",
+          "start": 1,
+          "seconds": 16
+        }
+      ]
+    },
+    {
+      "id": "v4-value-knowledge",
+      "section": "Home / value / knowledge",
+      "cuts": [
+        {
+          "source": "8375434",
+          "start": 1,
+          "seconds": 14
+        }
+      ],
+      "source_ids": [
+        "8375434"
+      ],
+      "versions": [
+        {
+          "name": "v4-value-knowledge",
+          "width": 1440,
+          "height": 810,
+          "seconds": 14.0,
+          "mp4_bytes": 1940438,
+          "webm_bytes": 1715014
+        },
+        {
+          "name": "v4-value-knowledge-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 14.0,
+          "mp4_bytes": 869296,
+          "webm_bytes": 922717
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "8375434",
+          "start": 1,
+          "seconds": 14
+        }
+      ]
+    },
+    {
+      "id": "v4-teaser-voices",
+      "section": "Home / speech preview",
+      "cuts": [
+        {
+          "source": "5321796",
+          "start": 6,
+          "seconds": 10
+        }
+      ],
+      "source_ids": [
+        "5321796"
+      ],
+      "versions": [
+        {
+          "name": "v4-teaser-voices",
+          "width": 1440,
+          "height": 810,
+          "seconds": 10.0,
+          "mp4_bytes": 2416618,
+          "webm_bytes": 2381707
+        },
+        {
+          "name": "v4-teaser-voices-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 10.0,
+          "mp4_bytes": 1305686,
+          "webm_bytes": 1464429
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "5321796",
+          "start": 6,
+          "seconds": 10
+        }
+      ]
+    },
+    {
+      "id": "v4-wearable",
+      "section": "First-person experience",
+      "cuts": [
+        {
+          "source": "6615050",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "6666668",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "7680114",
+          "start": 1,
+          "seconds": 8
+        }
+      ],
+      "source_ids": [
+        "6615050",
+        "6666668",
+        "7680114"
+      ],
+      "versions": [
+        {
+          "name": "v4-wearable",
+          "width": 1440,
+          "height": 810,
+          "seconds": 24.0,
+          "mp4_bytes": 4178081,
+          "webm_bytes": 2780795
+        },
+        {
+          "name": "v4-wearable-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 24.0,
+          "mp4_bytes": 2011251,
+          "webm_bytes": 1438340
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "6615050",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "6666668",
+          "start": 1,
+          "seconds": 8
+        },
+        {
+          "source": "7680114",
+          "start": 1,
+          "seconds": 8
+        }
+      ]
+    },
+    {
+      "id": "v4-detail-city",
+      "section": "Urban context asset",
+      "cuts": [
+        {
+          "source": "36294727",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "source_ids": [
+        "36294727"
+      ],
+      "versions": [
+        {
+          "name": "v4-detail-city",
+          "width": 1440,
+          "height": 810,
+          "seconds": 14.5,
+          "mp4_bytes": 4834012,
+          "webm_bytes": 5290072
+        },
+        {
+          "name": "v4-detail-city-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 14.5,
+          "mp4_bytes": 2332402,
+          "webm_bytes": 2977519
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "36294727",
+          "start": 0.06,
+          "seconds": 14.515
+        }
+      ]
+    },
+    {
+      "id": "v4-loop-person",
+      "section": "Experience Model / individual perspective loop",
+      "source_ids": [
+        "6024547"
+      ],
+      "cuts": [
+        {
+          "source": "6024547",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "versions": [
+        {
+          "name": "v4-loop-person",
+          "width": 1440,
+          "height": 810,
+          "seconds": 6.541667,
+          "mp4_bytes": 1398334,
+          "webm_bytes": 1295698
+        },
+        {
+          "name": "v4-loop-person-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 6.541667,
+          "mp4_bytes": 606350,
+          "webm_bytes": 600966
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "6024547",
+          "start": 0.06,
+          "seconds": 6.54
+        }
+      ]
+    },
+    {
+      "id": "v4-loop-knowledge",
+      "section": "Experience Model / new knowledge loop",
+      "source_ids": [
+        "18838532"
+      ],
+      "cuts": [
+        {
+          "source": "18838532",
+          "start": 1,
+          "seconds": 16
+        }
+      ],
+      "versions": [
+        {
+          "name": "v4-loop-knowledge",
+          "width": 1440,
+          "height": 810,
+          "seconds": 9.916667,
+          "mp4_bytes": 1815040,
+          "webm_bytes": 924453
+        },
+        {
+          "name": "v4-loop-knowledge-mobile",
+          "width": 640,
+          "height": 900,
+          "seconds": 9.916667,
+          "mp4_bytes": 863371,
+          "webm_bytes": 470015
+        }
+      ],
+      "actual_cuts": [
+        {
+          "source": "18838532",
+          "start": 0.06,
+          "seconds": 9.947
+        }
+      ]
+    }
+  ],
+  "source_allocation": {
+    "8955475": "v4-manifesto",
+    "9882210": "v4-manifesto",
+    "7855149": "v4-manifesto",
+    "5941023": "v4-manifesto",
+    "8328048": "v4-manifesto",
+    "7942933": "v4-manifesto",
+    "5336777": "v4-manifesto",
+    "6153459": "v4-manifesto",
+    "8375434": "v4-value-knowledge",
+    "8322341": "v4-value-skill",
+    "6381261": "v4-value-perspective",
+    "28180175": "v4-teaser-driving",
+    "4277721": "v4-teaser-tasks",
+    "5321796": "v4-teaser-voices",
+    "7547572": "v4-teaser-wearable",
+    "15330792": "v4-driving",
+    "15814794": "v4-driving",
+    "3913495": "v4-driving",
+    "9862356": "v4-tasks",
+    "7463996": "v4-tasks",
+    "6391698": "v4-tasks",
+    "6948558": "v4-voices",
+    "4553939": "v4-voices",
+    "6615050": "v4-wearable",
+    "6666668": "v4-wearable",
+    "7680114": "v4-wearable",
+    "8135313": "v4-expertise",
+    "7426670": "v4-expertise",
+    "4919459": "v4-perspective",
+    "6262598": "v4-perspective",
+    "35186918": "v4-asset",
+    "19229723": "v4-asset",
+    "6985493": "v4-model-knowledge",
+    "4120948": "v4-model-knowledge",
+    "7314025": "v4-model-skill",
+    "7057342": "v4-model-skill",
+    "30485101": "v4-model-person",
+    "7277923": "v4-model-person",
+    "36673526": "v4-future",
+    "6587456": "v4-future",
+    "8774845": "v4-future",
+    "5734830": "v4-usecases",
+    "5176974": "v4-usecases",
+    "7599935": "v4-usecases",
+    "6563891": "v4-market",
+    "7989700": "v4-market",
+    "5741022": "v4-requests",
+    "6773473": "v4-requests",
+    "7690405": "v4-contribute",
+    "8360260": "v4-contribute",
+    "1085656": "v4-protocol",
+    "5520043": "v4-protocol",
+    "8225858": "v4-research",
+    "8381404": "v4-research",
+    "5897656": "v4-about",
+    "34740373": "v4-about",
+    "9431253": "v4-belief-source",
+    "7981902": "v4-belief-value",
+    "8201291": "v4-belief-open",
+    "5083544": "v4-about-knowledge",
+    "9142419": "v4-about-skill",
+    "34506061": "v4-about-perspective",
+    "8531304": "v4-about-research",
+    "8829373": "v4-about-research",
+    "27385370": "v4-certificate",
+    "36628014": "v4-detail-software",
+    "32386519": "v4-detail-robot",
+    "9363330": "v4-detail-craft",
+    "36294727": "v4-detail-city",
+    "5657923": "v4-detail-kitchen",
+    "6024547": "v4-loop-person",
+    "18838532": "v4-loop-knowledge"
+  },
+  "source_clip_overlap": false,
+  "created_with_ai_generation": false,
+  "delivery": {
+    "desktop": "1440x810",
+    "phone": "640x900",
+    "fps": 24,
+    "keyframe_seconds": 0.5
+  },
+  "scope": "Same named experience may be referenced by its gallery, listing and detail page. Different films never share footage."
+}

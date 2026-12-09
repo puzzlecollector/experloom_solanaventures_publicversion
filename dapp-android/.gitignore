@@ -1,0 +1,5 @@
+android/keystore.properties
+*.keystore
+KEYSTORE-CREDENTIALS.txt
+node_modules
+android/app/build
